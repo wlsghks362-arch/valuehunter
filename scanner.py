@@ -56,8 +56,8 @@ def _to_float(val):
     return float(m.group(0)) if m else None
 
 
-def get_kr_auto_universe(top_n: int = 120) -> dict:
-    """KRX 전체 상장사 중 KOSPI/KOSDAQ 시가총액 상위 N개를 자동 추출"""
+def _get_kr_auto_universe(top_n: int = 400) -> dict:
+    """KRX 전체(KOSPI + KOSDAQ)에서 시총 상위 N개 자동 추출"""
     try:
         df = fdr.StockListing("KRX")
         if df is None or df.empty:
@@ -68,7 +68,6 @@ def get_kr_auto_universe(top_n: int = 120) -> dict:
         name_col = "Name" if "Name" in df.columns else None
         marcap_col = "Marcap" if "Marcap" in df.columns else None
         sector_col = "Sector" if "Sector" in df.columns else ("Dept" if "Dept" in df.columns else None)
-
         if not code_col or not name_col:
             return dict(FALLBACK_KR_UNIVERSE)
 
@@ -76,7 +75,6 @@ def get_kr_auto_universe(top_n: int = 120) -> dict:
         if market_col:
             sub = sub[sub[market_col].isin(["KOSPI", "KOSDAQ"])]
 
-        # 스팩/우선주/리츠/ETN 등 단순 노이즈 일부 제외
         exclude_pat = r"(스팩|SPAC|ETN|ETF|선물|인버스|레버리지|\d[A-Z0-9]$)"
         sub = sub[~sub[name_col].astype(str).str.contains(exclude_pat, regex=True, na=False)]
 
@@ -97,42 +95,38 @@ def get_kr_auto_universe(top_n: int = 120) -> dict:
                 else mkt
             )
             universe[f"{code}{suffix}"] = (name, sector)
-
         return universe or dict(FALLBACK_KR_UNIVERSE)
     except Exception as e:
-        print(f"[KR 자동 로드 실패 - 폴백 사용]: {e}")
+        print(f"[KR 자동 로드 실패]: {e}")
         return dict(FALLBACK_KR_UNIVERSE)
 
 
-def get_us_auto_universe(top_n: int = 80) -> dict:
-    """미국 S&P500 상장사 리스트를 자동 로드"""
-    try:
-        df = fdr.StockListing("S&P500")
-        if df is None or df.empty:
-            return dict(FALLBACK_US_UNIVERSE)
-
-        sym_col = "Symbol" if "Symbol" in df.columns else "Code"
-        name_col = "Name" if "Name" in df.columns else sym_col
-        sector_col = "Sector" if "Sector" in df.columns else None
-
-        sub = df.head(top_n)
-        universe = {}
-        for _, row in sub.iterrows():
-            sym = str(row[sym_col]).strip().replace(".", "-")
-            if not sym:
+def _get_us_auto_universe(sp_top: int = 200, nq_top: int = 100) -> dict:
+    """미국 S&P500 + NASDAQ 리스트 병합 자동 로드"""
+    universe = {}
+    for listing, limit in (("S&P500", sp_top), ("NASDAQ", nq_top)):
+        try:
+            df = fdr.StockListing(listing)
+            if df is None or df.empty:
                 continue
-            name = str(row[name_col]).strip()
-            sector = (
-                str(row[sector_col]).strip()
-                if sector_col and pd.notna(row[sector_col]) and str(row[sector_col]).strip()
-                else "US"
-            )
-            universe[sym] = (name, sector)
+            sym_col = "Symbol" if "Symbol" in df.columns else "Code"
+            name_col = "Name" if "Name" in df.columns else sym_col
+            sector_col = "Sector" if "Sector" in df.columns else ("Industry" if "Industry" in df.columns else None)
 
-        return universe or dict(FALLBACK_US_UNIVERSE)
-    except Exception as e:
-        print(f"[US 자동 로드 실패 - 폴백 사용]: {e}")
-        return dict(FALLBACK_US_UNIVERSE)
+            for _, row in df.head(limit).iterrows():
+                sym = str(row[sym_col]).strip().replace(".", "-")
+                if not sym or sym in universe:
+                    continue
+                name = str(row[name_col]).strip()
+                sector = (
+                    str(row[sector_col]).strip()
+                    if sector_col and pd.notna(row[sector_col]) and str(row[sector_col]).strip()
+                    else listing
+                )
+                universe[sym] = (name, sector)
+        except Exception as e:
+            print(f"[US {listing} 로드 실패]: {e}")
+    return universe or dict(FALLBACK_US_UNIVERSE)
 
 
 def _fetch_naver_kr(symbol: str) -> dict:
@@ -144,9 +138,7 @@ def _fetch_naver_kr(symbol: str) -> dict:
         with urllib.request.urlopen(req, timeout=8) as resp:
             html = resp.read().decode("euc-kr", errors="ignore")
 
-        m_price = re.search(
-            r'class="no_today".*?<span class="blind">([\d,]+)</span>', html, re.S
-        )
+        m_price = re.search(r'class="no_today".*?<span class="blind">([\d,]+)</span>', html, re.S)
         if m_price:
             out["price"] = _to_float(m_price.group(1))
 
@@ -162,14 +154,9 @@ def _fetch_naver_kr(symbol: str) -> dict:
                 if val is not None and val > 0:
                     out[key] = val
 
-        m_roe = re.search(
-            r"ROE\([^)]*\)\s*</th>(?:\s*<td[^>]*>.*?</td>){1,4}", html, re.S
-        )
+        m_roe = re.search(r"ROE\([^)]*\)\s*</th>(?:\s*<td[^>]*>.*?</td>){1,4}", html, re.S)
         if m_roe:
-            nums = [
-                _to_float(x)
-                for x in re.findall(r"<td[^>]*>\s*([-\d.,]+)\s*</td>", m_roe.group(0))
-            ]
+            nums = [_to_float(x) for x in re.findall(r"<td[^>]*>\s*([-\d.,]+)\s*</td>", m_roe.group(0))]
             nums = [x for x in nums if x is not None]
             if nums:
                 out["roe"] = nums[-1]
@@ -196,7 +183,7 @@ def _fetch_stooq_us(symbol: str) -> float:
     return 0.0
 
 
-def _fetch_yf(symbol: str) -> dict:
+def _fetch_yf(symbol: str, fetch_div_freq: bool = True) -> dict:
     out = {}
     try:
         t = yf.Ticker(symbol)
@@ -207,6 +194,8 @@ def _fetch_yf(symbol: str) -> dict:
             ("per", ("forwardPE", "trailingPE")),
             ("pbr", ("priceToBook",)),
             ("peg", ("pegRatio",)),
+            ("dps", ("dividendRate", "trailingAnnualDividendRate")),
+            ("high_52w", ("fiftyTwoWeekHigh",)),
         ]:
             for ik in keys:
                 v = _to_float(info.get(ik))
@@ -217,10 +206,25 @@ def _fetch_yf(symbol: str) -> dict:
         roe = _to_float(info.get("returnOnEquity"))
         if roe is not None:
             out["roe"] = roe * 100.0
-
         div_y = _to_float(info.get("dividendYield"))
         if div_y is not None:
             out["div_yield"] = div_y * 100.0
+        dte = _to_float(info.get("debtToEquity"))
+        if dte is not None:
+            out["debt_to_equity"] = dte
+        fcf = _to_float(info.get("freeCashflow"))
+        if fcf is not None:
+            out["fcf"] = fcf
+
+        if fetch_div_freq and (out.get("div_yield") or 0) > 0:
+            divs = t.dividends
+            if divs is not None and not divs.empty:
+                cutoff = pd.Timestamp.now(tz=divs.index.tz) - pd.Timedelta(days=380)
+                recent = divs[divs.index >= cutoff]
+                if not recent.empty:
+                    out["div_freq"] = int(min(12, len(recent)))
+                    if not out.get("dps"):
+                        out["dps"] = float(recent.sum())
 
         if not out.get("price"):
             hist = t.history(period="5d")
@@ -233,27 +237,38 @@ def _fetch_yf(symbol: str) -> dict:
     return out
 
 
-def _estimate_score_and_fair(market, sector, price, target, per, pbr, peg, roe, div_yield):
+def _estimate_v3(
+    market, sector, price, target, per, pbr, peg, roe, div_yield,
+    debt_to_equity=None, fcf=None, high_52w=None
+):
     anchors = []
+    used_sources = []
+    is_fin_util = any(k in str(sector) for k in ("금융", "은행", "보험", "증권", "유틸리티", "통신", "리츠", "ETF", "Finance", "Utility", "REIT"))
+
     if target and target > 0:
         anchors.append(target)
+        used_sources.append("Target")
     if pbr and pbr > 0 and roe and roe > 0:
-        req_roe = 8.0 if any(k in sector for k in ("금융", "유틸리티", "통신", "리츠", "ETF")) else 11.0
-        cap_pbr = 1.6 if any(k in sector for k in ("금융", "유틸리티", "통신", "리츠")) else 3.0
+        req_roe = 8.0 if is_fin_util else 11.0
+        cap_pbr = 1.6 if is_fin_util else 3.0
         fair_pbr = min(max(roe / req_roe, 0.5), cap_pbr)
         anchors.append(price * (fair_pbr / pbr))
+        used_sources.append("PBR/ROE")
     if per and 0 < per < 35:
-        base_pe = 9.0 if any(k in sector for k in ("금융", "유틸리티", "통신")) else 15.0
+        base_pe = 9.0 if is_fin_util else 15.0
         anchors.append(price * (base_pe / per))
+        used_sources.append("PER")
 
     fair_price = (sum(anchors) / len(anchors)) if anchors else (target or price)
+    mos_price = fair_price * 0.80
     upside = ((fair_price - price) / price * 100.0) if (price > 0 and fair_price > 0) else 0.0
+    drawdown_52w = ((price - high_52w) / high_52w * 100.0) if (high_52w and high_52w > 0) else None
 
     score = 50
     trap_flags = []
 
     if market == "KR":
-        pbr_cut = 1.2 if any(k in sector for k in ("금융", "유틸리티", "통신")) else 1.0
+        pbr_cut = 1.2 if is_fin_util else 1.0
         if pbr is not None and 0 < pbr < pbr_cut:
             score += 14
         elif pbr is not None and 0 < pbr < pbr_cut * 1.5:
@@ -297,6 +312,14 @@ def _estimate_score_and_fair(market, sector, price, target, per, pbr, peg, roe, 
         score -= 10
         trap_flags.append("하방압력")
 
+    if not is_fin_util:
+        if debt_to_equity is not None and debt_to_equity > 200:
+            score -= 10
+            trap_flags.append("고부채")
+        if fcf is not None and fcf < 0:
+            score -= 10
+            trap_flags.append("현금유출")
+
     if per is None or pbr is None:
         score -= 5
         trap_flags.append("지표결측")
@@ -311,21 +334,25 @@ def _estimate_score_and_fair(market, sector, price, target, per, pbr, peg, roe, 
     else:
         verdict = "관망"
 
-    return (
-        round(float(fair_price), 2),
-        round(float(upside), 1),
-        final_score,
-        verdict,
-        ", ".join(trap_flags) if trap_flags else "-",
-    )
+    return {
+        "fair_price": round(float(fair_price), 2),
+        "mos_price": round(float(mos_price), 2),
+        "upside": round(float(upside), 1),
+        "drawdown_52w": round(float(drawdown_52w), 1) if drawdown_52w is not None else None,
+        "anchor_mix": "+".join(used_sources) if used_sources else "현재가",
+        "score": final_score,
+        "verdict": verdict,
+        "flags": ", ".join(trap_flags) if trap_flags else "-",
+    }
 
 
-def scan_market(universe: dict, market: str, sleep_sec: float = 0.08):
+def scan_market(universe: dict, market: str, sleep_sec: float = 0.05):
     results = []
     for sym, (name, sector) in universe.items():
         price = target = 0.0
-        per = pbr = peg = roe = None
+        per = pbr = peg = roe = dps = dte = fcf = high_52w = None
         div_yield = 0.0
+        div_freq = 0
 
         if market == "KR":
             nv = _fetch_naver_kr(sym)
@@ -333,63 +360,80 @@ def scan_market(universe: dict, market: str, sleep_sec: float = 0.08):
             target = nv.get("target") or 0.0
             per, pbr, roe = nv.get("per"), nv.get("pbr"), nv.get("roe")
             div_yield = nv.get("div_yield") or 0.0
-            if price == 0 or per is None or pbr is None or roe is None:
-                yfd = _fetch_yf(sym)
-                price = price or (yfd.get("price") or 0.0)
-                target = target or (yfd.get("target") or 0.0)
-                per = per if per is not None else yfd.get("per")
-                pbr = pbr if pbr is not None else yfd.get("pbr")
-                roe = roe if roe is not None else yfd.get("roe")
-                div_yield = div_yield or (yfd.get("div_yield") or 0.0)
+
+            yfd = _fetch_yf(sym, fetch_div_freq=True)
+            price = price or (yfd.get("price") or 0.0)
+            target = target or (yfd.get("target") or 0.0)
+            per = per if per is not None else yfd.get("per")
+            pbr = pbr if pbr is not None else yfd.get("pbr")
+            roe = roe if roe is not None else yfd.get("roe")
+            div_yield = div_yield or (yfd.get("div_yield") or 0.0)
+            dps = yfd.get("dps")
+            div_freq = yfd.get("div_freq") or (1 if div_yield > 0 else 0)
+            dte = yfd.get("debt_to_equity")
+            fcf = yfd.get("fcf")
+            high_52w = yfd.get("high_52w")
         else:
-            yfd = _fetch_yf(sym)
+            yfd = _fetch_yf(sym, fetch_div_freq=True)
             price = yfd.get("price") or 0.0
             target = yfd.get("target") or 0.0
-            per, pbr, peg, roe = (
-                yfd.get("per"),
-                yfd.get("pbr"),
-                yfd.get("peg"),
-                yfd.get("roe"),
-            )
+            per, pbr, peg, roe = yfd.get("per"), yfd.get("pbr"), yfd.get("peg"), yfd.get("roe")
             div_yield = yfd.get("div_yield") or 0.0
+            dps = yfd.get("dps")
+            div_freq = yfd.get("div_freq") or (4 if div_yield > 0 else 0)
+            dte = yfd.get("debt_to_equity")
+            fcf = yfd.get("fcf")
+            high_52w = yfd.get("high_52w")
             if price == 0:
                 price = _fetch_stooq_us(sym)
 
         if price <= 0:
             continue
 
-        fair_price, upside, score, verdict, flags = _estimate_score_and_fair(
-            market, sector, price, target, per, pbr, peg, roe, div_yield
+        if (dps is None or dps == 0) and div_yield > 0:
+            dps = price * (div_yield / 100.0)
+
+        m = _estimate_v3(
+            market, sector, price, target, per, pbr, peg, roe, div_yield, dte, fcf, high_52w
         )
         results.append({
             "ticker": sym,
             "name": name,
             "sector": sector,
             "price": round(price, 2) if market == "US" else int(round(price)),
-            "fair_price": round(fair_price, 2) if market == "US" else int(round(fair_price)),
-            "upside": upside,
-            "score": score,
-            "verdict": verdict,
-            "flags": flags,
+            "fair_price": round(m["fair_price"], 2) if market == "US" else int(round(m["fair_price"])),
+            "mos_price": round(m["mos_price"], 2) if market == "US" else int(round(m["mos_price"])),
+            "upside": m["upside"],
+            "drawdown_52w": m["drawdown_52w"],
+            "anchor_mix": m["anchor_mix"],
+            "score": m["score"],
+            "verdict": m["verdict"],
+            "flags": m["flags"],
             "per": round(per, 2) if per is not None else None,
             "pbr": round(pbr, 2) if pbr is not None else None,
             "roe": round(roe, 1) if roe is not None else None,
             "div_yield": round(div_yield, 2),
+            "dps": round(dps, 2) if (dps is not None and market == "US") else (int(round(dps)) if dps is not None else 0),
+            "div_freq": int(div_freq),
         })
         time.sleep(sleep_sec)
 
-    return sorted(results, key=lambda x: (x["score"], x["upside"]), reverse=True)
+    if results:
+        df_tmp = pd.DataFrame(results)
+        df_tmp["sector_pct"] = (df_tmp.groupby("sector")["score"].rank(pct=True) * 100).round(1)
+        results = df_tmp.sort_values(["score", "upside"], ascending=False).to_dict(orient="records")
+    return results
 
 
 def main():
     kst = timezone(timedelta(hours=9))
-    kr_univ = get_kr_auto_universe(top_n=120)
-    us_univ = get_us_auto_universe(top_n=80)
+    kr_univ = _get_kr_auto_universe(top_n=400)
+    us_univ = _get_us_auto_universe(sp_top=200, nq_top=100)
 
     payload = {
         "updated_at": datetime.now(kst).strftime("%Y-%m-%d %H:%M KST"),
-        "kr": scan_market(kr_univ, "KR", sleep_sec=0.05),
-        "us": scan_market(us_univ, "US", sleep_sec=0.12),
+        "kr": scan_market(kr_univ, "KR", sleep_sec=0.04),
+        "us": scan_market(us_univ, "US", sleep_sec=0.08),
     }
     OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
