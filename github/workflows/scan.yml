@@ -1,0 +1,25 @@
+name: Daily Value Scan
+on:
+  schedule:
+    - cron: "30 9 * * 1-5"   # UTC 09:30 = 한국시간 평일 오후 6시 30분
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pandas numpy requests yfinance
+      - run: python scanner.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/screener_latest.json
+          git diff --staged --quiet || git commit -m "chore: update daily value scan"
+          git push
