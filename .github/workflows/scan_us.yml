@@ -1,0 +1,28 @@
+name: Daily US Value Scan
+
+on:
+  schedule:
+    - cron: "0 22 * * 0-4" # 한국 시간 월~금 07:00 KST (UTC 일~목 22:00)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scan-us:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install -r requirements.txt
+      - run: python scanner.py --market us --sp-top 500 --nq-top 150
+      - name: Commit updated US data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase
+          git add data/screener_latest.json
+          git diff --staged --quiet || git commit -m "chore: update US screener data"
+          git push
