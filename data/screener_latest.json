@@ -2,6 +2,27 @@
   "updated_at": "2026-12-22 17:09 KST",
   "kr": [
     {
+      "ticker": "340570.KQ",
+      "name": "티앤엘",
+      "sector": "우량기업부",
+      "price": 31100,
+      "fair_price": 55546,
+      "mos_price": 44437,
+      "upside": 78.6,
+      "drawdown_52w": -13.1,
+      "anchor_mix": "Target+PER",
+      "score": 91,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 7.51,
+      "pbr": null,
+      "roe": 24.2,
+      "div_yield": 248.0,
+      "dps": 750,
+      "div_freq": 1,
+      "sector_pct": 99.0
+    },
+    {
       "ticker": "003160.KS",
       "name": "디아이",
       "sector": "KOSPI",
@@ -20,7 +41,7 @@
       "div_yield": 80.0,
       "dps": 250,
       "div_freq": 1,
-      "sector_pct": 99.5
+      "sector_pct": 99.6
     },
     {
       "ticker": "053610.KQ",
@@ -62,7 +83,7 @@
       "div_yield": 415.0,
       "dps": 4057,
       "div_freq": 4,
-      "sector_pct": 99.5
+      "sector_pct": 99.6
     },
     {
       "ticker": "086280.KS",
@@ -83,7 +104,7 @@
       "div_yield": 272.0,
       "dps": 5800,
       "div_freq": 1,
-      "sector_pct": 99.5
+      "sector_pct": 99.6
     },
     {
       "ticker": "282330.KS",
@@ -104,7 +125,7 @@
       "div_yield": 293.0,
       "dps": 4100,
       "div_freq": 1,
-      "sector_pct": 99.5
+      "sector_pct": 99.6
     },
     {
       "ticker": "060250.KQ",
@@ -146,7 +167,7 @@
       "div_yield": 65.0,
       "dps": 1150,
       "div_freq": 1,
-      "sector_pct": 98.1
+      "sector_pct": 98.6
     },
     {
       "ticker": "047050.KS",
@@ -167,7 +188,49 @@
       "div_yield": 515.0,
       "dps": 2480,
       "div_freq": 2,
-      "sector_pct": 98.1
+      "sector_pct": 98.6
+    },
+    {
+      "ticker": "119850.KQ",
+      "name": "지엔씨에너지",
+      "sector": "우량기업부",
+      "price": 29800,
+      "fair_price": 50750,
+      "mos_price": 40600,
+      "upside": 70.3,
+      "drawdown_52w": -49.5,
+      "anchor_mix": "Target+PER",
+      "score": 86,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 7.27,
+      "pbr": null,
+      "roe": 9.1,
+      "div_yield": 50.0,
+      "dps": 150,
+      "div_freq": 1,
+      "sector_pct": 96.2
+    },
+    {
+      "ticker": "144960.KQ",
+      "name": "뉴파워프라즈마",
+      "sector": "우량기업부",
+      "price": 9450,
+      "fair_price": 15585,
+      "mos_price": 12468,
+      "upside": 64.9,
+      "drawdown_52w": -41.7,
+      "anchor_mix": "PER",
+      "score": 86,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 9.1,
+      "pbr": null,
+      "roe": 12.0,
+      "div_yield": 51.0,
+      "dps": 50,
+      "div_freq": 1,
+      "sector_pct": 96.2
     },
     {
       "ticker": "271560.KS",
@@ -188,7 +251,28 @@
       "div_yield": 455.0,
       "dps": 5250,
       "div_freq": 2,
-      "sector_pct": 98.1
+      "sector_pct": 98.6
+    },
+    {
+      "ticker": "054950.KQ",
+      "name": "제이브이엠",
+      "sector": "우량기업부",
+      "price": 27650,
+      "fair_price": 41611,
+      "mos_price": 33289,
+      "upside": 50.5,
+      "drawdown_52w": -2.5,
+      "anchor_mix": "Target+PER",
+      "score": 86,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 8.43,
+      "pbr": null,
+      "roe": 14.3,
+      "div_yield": 235.0,
+      "dps": 650,
+      "div_freq": 1,
+      "sector_pct": 96.2
     },
     {
       "ticker": "030000.KS",
@@ -209,7 +293,7 @@
       "div_yield": 647.0,
       "dps": 1230,
       "div_freq": 1,
-      "sector_pct": 98.1
+      "sector_pct": 98.6
     },
     {
       "ticker": "483650.KS",
@@ -230,7 +314,7 @@
       "div_yield": 28.0,
       "dps": 403,
       "div_freq": 1,
-      "sector_pct": 96.0
+      "sector_pct": 97.0
     },
     {
       "ticker": "319660.KQ",
@@ -251,7 +335,7 @@
       "div_yield": 80.0,
       "dps": 680,
       "div_freq": 1,
-      "sector_pct": 96.2
+      "sector_pct": 94.2
     },
     {
       "ticker": "062040.KS",
@@ -272,7 +356,7 @@
       "div_yield": 95.0,
       "dps": 1250,
       "div_freq": 1,
-      "sector_pct": 96.0
+      "sector_pct": 97.0
     },
     {
       "ticker": "103590.KS",
@@ -293,7 +377,7 @@
       "div_yield": 79.0,
       "dps": 500,
       "div_freq": 1,
-      "sector_pct": 96.0
+      "sector_pct": 97.0
     },
     {
       "ticker": "030190.KS",
@@ -314,7 +398,7 @@
       "div_yield": 288.0,
       "dps": 510,
       "div_freq": 1,
-      "sector_pct": 96.0
+      "sector_pct": 97.0
     },
     {
       "ticker": "003230.KS",
@@ -335,7 +419,7 @@
       "div_yield": 54.0,
       "dps": 6400,
       "div_freq": 2,
-      "sector_pct": 96.0
+      "sector_pct": 97.0
     },
     {
       "ticker": "278470.KS",
@@ -356,7 +440,7 @@
       "div_yield": 135.0,
       "dps": 4000,
       "div_freq": 2,
-      "sector_pct": 96.0
+      "sector_pct": 97.0
     },
     {
       "ticker": "017800.KS",
@@ -377,7 +461,7 @@
       "div_yield": 2198.0,
       "dps": 15010,
       "div_freq": 4,
-      "sector_pct": 96.0
+      "sector_pct": 97.0
     },
     {
       "ticker": "028050.KS",
@@ -398,7 +482,7 @@
       "div_yield": 122.0,
       "dps": 790,
       "div_freq": 1,
-      "sector_pct": 96.0
+      "sector_pct": 97.0
     },
     {
       "ticker": "007070.KS",
@@ -419,7 +503,7 @@
       "div_yield": 287.0,
       "dps": 600,
       "div_freq": 1,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "030200.KS",
@@ -440,7 +524,7 @@
       "div_yield": 518.0,
       "dps": 2400,
       "div_freq": 4,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "006800.KS",
@@ -461,7 +545,28 @@
       "div_yield": 129.0,
       "dps": 300,
       "div_freq": 1,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
+    },
+    {
+      "ticker": "018290.KQ",
+      "name": "브이티",
+      "sector": "우량기업부",
+      "price": 11790,
+      "fair_price": 20332,
+      "mos_price": 16266,
+      "upside": 72.5,
+      "drawdown_52w": -45.4,
+      "anchor_mix": "Target+PER",
+      "score": 81,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 7.8,
+      "pbr": null,
+      "roe": 15.5,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 93.3
     },
     {
       "ticker": "011780.KS",
@@ -482,7 +587,49 @@
       "div_yield": 164.0,
       "dps": 1700,
       "div_freq": 1,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
+    },
+    {
+      "ticker": "010780.KS",
+      "name": "아이에스동서",
+      "sector": "KOSPI",
+      "price": 13000,
+      "fair_price": 22403,
+      "mos_price": 17923,
+      "upside": 72.3,
+      "drawdown_52w": -62.3,
+      "anchor_mix": "Target+PER",
+      "score": 81,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 8.08,
+      "pbr": null,
+      "roe": 4.6,
+      "div_yield": 389.0,
+      "dps": 500,
+      "div_freq": 1,
+      "sector_pct": 93.0
+    },
+    {
+      "ticker": "039130.KS",
+      "name": "하나투어",
+      "sector": "KOSPI",
+      "price": 28800,
+      "fair_price": 49527,
+      "mos_price": 39621,
+      "upside": 72.0,
+      "drawdown_52w": -44.1,
+      "anchor_mix": "Target+PER",
+      "score": 81,
+      "verdict": "저평가 우량",
+      "flags": "현금유출, 지표결측",
+      "per": 7.92,
+      "pbr": null,
+      "roe": 31.1,
+      "div_yield": 403.0,
+      "dps": 1200,
+      "div_freq": 1,
+      "sector_pct": 93.0
     },
     {
       "ticker": "006360.KS",
@@ -503,7 +650,7 @@
       "div_yield": 172.0,
       "dps": 500,
       "div_freq": 1,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "112610.KS",
@@ -524,7 +671,7 @@
       "div_yield": 241.0,
       "dps": 1000,
       "div_freq": 1,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "010140.KS",
@@ -545,7 +692,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "004800.KS",
@@ -566,7 +713,7 @@
       "div_yield": 337.0,
       "dps": 5000,
       "div_freq": 1,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "032640.KS",
@@ -587,7 +734,7 @@
       "div_yield": 463.0,
       "dps": 680,
       "div_freq": 2,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "241560.KS",
@@ -608,7 +755,7 @@
       "div_yield": 360.0,
       "dps": 1700,
       "div_freq": 4,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "011210.KS",
@@ -629,7 +776,7 @@
       "div_yield": 233.0,
       "dps": 1200,
       "div_freq": 1,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "000640.KS",
@@ -650,7 +797,7 @@
       "div_yield": 161.0,
       "dps": 1700,
       "div_freq": 2,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "259960.KS",
@@ -671,7 +818,28 @@
       "div_yield": 111.0,
       "dps": 2240,
       "div_freq": 1,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
+    },
+    {
+      "ticker": "272450.KS",
+      "name": "진에어",
+      "sector": "KOSPI",
+      "price": 7470,
+      "fair_price": 11841,
+      "mos_price": 9473,
+      "upside": 58.5,
+      "drawdown_52w": -26.7,
+      "anchor_mix": "Target+PER",
+      "score": 81,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 7.22,
+      "pbr": null,
+      "roe": 17.9,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 93.0
     },
     {
       "ticker": "005300.KS",
@@ -692,7 +860,28 @@
       "div_yield": 333.0,
       "dps": 3400,
       "div_freq": 1,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
+    },
+    {
+      "ticker": "060980.KS",
+      "name": "HL홀딩스",
+      "sector": "KOSPI",
+      "price": 38500,
+      "fair_price": 58085,
+      "mos_price": 46468,
+      "upside": 50.9,
+      "drawdown_52w": -27.1,
+      "anchor_mix": "Target+PER",
+      "score": 81,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 9.93,
+      "pbr": null,
+      "roe": 2.6,
+      "div_yield": 895.0,
+      "dps": 3100,
+      "div_freq": 2,
+      "sector_pct": 93.0
     },
     {
       "ticker": "138040.KS",
@@ -713,7 +902,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "035250.KS",
@@ -734,7 +923,7 @@
       "div_yield": 724.0,
       "dps": 950,
       "div_freq": 1,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "280360.KS",
@@ -755,7 +944,7 @@
       "div_yield": 226.0,
       "dps": 3300,
       "div_freq": 1,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
     },
     {
       "ticker": "012330.KS",
@@ -776,7 +965,28 @@
       "div_yield": 170.0,
       "dps": 6500,
       "div_freq": 2,
-      "sector_pct": 91.4
+      "sector_pct": 93.0
+    },
+    {
+      "ticker": "033240.KS",
+      "name": "자화전자",
+      "sector": "KOSPI",
+      "price": 24800,
+      "fair_price": 34378,
+      "mos_price": 27502,
+      "upside": 38.6,
+      "drawdown_52w": -58.7,
+      "anchor_mix": "Target+PER",
+      "score": 81,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 7.71,
+      "pbr": null,
+      "roe": 19.8,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 93.0
     },
     {
       "ticker": "064350.KS",
@@ -797,7 +1007,7 @@
       "div_yield": 88.0,
       "dps": 600,
       "div_freq": 1,
-      "sector_pct": 87.1
+      "sector_pct": 89.1
     },
     {
       "ticker": "009450.KS",
@@ -818,7 +1028,7 @@
       "div_yield": 119.0,
       "dps": 750,
       "div_freq": 1,
-      "sector_pct": 87.1
+      "sector_pct": 89.1
     },
     {
       "ticker": "329180.KS",
@@ -839,7 +1049,7 @@
       "div_yield": 382.0,
       "dps": 10080,
       "div_freq": 2,
-      "sector_pct": 87.1
+      "sector_pct": 89.1
     },
     {
       "ticker": "257720.KQ",
@@ -860,7 +1070,7 @@
       "div_yield": 100.0,
       "dps": 306,
       "div_freq": 1,
-      "sector_pct": 94.2
+      "sector_pct": 91.8
     },
     {
       "ticker": "014680.KS",
@@ -881,7 +1091,7 @@
       "div_yield": 136.0,
       "dps": 2600,
       "div_freq": 1,
-      "sector_pct": 87.1
+      "sector_pct": 89.1
     },
     {
       "ticker": "017670.KS",
@@ -902,7 +1112,7 @@
       "div_yield": 462.0,
       "dps": 3320,
       "div_freq": 3,
-      "sector_pct": 87.1
+      "sector_pct": 89.1
     },
     {
       "ticker": "033780.KS",
@@ -923,7 +1133,28 @@
       "div_yield": 407.0,
       "dps": 6600,
       "div_freq": 2,
-      "sector_pct": 87.1
+      "sector_pct": 89.1
+    },
+    {
+      "ticker": "376300.KQ",
+      "name": "디어유",
+      "sector": "우량기업부",
+      "price": 21000,
+      "fair_price": 26614,
+      "mos_price": 21291,
+      "upside": 26.7,
+      "drawdown_52w": -54.2,
+      "anchor_mix": "Target+PER",
+      "score": 79,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 12.98,
+      "pbr": null,
+      "roe": 9.4,
+      "div_yield": 154.0,
+      "dps": 316,
+      "div_freq": 1,
+      "sector_pct": 91.8
     },
     {
       "ticker": "161890.KS",
@@ -944,7 +1175,7 @@
       "div_yield": 63.0,
       "dps": 864,
       "div_freq": 1,
-      "sector_pct": 87.1
+      "sector_pct": 89.1
     },
     {
       "ticker": "281820.KS",
@@ -965,7 +1196,7 @@
       "div_yield": 41.0,
       "dps": 450,
       "div_freq": 1,
-      "sector_pct": 85.7
+      "sector_pct": 88.1
     },
     {
       "ticker": "298040.KS",
@@ -986,7 +1217,7 @@
       "div_yield": 35.0,
       "dps": 7500,
       "div_freq": 1,
-      "sector_pct": 85.1
+      "sector_pct": 87.7
     },
     {
       "ticker": "267260.KS",
@@ -1007,7 +1238,7 @@
       "div_yield": 172.0,
       "dps": 9100,
       "div_freq": 4,
-      "sector_pct": 85.1
+      "sector_pct": 87.7
     },
     {
       "ticker": "003850.KS",
@@ -1028,7 +1259,7 @@
       "div_yield": 181.0,
       "dps": 160,
       "div_freq": 1,
-      "sector_pct": 84.3
+      "sector_pct": 87.0
     },
     {
       "ticker": "006260.KS",
@@ -1049,7 +1280,7 @@
       "div_yield": 114.0,
       "dps": 2500,
       "div_freq": 1,
-      "sector_pct": 84.3
+      "sector_pct": 87.0
     },
     {
       "ticker": "000810.KS",
@@ -1070,7 +1301,7 @@
       "div_yield": 376.0,
       "dps": 19500,
       "div_freq": 1,
-      "sector_pct": 84.3
+      "sector_pct": 87.0
     },
     {
       "ticker": "175330.KS",
@@ -1091,7 +1322,7 @@
       "div_yield": 717.0,
       "dps": 1602,
       "div_freq": 4,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "111770.KS",
@@ -1112,7 +1343,7 @@
       "div_yield": 379.0,
       "dps": 2450,
       "div_freq": 2,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "000990.KS",
@@ -1133,7 +1364,7 @@
       "div_yield": 103.0,
       "dps": 810,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "000270.KS",
@@ -1154,7 +1385,7 @@
       "div_yield": 708.0,
       "dps": 6800,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "171090.KQ",
@@ -1196,7 +1427,7 @@
       "div_yield": 343.0,
       "dps": 684,
       "div_freq": 2,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "214320.KS",
@@ -1217,7 +1448,28 @@
       "div_yield": 708.0,
       "dps": 1175,
       "div_freq": 2,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
+    },
+    {
+      "ticker": "114090.KS",
+      "name": "GKL",
+      "sector": "KOSPI",
+      "price": 6720,
+      "fair_price": 13292,
+      "mos_price": 10634,
+      "upside": 97.8,
+      "drawdown_52w": -56.3,
+      "anchor_mix": "Target+PER",
+      "score": 74,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 6.91,
+      "pbr": null,
+      "roe": 8.8,
+      "div_yield": 612.0,
+      "dps": 414,
+      "div_freq": 2,
+      "sector_pct": 82.6
     },
     {
       "ticker": "166090.KQ",
@@ -1259,7 +1511,7 @@
       "div_yield": 383.0,
       "dps": 3100,
       "div_freq": 4,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "086790.KS",
@@ -1280,7 +1532,7 @@
       "div_yield": 454.0,
       "dps": 4831,
       "div_freq": 4,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "005850.KS",
@@ -1301,7 +1553,7 @@
       "div_yield": 529.0,
       "dps": 2770,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "192080.KS",
@@ -1322,7 +1574,7 @@
       "div_yield": 207.0,
       "dps": 1200,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "005180.KS",
@@ -1343,7 +1595,28 @@
       "div_yield": 403.0,
       "dps": 3300,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
+    },
+    {
+      "ticker": "178920.KS",
+      "name": "PI첨단소재",
+      "sector": "KOSPI",
+      "price": 14460,
+      "fair_price": 26721,
+      "mos_price": 21376,
+      "upside": 84.8,
+      "drawdown_52w": -55.0,
+      "anchor_mix": "Target+PER",
+      "score": 74,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 7.56,
+      "pbr": null,
+      "roe": 11.4,
+      "div_yield": 246.0,
+      "dps": 350,
+      "div_freq": 1,
+      "sector_pct": 82.6
     },
     {
       "ticker": "105560.KS",
@@ -1364,7 +1637,7 @@
       "div_yield": 374.0,
       "dps": 5070,
       "div_freq": 4,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "011070.KS",
@@ -1385,7 +1658,7 @@
       "div_yield": 60.0,
       "dps": 1880,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "192400.KS",
@@ -1406,7 +1679,7 @@
       "div_yield": 604.0,
       "dps": 1550,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "353200.KS",
@@ -1427,7 +1700,7 @@
       "div_yield": 60.0,
       "dps": 500,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "007660.KS",
@@ -1448,7 +1721,7 @@
       "div_yield": 30.0,
       "dps": 230,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "252990.KQ",
@@ -1511,7 +1784,7 @@
       "div_yield": 178.0,
       "dps": 2630,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "251270.KS",
@@ -1532,7 +1805,7 @@
       "div_yield": 287.0,
       "dps": 876,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "004370.KS",
@@ -1553,7 +1826,7 @@
       "div_yield": 174.0,
       "dps": 6000,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "066570.KS",
@@ -1574,7 +1847,7 @@
       "div_yield": 90.0,
       "dps": 1350,
       "div_freq": 2,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "051600.KS",
@@ -1595,7 +1868,7 @@
       "div_yield": 460.0,
       "dps": 1651,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "185750.KS",
@@ -1616,7 +1889,7 @@
       "div_yield": 79.0,
       "dps": 500,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "028260.KS",
@@ -1637,7 +1910,7 @@
       "div_yield": 99.0,
       "dps": 2800,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "204320.KS",
@@ -1658,7 +1931,7 @@
       "div_yield": 186.0,
       "dps": 750,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "002380.KS",
@@ -1679,7 +1952,7 @@
       "div_yield": 340.0,
       "dps": 15000,
       "div_freq": 2,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "253590.KQ",
@@ -1721,7 +1994,28 @@
       "div_yield": 313.0,
       "dps": 3100,
       "div_freq": 2,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
+    },
+    {
+      "ticker": "294570.KQ",
+      "name": "쿠콘",
+      "sector": "우량기업부",
+      "price": 33950,
+      "fair_price": 42615,
+      "mos_price": 34092,
+      "upside": 25.5,
+      "drawdown_52w": -14.8,
+      "anchor_mix": "PER",
+      "score": 74,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 11.95,
+      "pbr": null,
+      "roe": 4.4,
+      "div_yield": 86.0,
+      "dps": 300,
+      "div_freq": 1,
+      "sector_pct": 87.5
     },
     {
       "ticker": "004020.KS",
@@ -1742,7 +2036,7 @@
       "div_yield": 170.0,
       "dps": 500,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "300720.KS",
@@ -1763,7 +2057,7 @@
       "div_yield": 650.0,
       "dps": 1000,
       "div_freq": 1,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "395400.KS",
@@ -1784,7 +2078,7 @@
       "div_yield": 584.0,
       "dps": 288,
       "div_freq": 4,
-      "sector_pct": 78.7
+      "sector_pct": 82.6
     },
     {
       "ticker": "356860.KQ",
@@ -1826,7 +2120,7 @@
       "div_yield": 217.0,
       "dps": 460,
       "div_freq": 1,
-      "sector_pct": 73.4
+      "sector_pct": 78.5
     },
     {
       "ticker": "012630.KS",
@@ -1847,7 +2141,28 @@
       "div_yield": 208.0,
       "dps": 450,
       "div_freq": 1,
-      "sector_pct": 73.1
+      "sector_pct": 78.2
+    },
+    {
+      "ticker": "214430.KQ",
+      "name": "아이쓰리시스템",
+      "sector": "우량기업부",
+      "price": 57900,
+      "fair_price": 56625,
+      "mos_price": 45300,
+      "upside": -2.2,
+      "drawdown_52w": -58.0,
+      "anchor_mix": "PER",
+      "score": 72,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 15.34,
+      "pbr": null,
+      "roe": 15.7,
+      "div_yield": 82.0,
+      "dps": 450,
+      "div_freq": 1,
+      "sector_pct": 83.7
     },
     {
       "ticker": "034230.KS",
@@ -1868,7 +2183,7 @@
       "div_yield": 163.0,
       "dps": 150,
       "div_freq": 1,
-      "sector_pct": 71.7
+      "sector_pct": 77.1
     },
     {
       "ticker": "005380.KS",
@@ -1889,7 +2204,7 @@
       "div_yield": 376.0,
       "dps": 10000,
       "div_freq": 4,
-      "sector_pct": 71.7
+      "sector_pct": 77.1
     },
     {
       "ticker": "003540.KS",
@@ -1910,7 +2225,7 @@
       "div_yield": 553.0,
       "dps": 1200,
       "div_freq": 1,
-      "sector_pct": 71.7
+      "sector_pct": 77.1
     },
     {
       "ticker": "042660.KS",
@@ -1931,7 +2246,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 71.7
+      "sector_pct": 77.1
     },
     {
       "ticker": "029780.KS",
@@ -1952,7 +2267,7 @@
       "div_yield": 684.0,
       "dps": 2800,
       "div_freq": 1,
-      "sector_pct": 71.7
+      "sector_pct": 77.1
     },
     {
       "ticker": "298050.KS",
@@ -1973,7 +2288,7 @@
       "div_yield": 134.0,
       "dps": 2500,
       "div_freq": 1,
-      "sector_pct": 71.7
+      "sector_pct": 77.1
     },
     {
       "ticker": "032830.KS",
@@ -1994,7 +2309,28 @@
       "div_yield": 216.0,
       "dps": 5300,
       "div_freq": 1,
-      "sector_pct": 71.7
+      "sector_pct": 77.1
+    },
+    {
+      "ticker": "027410.KS",
+      "name": "BGF",
+      "sector": "KOSPI",
+      "price": 5250,
+      "fair_price": 7428,
+      "mos_price": 5942,
+      "upside": 41.5,
+      "drawdown_52w": -3.1,
+      "anchor_mix": "Target+PER",
+      "score": 71,
+      "verdict": "저평가 우량",
+      "flags": "현금유출, 지표결측",
+      "per": 7.99,
+      "pbr": null,
+      "roe": 2.6,
+      "div_yield": 292.0,
+      "dps": 130,
+      "div_freq": 1,
+      "sector_pct": 77.1
     },
     {
       "ticker": "005440.KS",
@@ -2015,7 +2351,7 @@
       "div_yield": 259.0,
       "dps": 300,
       "div_freq": 2,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "024110.KS",
@@ -2036,7 +2372,49 @@
       "div_yield": 722.0,
       "dps": 1258,
       "div_freq": 2,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
+    },
+    {
+      "ticker": "100840.KS",
+      "name": "SNT에너지",
+      "sector": "KOSPI",
+      "price": 27100,
+      "fair_price": 57093,
+      "mos_price": 45674,
+      "upside": 110.7,
+      "drawdown_52w": -59.8,
+      "anchor_mix": "Target+PER",
+      "score": 69,
+      "verdict": "저평가 우량",
+      "flags": "현금유출, 지표결측",
+      "per": 6.99,
+      "pbr": null,
+      "roe": 21.7,
+      "div_yield": 230.0,
+      "dps": 600,
+      "div_freq": 4,
+      "sector_pct": 73.2
+    },
+    {
+      "ticker": "014830.KS",
+      "name": "유니드",
+      "sector": "KOSPI",
+      "price": 54300,
+      "fair_price": 114046,
+      "mos_price": 91237,
+      "upside": 110.0,
+      "drawdown_52w": -46.6,
+      "anchor_mix": "Target+PER",
+      "score": 69,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 5.35,
+      "pbr": null,
+      "roe": 6.0,
+      "div_yield": 377.0,
+      "dps": 2000,
+      "div_freq": 1,
+      "sector_pct": 73.2
     },
     {
       "ticker": "089030.KQ",
@@ -2078,7 +2456,7 @@
       "div_yield": 376.0,
       "dps": 2400,
       "div_freq": 2,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "004170.KS",
@@ -2099,7 +2477,7 @@
       "div_yield": 432.0,
       "dps": 10400,
       "div_freq": 4,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "071970.KS",
@@ -2120,7 +2498,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "000240.KS",
@@ -2141,7 +2519,7 @@
       "div_yield": 521.0,
       "dps": 1130,
       "div_freq": 2,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "005830.KS",
@@ -2162,7 +2540,7 @@
       "div_yield": 483.0,
       "dps": 7600,
       "div_freq": 1,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "029460.KS",
@@ -2183,7 +2561,7 @@
       "div_yield": 74.0,
       "dps": 430,
       "div_freq": 1,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "000120.KS",
@@ -2204,7 +2582,7 @@
       "div_yield": 113.0,
       "dps": 757,
       "div_freq": 1,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "069620.KS",
@@ -2225,7 +2603,7 @@
       "div_yield": 63.0,
       "dps": 600,
       "div_freq": 1,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "316140.KS",
@@ -2246,7 +2624,7 @@
       "div_yield": 491.0,
       "dps": 1420,
       "div_freq": 4,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "031210.KS",
@@ -2267,7 +2645,7 @@
       "div_yield": 1121.0,
       "dps": 3868,
       "div_freq": 3,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "322000.KS",
@@ -2288,7 +2666,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "064960.KS",
@@ -2309,7 +2687,7 @@
       "div_yield": 308.0,
       "dps": 800,
       "div_freq": 4,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "005940.KS",
@@ -2330,7 +2708,28 @@
       "div_yield": 552.0,
       "dps": 1300,
       "div_freq": 1,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
+    },
+    {
+      "ticker": "108320.KS",
+      "name": "LX세미콘",
+      "sector": "KOSPI",
+      "price": 23900,
+      "fair_price": 44271,
+      "mos_price": 35417,
+      "upside": 85.2,
+      "drawdown_52w": -64.5,
+      "anchor_mix": "Target+PER",
+      "score": 69,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 7.14,
+      "pbr": null,
+      "roe": 3.3,
+      "div_yield": 644.0,
+      "dps": 1500,
+      "div_freq": 1,
+      "sector_pct": 73.2
     },
     {
       "ticker": "002790.KS",
@@ -2351,7 +2750,7 @@
       "div_yield": 139.0,
       "dps": 400,
       "div_freq": 1,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "093370.KS",
@@ -2372,7 +2771,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
+    },
+    {
+      "ticker": "101930.KQ",
+      "name": "인화정공",
+      "sector": "우량기업부",
+      "price": 7090,
+      "fair_price": 10605,
+      "mos_price": 8484,
+      "upside": 49.6,
+      "drawdown_52w": -58.3,
+      "anchor_mix": "PER",
+      "score": 69,
+      "verdict": "저평가 우량",
+      "flags": "현금유출, 지표결측",
+      "per": 10.03,
+      "pbr": null,
+      "roe": 11.2,
+      "div_yield": 138.0,
+      "dps": 100,
+      "div_freq": 1,
+      "sector_pct": 82.2
     },
     {
       "ticker": "012450.KS",
@@ -2393,7 +2813,7 @@
       "div_yield": 107.0,
       "dps": 7000,
       "div_freq": 1,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "007810.KS",
@@ -2414,7 +2834,7 @@
       "div_yield": 13.0,
       "dps": 100,
       "div_freq": 1,
-      "sector_pct": 67.1
+      "sector_pct": 73.2
     },
     {
       "ticker": "145020.KQ",
@@ -2435,7 +2855,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 80.8
+      "sector_pct": 82.2
     },
     {
       "ticker": "462870.KS",
@@ -2456,7 +2876,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 63.6
+      "sector_pct": 70.2
     },
     {
       "ticker": "086900.KQ",
@@ -2477,7 +2897,7 @@
       "div_yield": 158.0,
       "dps": 1200,
       "div_freq": 1,
-      "sector_pct": 78.8
+      "sector_pct": 80.8
     },
     {
       "ticker": "402340.KS",
@@ -2498,7 +2918,7 @@
       "div_yield": 22.0,
       "dps": 1550,
       "div_freq": 1,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "000660.KS",
@@ -2519,7 +2939,7 @@
       "div_yield": 192.0,
       "dps": 22625,
       "div_freq": 4,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "005930.KS",
@@ -2540,7 +2960,7 @@
       "div_yield": 1058.0,
       "dps": 18404,
       "div_freq": 4,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "005935.KS",
@@ -2561,7 +2981,7 @@
       "div_yield": 1251.0,
       "dps": 18404,
       "div_freq": 4,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "034730.KS",
@@ -2582,7 +3002,28 @@
       "div_yield": 146.0,
       "dps": 8000,
       "div_freq": 2,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
+    },
+    {
+      "ticker": "194370.KS",
+      "name": "제이에스코퍼레이션",
+      "sector": "KOSPI",
+      "price": 12150,
+      "fair_price": 43890,
+      "mos_price": 35112,
+      "upside": 261.2,
+      "drawdown_52w": -24.5,
+      "anchor_mix": "Target+PER",
+      "score": 67,
+      "verdict": "저평가 우량",
+      "flags": "과대괴리, 지표결측",
+      "per": 2.79,
+      "pbr": null,
+      "roe": 15.7,
+      "div_yield": 609.0,
+      "dps": 700,
+      "div_freq": 2,
+      "sector_pct": 67.7
     },
     {
       "ticker": "017960.KS",
@@ -2603,7 +3044,7 @@
       "div_yield": 77.0,
       "dps": 100,
       "div_freq": 2,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "267250.KS",
@@ -2624,7 +3065,7 @@
       "div_yield": 348.0,
       "dps": 5200,
       "div_freq": 4,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "071050.KS",
@@ -2645,7 +3086,7 @@
       "div_yield": 642.0,
       "dps": 8690,
       "div_freq": 1,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "089970.KQ",
@@ -2666,7 +3107,28 @@
       "div_yield": 258.0,
       "dps": 900,
       "div_freq": 1,
-      "sector_pct": 76.9
+      "sector_pct": 79.3
+    },
+    {
+      "ticker": "075580.KS",
+      "name": "세진중공업",
+      "sector": "KOSPI",
+      "price": 7170,
+      "fair_price": 18085,
+      "mos_price": 14468,
+      "upside": 152.2,
+      "drawdown_52w": -67.6,
+      "anchor_mix": "Target+PER",
+      "score": 67,
+      "verdict": "저평가 우량",
+      "flags": "과대괴리, 지표결측",
+      "per": 6.09,
+      "pbr": null,
+      "roe": 25.3,
+      "div_yield": 327.0,
+      "dps": 225,
+      "div_freq": 1,
+      "sector_pct": 67.7
     },
     {
       "ticker": "009540.KS",
@@ -2687,7 +3149,7 @@
       "div_yield": 627.0,
       "dps": 15600,
       "div_freq": 2,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "439260.KS",
@@ -2708,7 +3170,28 @@
       "div_yield": 64.0,
       "dps": 250,
       "div_freq": 1,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
+    },
+    {
+      "ticker": "215200.KQ",
+      "name": "메가스터디교육",
+      "sector": "우량기업부",
+      "price": 42500,
+      "fair_price": 97489,
+      "mos_price": 77991,
+      "upside": 129.4,
+      "drawdown_52w": -16.3,
+      "anchor_mix": "Target+PER",
+      "score": 67,
+      "verdict": "저평가 우량",
+      "flags": "과대괴리, 지표결측",
+      "per": 4.72,
+      "pbr": null,
+      "roe": 17.0,
+      "div_yield": 1017.0,
+      "dps": 4000,
+      "div_freq": 2,
+      "sector_pct": 79.3
     },
     {
       "ticker": "383220.KS",
@@ -2729,7 +3212,7 @@
       "div_yield": 445.0,
       "dps": 2700,
       "div_freq": 1,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "042700.KS",
@@ -2750,7 +3233,7 @@
       "div_yield": 47.0,
       "dps": 800,
       "div_freq": 1,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "365550.KS",
@@ -2771,7 +3254,7 @@
       "div_yield": 1078.0,
       "dps": 278,
       "div_freq": 1,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "229640.KS",
@@ -2792,7 +3275,7 @@
       "div_yield": 61.0,
       "dps": 250,
       "div_freq": 1,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "326030.KS",
@@ -2813,7 +3296,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "035720.KS",
@@ -2834,7 +3317,7 @@
       "div_yield": 25.0,
       "dps": 75,
       "div_freq": 1,
-      "sector_pct": 60.7
+      "sector_pct": 67.7
     },
     {
       "ticker": "097950.KS",
@@ -2855,7 +3338,7 @@
       "div_yield": 330.0,
       "dps": 6000,
       "div_freq": 4,
-      "sector_pct": 57.5
+      "sector_pct": 65.0
     },
     {
       "ticker": "001040.KS",
@@ -2876,7 +3359,28 @@
       "div_yield": 269.0,
       "dps": 3300,
       "div_freq": 1,
-      "sector_pct": 57.5
+      "sector_pct": 65.0
+    },
+    {
+      "ticker": "079900.KS",
+      "name": "전진건설로봇",
+      "sector": "KOSPI",
+      "price": 37750,
+      "fair_price": 39867,
+      "mos_price": 31893,
+      "upside": 5.6,
+      "drawdown_52w": -49.2,
+      "anchor_mix": "Target+PER",
+      "score": 66,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 19.94,
+      "pbr": null,
+      "roe": 14.3,
+      "div_yield": 351.0,
+      "dps": 1389,
+      "div_freq": 2,
+      "sector_pct": 65.0
     },
     {
       "ticker": "499790.KS",
@@ -2897,7 +3401,28 @@
       "div_yield": 126.0,
       "dps": 350,
       "div_freq": 1,
-      "sector_pct": 55.8
+      "sector_pct": 63.2
+    },
+    {
+      "ticker": "484870.KS",
+      "name": "엠앤씨솔루션",
+      "sector": "KOSPI",
+      "price": 15120,
+      "fair_price": 28113,
+      "mos_price": 22491,
+      "upside": 85.9,
+      "drawdown_52w": -76.3,
+      "anchor_mix": "Target+PER",
+      "score": 65,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 7.5,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 563.0,
+      "dps": 830,
+      "div_freq": 1,
+      "sector_pct": 63.2
     },
     {
       "ticker": "443060.KS",
@@ -2918,7 +3443,7 @@
       "div_yield": 226.0,
       "dps": 4550,
       "div_freq": 4,
-      "sector_pct": 55.8
+      "sector_pct": 63.2
     },
     {
       "ticker": "007340.KS",
@@ -2939,7 +3464,7 @@
       "div_yield": 222.0,
       "dps": 1000,
       "div_freq": 2,
-      "sector_pct": 55.8
+      "sector_pct": 63.2
     },
     {
       "ticker": "268280.KS",
@@ -2960,7 +3485,7 @@
       "div_yield": 254.0,
       "dps": 3400,
       "div_freq": 2,
-      "sector_pct": 55.8
+      "sector_pct": 63.2
     },
     {
       "ticker": "071055.KS",
@@ -2981,7 +3506,7 @@
       "div_yield": 813.0,
       "dps": 8752,
       "div_freq": 1,
-      "sector_pct": 55.8
+      "sector_pct": 63.2
     },
     {
       "ticker": "001060.KS",
@@ -3002,7 +3527,7 @@
       "div_yield": 267.0,
       "dps": 650,
       "div_freq": 1,
-      "sector_pct": 55.8
+      "sector_pct": 63.2
     },
     {
       "ticker": "002960.KS",
@@ -3023,7 +3548,112 @@
       "div_yield": 802.0,
       "dps": 34000,
       "div_freq": 1,
-      "sector_pct": 55.8
+      "sector_pct": 63.2
+    },
+    {
+      "ticker": "211050.KQ",
+      "name": "인카금융서비스",
+      "sector": "우량기업부",
+      "price": 10560,
+      "fair_price": 10560,
+      "mos_price": 8448,
+      "upside": 0.0,
+      "drawdown_52w": -39.1,
+      "anchor_mix": "현재가",
+      "score": 65,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 36.0,
+      "div_yield": 364.0,
+      "dps": 370,
+      "div_freq": 1,
+      "sector_pct": 77.4
+    },
+    {
+      "ticker": "034950.KQ",
+      "name": "한국기업평가",
+      "sector": "우량기업부",
+      "price": 98100,
+      "fair_price": 98100,
+      "mos_price": 78480,
+      "upside": 0.0,
+      "drawdown_52w": -14.7,
+      "anchor_mix": "현재가",
+      "score": 65,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 21.8,
+      "div_yield": 820.0,
+      "dps": 8009,
+      "div_freq": 1,
+      "sector_pct": 77.4
+    },
+    {
+      "ticker": "009160.KS",
+      "name": "SIMPAC",
+      "sector": "KOSPI",
+      "price": 5800,
+      "fair_price": 5800,
+      "mos_price": 4640,
+      "upside": 0.0,
+      "drawdown_52w": -15.9,
+      "anchor_mix": "현재가",
+      "score": 65,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 20.0,
+      "div_yield": 518.0,
+      "dps": 300,
+      "div_freq": 1,
+      "sector_pct": 63.2
+    },
+    {
+      "ticker": "170920.KQ",
+      "name": "엘티씨",
+      "sector": "벤처기업부",
+      "price": 36250,
+      "fair_price": 36250,
+      "mos_price": 29000,
+      "upside": 0.0,
+      "drawdown_52w": -40.3,
+      "anchor_mix": "현재가",
+      "score": 65,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 24.4,
+      "div_yield": 25.0,
+      "dps": 100,
+      "div_freq": 1,
+      "sector_pct": 100.0
+    },
+    {
+      "ticker": "130660.KS",
+      "name": "한전산업",
+      "sector": "KOSPI",
+      "price": 9570,
+      "fair_price": 9570,
+      "mos_price": 7656,
+      "upside": 0.0,
+      "drawdown_52w": -65.6,
+      "anchor_mix": "현재가",
+      "score": 65,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 18.7,
+      "div_yield": 399.0,
+      "dps": 377,
+      "div_freq": 1,
+      "sector_pct": 63.2
     },
     {
       "ticker": "064400.KS",
@@ -3044,7 +3674,7 @@
       "div_yield": 200.0,
       "dps": 1850,
       "div_freq": 2,
-      "sector_pct": 55.8
+      "sector_pct": 63.2
     },
     {
       "ticker": "018670.KS",
@@ -3065,7 +3695,7 @@
       "div_yield": 456.0,
       "dps": 9000,
       "div_freq": 2,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "267270.KS",
@@ -3086,7 +3716,7 @@
       "div_yield": 64.0,
       "dps": 550,
       "div_freq": 1,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "003690.KS",
@@ -3107,7 +3737,7 @@
       "div_yield": 481.0,
       "dps": 570,
       "div_freq": 1,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "103140.KS",
@@ -3128,7 +3758,7 @@
       "div_yield": 326.0,
       "dps": 1700,
       "div_freq": 1,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "074600.KQ",
@@ -3149,7 +3779,28 @@
       "div_yield": 51.0,
       "dps": 130,
       "div_freq": 1,
-      "sector_pct": 74.0
+      "sector_pct": 75.5
+    },
+    {
+      "ticker": "033640.KQ",
+      "name": "네패스",
+      "sector": "중견기업부",
+      "price": 17870,
+      "fair_price": 33969,
+      "mos_price": 27175,
+      "upside": 90.1,
+      "drawdown_52w": -56.6,
+      "anchor_mix": "Target+PER",
+      "score": 64,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": 9.59,
+      "pbr": null,
+      "roe": 11.3,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 97.4
     },
     {
       "ticker": "195870.KS",
@@ -3170,7 +3821,7 @@
       "div_yield": 192.0,
       "dps": 900,
       "div_freq": 1,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "425420.KQ",
@@ -3191,7 +3842,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 74.0
+      "sector_pct": 75.5
     },
     {
       "ticker": "010060.KS",
@@ -3212,7 +3863,7 @@
       "div_yield": 53.0,
       "dps": 1000,
       "div_freq": 1,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "005490.KS",
@@ -3233,7 +3884,7 @@
       "div_yield": 293.0,
       "dps": 8000,
       "div_freq": 4,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "100090.KS",
@@ -3254,7 +3905,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "008770.KS",
@@ -3275,7 +3926,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "000720.KS",
@@ -3296,7 +3947,7 @@
       "div_yield": 106.0,
       "dps": 800,
       "div_freq": 1,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "000080.KS",
@@ -3317,7 +3968,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
+    },
+    {
+      "ticker": "460860.KS",
+      "name": "동국제강",
+      "sector": "KOSPI",
+      "price": 9460,
+      "fair_price": 12281,
+      "mos_price": 9825,
+      "upside": 29.8,
+      "drawdown_52w": -46.6,
+      "anchor_mix": "Target+PER",
+      "score": 64,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": 10.78,
+      "pbr": null,
+      "roe": 0.6,
+      "div_yield": 436.0,
+      "dps": 400,
+      "div_freq": 2,
+      "sector_pct": 60.0
     },
     {
       "ticker": "458870.KQ",
@@ -3359,7 +4031,7 @@
       "div_yield": 319.0,
       "dps": 1200,
       "div_freq": 1,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "181710.KS",
@@ -3380,7 +4052,7 @@
       "div_yield": 81.0,
       "dps": 500,
       "div_freq": 1,
-      "sector_pct": 52.1
+      "sector_pct": 60.0
     },
     {
       "ticker": "011200.KS",
@@ -3401,7 +4073,7 @@
       "div_yield": 310.0,
       "dps": 700,
       "div_freq": 1,
-      "sector_pct": 49.7
+      "sector_pct": 58.0
     },
     {
       "ticker": "071320.KS",
@@ -3422,7 +4094,28 @@
       "div_yield": 962.0,
       "dps": 6157,
       "div_freq": 1,
-      "sector_pct": 48.6
+      "sector_pct": 57.1
+    },
+    {
+      "ticker": "005810.KS",
+      "name": "풍산홀딩스",
+      "sector": "KOSPI",
+      "price": 34950,
+      "fair_price": 89945,
+      "mos_price": 71956,
+      "upside": 157.4,
+      "drawdown_52w": -42.6,
+      "anchor_mix": "Target+PER",
+      "score": 62,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": 4.0,
+      "pbr": null,
+      "roe": 10.0,
+      "div_yield": 474.0,
+      "dps": 1600,
+      "div_freq": 1,
+      "sector_pct": 57.1
     },
     {
       "ticker": "078930.KS",
@@ -3443,7 +4136,28 @@
       "div_yield": 410.0,
       "dps": 3000,
       "div_freq": 1,
-      "sector_pct": 48.6
+      "sector_pct": 57.1
+    },
+    {
+      "ticker": "013030.KQ",
+      "name": "하이록코리아",
+      "sector": "우량기업부",
+      "price": 32800,
+      "fair_price": 80805,
+      "mos_price": 64644,
+      "upside": 146.4,
+      "drawdown_52w": -31.8,
+      "anchor_mix": "PER",
+      "score": 62,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": 6.09,
+      "pbr": null,
+      "roe": 11.7,
+      "div_yield": 428.0,
+      "dps": 1350,
+      "div_freq": 1,
+      "sector_pct": 72.6
     },
     {
       "ticker": "028670.KS",
@@ -3464,7 +4178,7 @@
       "div_yield": 303.0,
       "dps": 150,
       "div_freq": 1,
-      "sector_pct": 48.6
+      "sector_pct": 57.1
     },
     {
       "ticker": "081660.KS",
@@ -3485,7 +4199,49 @@
       "div_yield": 661.0,
       "dps": 2000,
       "div_freq": 2,
-      "sector_pct": 48.6
+      "sector_pct": 57.1
+    },
+    {
+      "ticker": "036800.KQ",
+      "name": "나이스정보통신",
+      "sector": "우량기업부",
+      "price": 7860,
+      "fair_price": 17724,
+      "mos_price": 14179,
+      "upside": 125.5,
+      "drawdown_52w": -10.2,
+      "anchor_mix": "Target+PER",
+      "score": 62,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": 4.63,
+      "pbr": null,
+      "roe": 12.9,
+      "div_yield": 279.0,
+      "dps": 220,
+      "div_freq": 1,
+      "sector_pct": 72.6
+    },
+    {
+      "ticker": "104830.KQ",
+      "name": "원익머트리얼즈",
+      "sector": "우량기업부",
+      "price": 31350,
+      "fair_price": 70277,
+      "mos_price": 56221,
+      "upside": 124.2,
+      "drawdown_52w": -44.1,
+      "anchor_mix": "Target+PER",
+      "score": 62,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": 5.65,
+      "pbr": null,
+      "roe": 10.5,
+      "div_yield": 155.0,
+      "dps": 500,
+      "div_freq": 1,
+      "sector_pct": 72.6
     },
     {
       "ticker": "009150.KS",
@@ -3506,7 +4262,7 @@
       "div_yield": 25.0,
       "dps": 2350,
       "div_freq": 1,
-      "sector_pct": 48.6
+      "sector_pct": 57.1
     },
     {
       "ticker": "039030.KQ",
@@ -3527,7 +4283,28 @@
       "div_yield": 40.0,
       "dps": 1200,
       "div_freq": 1,
-      "sector_pct": 71.2
+      "sector_pct": 72.6
+    },
+    {
+      "ticker": "064290.KQ",
+      "name": "인텍플러스",
+      "sector": "중견기업부",
+      "price": 40050,
+      "fair_price": 71568,
+      "mos_price": 57254,
+      "upside": 78.7,
+      "drawdown_52w": -38.1,
+      "anchor_mix": "Target+PER",
+      "score": 61,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": 9.67,
+      "pbr": null,
+      "roe": 2.6,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 94.7
     },
     {
       "ticker": "003490.KS",
@@ -3548,7 +4325,28 @@
       "div_yield": 245.0,
       "dps": 750,
       "div_freq": 1,
-      "sector_pct": 47.2
+      "sector_pct": 55.8
+    },
+    {
+      "ticker": "001230.KS",
+      "name": "동국홀딩스",
+      "sector": "KOSPI",
+      "price": 2080,
+      "fair_price": 2918,
+      "mos_price": 2334,
+      "upside": 40.3,
+      "drawdown_52w": -18.3,
+      "anchor_mix": "Target+PER",
+      "score": 61,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": 8.78,
+      "pbr": null,
+      "roe": 2.4,
+      "div_yield": 0.0,
+      "dps": 20,
+      "div_freq": 0,
+      "sector_pct": 55.8
     },
     {
       "ticker": "010120.KS",
@@ -3569,7 +4367,7 @@
       "div_yield": 41.0,
       "dps": 600,
       "div_freq": 1,
-      "sector_pct": 47.2
+      "sector_pct": 55.8
     },
     {
       "ticker": "090430.KS",
@@ -3590,7 +4388,7 @@
       "div_yield": 89.0,
       "dps": 1240,
       "div_freq": 1,
-      "sector_pct": 47.2
+      "sector_pct": 55.8
     },
     {
       "ticker": "307950.KS",
@@ -3611,7 +4409,7 @@
       "div_yield": 46.0,
       "dps": 1900,
       "div_freq": 1,
-      "sector_pct": 45.5
+      "sector_pct": 53.8
     },
     {
       "ticker": "098460.KQ",
@@ -3653,7 +4451,7 @@
       "div_yield": 314.0,
       "dps": 3200,
       "div_freq": 1,
-      "sector_pct": 45.5
+      "sector_pct": 53.8
     },
     {
       "ticker": "053800.KQ",
@@ -3695,7 +4493,7 @@
       "div_yield": 452.0,
       "dps": 7176,
       "div_freq": 2,
-      "sector_pct": 45.5
+      "sector_pct": 53.8
     },
     {
       "ticker": "007700.KS",
@@ -3716,7 +4514,7 @@
       "div_yield": 311.0,
       "dps": 500,
       "div_freq": 1,
-      "sector_pct": 45.5
+      "sector_pct": 53.8
     },
     {
       "ticker": "002840.KS",
@@ -3737,7 +4535,7 @@
       "div_yield": 171.0,
       "dps": 2400,
       "div_freq": 2,
-      "sector_pct": 45.5
+      "sector_pct": 53.8
     },
     {
       "ticker": "317450.KS",
@@ -3758,7 +4556,175 @@
       "div_yield": 478.0,
       "dps": 2000,
       "div_freq": 2,
-      "sector_pct": 45.5
+      "sector_pct": 53.8
+    },
+    {
+      "ticker": "004690.KS",
+      "name": "삼천리",
+      "sector": "KOSPI",
+      "price": 149000,
+      "fair_price": 149000,
+      "mos_price": 119200,
+      "upside": 0.0,
+      "drawdown_52w": -8.3,
+      "anchor_mix": "현재가",
+      "score": 60,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 8.6,
+      "div_yield": 205.0,
+      "dps": 3000,
+      "div_freq": 1,
+      "sector_pct": 53.8
+    },
+    {
+      "ticker": "284740.KS",
+      "name": "쿠쿠홈시스",
+      "sector": "KOSPI",
+      "price": 22700,
+      "fair_price": 22700,
+      "mos_price": 18160,
+      "upside": 0.0,
+      "drawdown_52w": -16.8,
+      "anchor_mix": "현재가",
+      "score": 60,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 11.4,
+      "div_yield": 533.0,
+      "dps": 1200,
+      "div_freq": 1,
+      "sector_pct": 53.8
+    },
+    {
+      "ticker": "053300.KQ",
+      "name": "한국정보인증",
+      "sector": "우량기업부",
+      "price": 11020,
+      "fair_price": 11020,
+      "mos_price": 8816,
+      "upside": 0.0,
+      "drawdown_52w": -7.6,
+      "anchor_mix": "현재가",
+      "score": 60,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 9.6,
+      "div_yield": 223.0,
+      "dps": 200,
+      "div_freq": 1,
+      "sector_pct": 68.3
+    },
+    {
+      "ticker": "002810.KS",
+      "name": "삼영무역",
+      "sector": "KOSPI",
+      "price": 22500,
+      "fair_price": 22500,
+      "mos_price": 18000,
+      "upside": 0.0,
+      "drawdown_52w": -8.4,
+      "anchor_mix": "현재가",
+      "score": 60,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 10.1,
+      "div_yield": 480.0,
+      "dps": 1000,
+      "div_freq": 1,
+      "sector_pct": 53.8
+    },
+    {
+      "ticker": "025770.KQ",
+      "name": "한국정보통신",
+      "sector": "우량기업부",
+      "price": 10310,
+      "fair_price": 10310,
+      "mos_price": 8248,
+      "upside": 0.0,
+      "drawdown_52w": -37.5,
+      "anchor_mix": "현재가",
+      "score": 60,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 9.6,
+      "div_yield": 283.0,
+      "dps": 290,
+      "div_freq": 1,
+      "sector_pct": 68.3
+    },
+    {
+      "ticker": "005430.KS",
+      "name": "한국공항",
+      "sector": "KOSPI",
+      "price": 109500,
+      "fair_price": 109500,
+      "mos_price": 87600,
+      "upside": 0.0,
+      "drawdown_52w": -3.0,
+      "anchor_mix": "현재가",
+      "score": 60,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 11.1,
+      "div_yield": 103.0,
+      "dps": 1000,
+      "div_freq": 1,
+      "sector_pct": 53.8
+    },
+    {
+      "ticker": "244920.KS",
+      "name": "에이플러스에셋",
+      "sector": "KOSPI",
+      "price": 14510,
+      "fair_price": 14510,
+      "mos_price": 11608,
+      "upside": 0.0,
+      "drawdown_52w": -8.7,
+      "anchor_mix": "현재가",
+      "score": 60,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 13.6,
+      "div_yield": 211.0,
+      "dps": 300,
+      "div_freq": 1,
+      "sector_pct": 53.8
+    },
+    {
+      "ticker": "136540.KQ",
+      "name": "윈스테크넷",
+      "sector": "우량기업부",
+      "price": 26000,
+      "fair_price": 26000,
+      "mos_price": 20800,
+      "upside": 0.0,
+      "drawdown_52w": -13.0,
+      "anchor_mix": "현재가",
+      "score": 60,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 10.0,
+      "div_yield": 427.0,
+      "dps": 800,
+      "div_freq": 1,
+      "sector_pct": 68.3
     },
     {
       "ticker": "128940.KS",
@@ -3779,7 +4745,7 @@
       "div_yield": 44.0,
       "dps": 2000,
       "div_freq": 1,
-      "sector_pct": 45.5
+      "sector_pct": 53.8
     },
     {
       "ticker": "090460.KS",
@@ -3800,7 +4766,7 @@
       "div_yield": 158.0,
       "dps": 250,
       "div_freq": 1,
-      "sector_pct": 43.5
+      "sector_pct": 51.3
     },
     {
       "ticker": "004000.KS",
@@ -3821,7 +4787,49 @@
       "div_yield": 472.0,
       "dps": 1500,
       "div_freq": 1,
-      "sector_pct": 43.5
+      "sector_pct": 51.3
+    },
+    {
+      "ticker": "388210.KQ",
+      "name": "씨엠티엑스",
+      "sector": "벤처기업부",
+      "price": 38850,
+      "fair_price": 81288,
+      "mos_price": 65030,
+      "upside": 109.2,
+      "drawdown_52w": -77.2,
+      "anchor_mix": "Target+PER",
+      "score": 59,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": 5.97,
+      "pbr": null,
+      "roe": 22.1,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 93.1
+    },
+    {
+      "ticker": "145720.KS",
+      "name": "덴티움",
+      "sector": "KOSPI",
+      "price": 44100,
+      "fair_price": 88294,
+      "mos_price": 70635,
+      "upside": 100.2,
+      "drawdown_52w": -23.0,
+      "anchor_mix": "Target+PER",
+      "score": 59,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": 6.06,
+      "pbr": null,
+      "roe": 3.2,
+      "div_yield": 131.0,
+      "dps": 600,
+      "div_freq": 1,
+      "sector_pct": 51.3
     },
     {
       "ticker": "003570.KS",
@@ -3842,7 +4850,7 @@
       "div_yield": 271.0,
       "dps": 800,
       "div_freq": 4,
-      "sector_pct": 43.5
+      "sector_pct": 51.3
     },
     {
       "ticker": "122640.KQ",
@@ -3863,7 +4871,49 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 100.0
+      "sector_pct": 93.1
+    },
+    {
+      "ticker": "005610.KS",
+      "name": "삼립",
+      "sector": "KOSPI",
+      "price": 39200,
+      "fair_price": 54270,
+      "mos_price": 43416,
+      "upside": 38.4,
+      "drawdown_52w": -27.9,
+      "anchor_mix": "PER",
+      "score": 59,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": 10.83,
+      "pbr": null,
+      "roe": -2.6,
+      "div_yield": 255.0,
+      "dps": 1000,
+      "div_freq": 1,
+      "sector_pct": 51.3
+    },
+    {
+      "ticker": "159010.KQ",
+      "name": "아스플로",
+      "sector": "벤처기업부",
+      "price": 26100,
+      "fair_price": 32400,
+      "mos_price": 25920,
+      "upside": 24.1,
+      "drawdown_52w": -33.4,
+      "anchor_mix": "PER",
+      "score": 59,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": 12.08,
+      "pbr": null,
+      "roe": 13.7,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 93.1
     },
     {
       "ticker": "139480.KS",
@@ -3884,7 +4934,28 @@
       "div_yield": 364.0,
       "dps": 2500,
       "div_freq": 1,
-      "sector_pct": 43.5
+      "sector_pct": 51.3
+    },
+    {
+      "ticker": "192650.KS",
+      "name": "드림텍",
+      "sector": "KOSPI",
+      "price": 6230,
+      "fair_price": 7365,
+      "mos_price": 5892,
+      "upside": 18.2,
+      "drawdown_52w": -36.8,
+      "anchor_mix": "Target+PER",
+      "score": 59,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": 12.93,
+      "pbr": null,
+      "roe": -3.1,
+      "div_yield": 365.0,
+      "dps": 226,
+      "div_freq": 1,
+      "sector_pct": 51.3
     },
     {
       "ticker": "089860.KS",
@@ -3905,7 +4976,7 @@
       "div_yield": 206.0,
       "dps": 1200,
       "div_freq": 1,
-      "sector_pct": 42.5
+      "sector_pct": 50.1
     },
     {
       "ticker": "089590.KS",
@@ -3926,7 +4997,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 42.5
+      "sector_pct": 50.1
+    },
+    {
+      "ticker": "306200.KS",
+      "name": "세아제강",
+      "sector": "KOSPI",
+      "price": 118500,
+      "fair_price": 364149,
+      "mos_price": 291319,
+      "upside": 207.3,
+      "drawdown_52w": -37.3,
+      "anchor_mix": "Target+PER",
+      "score": 57,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": 3.32,
+      "pbr": null,
+      "roe": 5.5,
+      "div_yield": 491.0,
+      "dps": 5500,
+      "div_freq": 1,
+      "sector_pct": 47.3
     },
     {
       "ticker": "294870.KS",
@@ -3947,7 +5039,7 @@
       "div_yield": 282.0,
       "dps": 700,
       "div_freq": 1,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
     },
     {
       "ticker": "001120.KS",
@@ -3968,7 +5060,7 @@
       "div_yield": 613.0,
       "dps": 2000,
       "div_freq": 1,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
     },
     {
       "ticker": "010950.KS",
@@ -3989,7 +5081,7 @@
       "div_yield": 89.0,
       "dps": 800,
       "div_freq": 2,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
     },
     {
       "ticker": "120110.KS",
@@ -4010,7 +5102,49 @@
       "div_yield": 451.0,
       "dps": 1600,
       "div_freq": 2,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
+    },
+    {
+      "ticker": "020000.KS",
+      "name": "한섬",
+      "sector": "KOSPI",
+      "price": 17550,
+      "fair_price": 44257,
+      "mos_price": 35405,
+      "upside": 152.2,
+      "drawdown_52w": -39.0,
+      "anchor_mix": "Target+PER",
+      "score": 57,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": 4.44,
+      "pbr": null,
+      "roe": 4.3,
+      "div_yield": 442.0,
+      "dps": 750,
+      "div_freq": 1,
+      "sector_pct": 47.3
+    },
+    {
+      "ticker": "002350.KS",
+      "name": "넥센타이어",
+      "sector": "KOSPI",
+      "price": 5450,
+      "fair_price": 13696,
+      "mos_price": 10957,
+      "upside": 151.3,
+      "drawdown_52w": -46.1,
+      "anchor_mix": "Target+PER",
+      "score": 57,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": 4.27,
+      "pbr": null,
+      "roe": 2.6,
+      "div_yield": 382.0,
+      "dps": 200,
+      "div_freq": 1,
+      "sector_pct": 47.3
     },
     {
       "ticker": "073240.KS",
@@ -4031,7 +5165,91 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
+    },
+    {
+      "ticker": "336570.KQ",
+      "name": "원텍",
+      "sector": "우량기업부",
+      "price": 3910,
+      "fair_price": 9381,
+      "mos_price": 7505,
+      "upside": 139.9,
+      "drawdown_52w": -62.7,
+      "anchor_mix": "Target+PER",
+      "score": 57,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 현금유출, 지표결측",
+      "per": 6.45,
+      "pbr": null,
+      "roe": 18.2,
+      "div_yield": 128.0,
+      "dps": 50,
+      "div_freq": 1,
+      "sector_pct": 64.4
+    },
+    {
+      "ticker": "002990.KS",
+      "name": "금호건설",
+      "sector": "KOSPI",
+      "price": 9770,
+      "fair_price": 22835,
+      "mos_price": 18268,
+      "upside": 133.7,
+      "drawdown_52w": -49.6,
+      "anchor_mix": "Target+PER",
+      "score": 57,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 현금유출, 지표결측",
+      "per": 4.49,
+      "pbr": null,
+      "roe": 29.7,
+      "div_yield": 191.0,
+      "dps": 200,
+      "div_freq": 1,
+      "sector_pct": 47.3
+    },
+    {
+      "ticker": "009900.KS",
+      "name": "명신산업",
+      "sector": "KOSPI",
+      "price": 7510,
+      "fair_price": 17347,
+      "mos_price": 13877,
+      "upside": 131.0,
+      "drawdown_52w": -49.7,
+      "anchor_mix": "Target+PER",
+      "score": 57,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": 4.44,
+      "pbr": null,
+      "roe": 7.5,
+      "div_yield": 140.0,
+      "dps": 100,
+      "div_freq": 1,
+      "sector_pct": 47.3
+    },
+    {
+      "ticker": "031430.KS",
+      "name": "신세계인터내셔날",
+      "sector": "KOSPI",
+      "price": 9610,
+      "fair_price": 22098,
+      "mos_price": 17678,
+      "upside": 129.9,
+      "drawdown_52w": -43.9,
+      "anchor_mix": "Target+PER",
+      "score": 57,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": 5.24,
+      "pbr": null,
+      "roe": 3.6,
+      "div_yield": 427.0,
+      "dps": 400,
+      "div_freq": 1,
+      "sector_pct": 47.3
     },
     {
       "ticker": "139130.KS",
@@ -4052,7 +5270,7 @@
       "div_yield": 477.0,
       "dps": 700,
       "div_freq": 1,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
     },
     {
       "ticker": "069960.KS",
@@ -4073,7 +5291,7 @@
       "div_yield": 267.0,
       "dps": 2150,
       "div_freq": 2,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
     },
     {
       "ticker": "023530.KS",
@@ -4094,7 +5312,7 @@
       "div_yield": 577.0,
       "dps": 4100,
       "div_freq": 2,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
     },
     {
       "ticker": "138930.KS",
@@ -4115,7 +5333,7 @@
       "div_yield": 646.0,
       "dps": 825,
       "div_freq": 4,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
     },
     {
       "ticker": "016360.KS",
@@ -4136,7 +5354,7 @@
       "div_yield": 533.0,
       "dps": 4000,
       "div_freq": 1,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
     },
     {
       "ticker": "039490.KS",
@@ -4157,7 +5375,7 @@
       "div_yield": 774.0,
       "dps": 18000,
       "div_freq": 1,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
     },
     {
       "ticker": "025540.KS",
@@ -4178,7 +5396,7 @@
       "div_yield": 662.0,
       "dps": 3500,
       "div_freq": 2,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
     },
     {
       "ticker": "279570.KS",
@@ -4199,7 +5417,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
     },
     {
       "ticker": "121600.KQ",
@@ -4220,7 +5438,7 @@
       "div_yield": 30.0,
       "dps": 250,
       "div_freq": 1,
-      "sector_pct": 65.4
+      "sector_pct": 64.4
     },
     {
       "ticker": "001740.KS",
@@ -4241,7 +5459,28 @@
       "div_yield": 478.0,
       "dps": 270,
       "div_freq": 2,
-      "sector_pct": 39.7
+      "sector_pct": 47.3
+    },
+    {
+      "ticker": "236200.KQ",
+      "name": "슈프리마",
+      "sector": "우량기업부",
+      "price": 68800,
+      "fair_price": 62910,
+      "mos_price": 50328,
+      "upside": -8.6,
+      "drawdown_52w": -4.7,
+      "anchor_mix": "Target+PER",
+      "score": 57,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": 13.79,
+      "pbr": null,
+      "roe": 10.9,
+      "div_yield": 65.0,
+      "dps": 400,
+      "div_freq": 1,
+      "sector_pct": 64.4
     },
     {
       "ticker": "034220.KS",
@@ -4262,7 +5501,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 36.4
+      "sector_pct": 43.9
     },
     {
       "ticker": "285130.KS",
@@ -4283,7 +5522,28 @@
       "div_yield": 248.0,
       "dps": 1150,
       "div_freq": 2,
-      "sector_pct": 36.4
+      "sector_pct": 43.9
+    },
+    {
+      "ticker": "170900.KS",
+      "name": "동아에스티",
+      "sector": "KOSPI",
+      "price": 36000,
+      "fair_price": 56604,
+      "mos_price": 45283,
+      "upside": 57.2,
+      "drawdown_52w": -36.1,
+      "anchor_mix": "Target+PER",
+      "score": 56,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": 9.14,
+      "pbr": null,
+      "roe": -1.5,
+      "div_yield": 198.0,
+      "dps": 700,
+      "div_freq": 1,
+      "sector_pct": 43.9
     },
     {
       "ticker": "000370.KS",
@@ -4304,7 +5564,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 36.4
+      "sector_pct": 43.9
     },
     {
       "ticker": "079550.KS",
@@ -4325,7 +5585,7 @@
       "div_yield": 74.0,
       "dps": 2950,
       "div_freq": 1,
-      "sector_pct": 36.4
+      "sector_pct": 43.9
     },
     {
       "ticker": "006280.KS",
@@ -4346,7 +5606,7 @@
       "div_yield": 124.0,
       "dps": 1500,
       "div_freq": 1,
-      "sector_pct": 36.4
+      "sector_pct": 43.9
     },
     {
       "ticker": "082740.KS",
@@ -4367,7 +5627,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "052690.KS",
@@ -4388,7 +5648,7 @@
       "div_yield": 172.0,
       "dps": 1347,
       "div_freq": 1,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "451800.KS",
@@ -4409,7 +5669,7 @@
       "div_yield": 591.0,
       "dps": 270,
       "div_freq": 2,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "026960.KS",
@@ -4430,7 +5690,7 @@
       "div_yield": 451.0,
       "dps": 1140,
       "div_freq": 2,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "319400.KQ",
@@ -4451,7 +5711,7 @@
       "div_yield": 27.0,
       "dps": 50,
       "div_freq": 1,
-      "sector_pct": 60.6
+      "sector_pct": 58.2
     },
     {
       "ticker": "023590.KS",
@@ -4472,7 +5732,7 @@
       "div_yield": 506.0,
       "dps": 1800,
       "div_freq": 1,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "0009K0.KQ",
@@ -4493,7 +5753,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 95.8
+      "sector_pct": 97.4
     },
     {
       "ticker": "00680K.KS",
@@ -4514,7 +5774,7 @@
       "div_yield": 366.0,
       "dps": 300,
       "div_freq": 1,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "066575.KS",
@@ -4535,7 +5795,7 @@
       "div_yield": 256.0,
       "dps": 1400,
       "div_freq": 2,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "032190.KQ",
@@ -4556,7 +5816,7 @@
       "div_yield": 290.0,
       "dps": 550,
       "div_freq": 1,
-      "sector_pct": 60.6
+      "sector_pct": 58.2
     },
     {
       "ticker": "031330.KQ",
@@ -4577,7 +5837,7 @@
       "div_yield": 326.0,
       "dps": 230,
       "div_freq": 1,
-      "sector_pct": 60.6
+      "sector_pct": 58.2
     },
     {
       "ticker": "093050.KS",
@@ -4598,7 +5858,7 @@
       "div_yield": 305.0,
       "dps": 700,
       "div_freq": 1,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "014820.KS",
@@ -4619,7 +5879,469 @@
       "div_yield": 276.0,
       "dps": 600,
       "div_freq": 2,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "448730.KS",
+      "name": "삼성FN리츠",
+      "sector": "KOSPI",
+      "price": 4645,
+      "fair_price": 4645,
+      "mos_price": 3716,
+      "upside": 0.0,
+      "drawdown_52w": -39.0,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 2.9,
+      "div_yield": 612.0,
+      "dps": 274,
+      "div_freq": 3,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "124500.KQ",
+      "name": "아이티센글로벌",
+      "sector": "우량기업부",
+      "price": 20750,
+      "fair_price": 20750,
+      "mos_price": 16600,
+      "upside": 0.0,
+      "drawdown_52w": -72.5,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 44.3,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 58.2
+    },
+    {
+      "ticker": "072710.KS",
+      "name": "농심홀딩스",
+      "sector": "KOSPI",
+      "price": 100000,
+      "fair_price": 100000,
+      "mos_price": 80000,
+      "upside": 0.0,
+      "drawdown_52w": -2.7,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 6.0,
+      "div_yield": 331.0,
+      "dps": 3000,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "204620.KQ",
+      "name": "글로벌텍스프리",
+      "sector": "우량기업부",
+      "price": 6300,
+      "fair_price": 6300,
+      "mos_price": 5040,
+      "upside": 0.0,
+      "drawdown_52w": -10.5,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 20.8,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 58.2
+    },
+    {
+      "ticker": "019210.KQ",
+      "name": "와이지-원",
+      "sector": "우량기업부",
+      "price": 11780,
+      "fair_price": 11780,
+      "mos_price": 9424,
+      "upside": 0.0,
+      "drawdown_52w": -58.7,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 19.0,
+      "div_yield": 168.0,
+      "dps": 190,
+      "div_freq": 1,
+      "sector_pct": 58.2
+    },
+    {
+      "ticker": "249420.KS",
+      "name": "일동제약",
+      "sector": "KOSPI",
+      "price": 13300,
+      "fair_price": 13300,
+      "mos_price": 10640,
+      "upside": 0.0,
+      "drawdown_52w": -69.7,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 5.2,
+      "div_yield": 155.0,
+      "dps": 200,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "368770.KQ",
+      "name": "파이버프로",
+      "sector": "벤처기업부",
+      "price": 12620,
+      "fair_price": 12620,
+      "mos_price": 10096,
+      "upside": 0.0,
+      "drawdown_52w": -57.9,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 28.7,
+      "div_yield": 73.0,
+      "dps": 86,
+      "div_freq": 1,
+      "sector_pct": 86.2
+    },
+    {
+      "ticker": "034310.KS",
+      "name": "NICE",
+      "sector": "KOSPI",
+      "price": 11860,
+      "fair_price": 11860,
+      "mos_price": 9488,
+      "upside": 0.0,
+      "drawdown_52w": -23.1,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 4.0,
+      "div_yield": 477.0,
+      "dps": 560,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "037460.KQ",
+      "name": "삼지전자",
+      "sector": "우량기업부",
+      "price": 25050,
+      "fair_price": 25050,
+      "mos_price": 20040,
+      "upside": 0.0,
+      "drawdown_52w": -61.2,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 54.3,
+      "div_yield": 227.0,
+      "dps": 550,
+      "div_freq": 1,
+      "sector_pct": 58.2
+    },
+    {
+      "ticker": "090435.KS",
+      "name": "아모레퍼시픽우",
+      "sector": "KOSPI",
+      "price": 38700,
+      "fair_price": 38700,
+      "mos_price": 30960,
+      "upside": 0.0,
+      "drawdown_52w": -31.7,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 5.2,
+      "div_yield": 323.0,
+      "dps": 1245,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "016590.KS",
+      "name": "신대양제지",
+      "sector": "KOSPI",
+      "price": 9710,
+      "fair_price": 9710,
+      "mos_price": 7768,
+      "upside": 0.0,
+      "drawdown_52w": -46.5,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 4.5,
+      "div_yield": 238.0,
+      "dps": 225,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "005945.KS",
+      "name": "NH투자증권우",
+      "sector": "KOSPI",
+      "price": 20350,
+      "fair_price": 20350,
+      "mos_price": 16280,
+      "upside": 0.0,
+      "drawdown_52w": -34.4,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "고부채, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 16.2,
+      "div_yield": 665.0,
+      "dps": 1350,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "009290.KS",
+      "name": "광동제약",
+      "sector": "KOSPI",
+      "price": 7220,
+      "fair_price": 7220,
+      "mos_price": 5776,
+      "upside": 0.0,
+      "drawdown_52w": -43.6,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 1.9,
+      "div_yield": 152.0,
+      "dps": 100,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "015860.KS",
+      "name": "일진홀딩스",
+      "sector": "KOSPI",
+      "price": 7260,
+      "fair_price": 7260,
+      "mos_price": 5808,
+      "upside": 0.0,
+      "drawdown_52w": -52.9,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 6.8,
+      "div_yield": 271.0,
+      "dps": 200,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "015360.KS",
+      "name": "INVENI",
+      "sector": "KOSPI",
+      "price": 13560,
+      "fair_price": 13560,
+      "mos_price": 10848,
+      "upside": 0.0,
+      "drawdown_52w": -25.5,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 7.4,
+      "div_yield": 845.0,
+      "dps": 1080,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "126560.KS",
+      "name": "현대퓨처넷",
+      "sector": "KOSPI",
+      "price": 3265,
+      "fair_price": 3265,
+      "mos_price": 2612,
+      "upside": 0.0,
+      "drawdown_52w": -12.9,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 2.3,
+      "div_yield": 467.0,
+      "dps": 150,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "024720.KS",
+      "name": "콜마홀딩스",
+      "sector": "KOSPI",
+      "price": 10190,
+      "fair_price": 10190,
+      "mos_price": 8152,
+      "upside": 0.0,
+      "drawdown_52w": -8.8,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 5.7,
+      "div_yield": 213.0,
+      "dps": 220,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "003800.KQ",
+      "name": "에이스침대",
+      "sector": "우량기업부",
+      "price": 30800,
+      "fair_price": 30800,
+      "mos_price": 24640,
+      "upside": 0.0,
+      "drawdown_52w": -22.7,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 7.0,
+      "div_yield": 760.0,
+      "dps": 2300,
+      "div_freq": 1,
+      "sector_pct": 58.2
+    },
+    {
+      "ticker": "000700.KS",
+      "name": "유수홀딩스",
+      "sector": "KOSPI",
+      "price": 12850,
+      "fair_price": 12850,
+      "mos_price": 10280,
+      "upside": 0.0,
+      "drawdown_52w": 0.0,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 5.6,
+      "div_yield": 273.0,
+      "dps": 350,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "005720.KS",
+      "name": "넥센",
+      "sector": "KOSPI",
+      "price": 6320,
+      "fair_price": 6320,
+      "mos_price": 5056,
+      "upside": 0.0,
+      "drawdown_52w": -21.9,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 3.6,
+      "div_yield": 265.0,
+      "dps": 175,
+      "div_freq": 1,
+      "sector_pct": 39.2
+    },
+    {
+      "ticker": "017890.KQ",
+      "name": "한국알콜",
+      "sector": "우량기업부",
+      "price": 16140,
+      "fair_price": 16140,
+      "mos_price": 12912,
+      "upside": 0.0,
+      "drawdown_52w": -4.8,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 7.7,
+      "div_yield": 74.0,
+      "dps": 110,
+      "div_freq": 1,
+      "sector_pct": 58.2
+    },
+    {
+      "ticker": "006220.KS",
+      "name": "제주은행",
+      "sector": "KOSPI",
+      "price": 8620,
+      "fair_price": 8620,
+      "mos_price": 6896,
+      "upside": 0.0,
+      "drawdown_52w": -54.2,
+      "anchor_mix": "현재가",
+      "score": 55,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 2.4,
+      "div_yield": 118.0,
+      "dps": 100,
+      "div_freq": 1,
+      "sector_pct": 39.2
     },
     {
       "ticker": "263750.KQ",
@@ -4640,7 +6362,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 60.6
+      "sector_pct": 58.2
     },
     {
       "ticker": "068270.KS",
@@ -4661,7 +6383,7 @@
       "div_yield": 34.0,
       "dps": 714,
       "div_freq": 1,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "022100.KS",
@@ -4682,7 +6404,7 @@
       "div_yield": 76.0,
       "dps": 185,
       "div_freq": 2,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "009240.KS",
@@ -4703,7 +6425,7 @@
       "div_yield": 2124.0,
       "dps": 6000,
       "div_freq": 1,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "192820.KS",
@@ -4724,7 +6446,7 @@
       "div_yield": 95.0,
       "dps": 3300,
       "div_freq": 1,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "207940.KS",
@@ -4745,7 +6467,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "018260.KS",
@@ -4766,7 +6488,7 @@
       "div_yield": 117.0,
       "dps": 3190,
       "div_freq": 1,
-      "sector_pct": 32.9
+      "sector_pct": 39.2
     },
     {
       "ticker": "060370.KQ",
@@ -4787,7 +6509,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 50.0
+      "sector_pct": 48.1
     },
     {
       "ticker": "031980.KQ",
@@ -4808,7 +6530,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 50.0
+      "sector_pct": 48.1
     },
     {
       "ticker": "102710.KQ",
@@ -4829,7 +6551,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 50.0
+      "sector_pct": 48.1
     },
     {
       "ticker": "126340.KQ",
@@ -4850,7 +6572,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 92.9
+      "sector_pct": 82.8
     },
     {
       "ticker": "189300.KQ",
@@ -4871,7 +6593,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 50.0
+      "sector_pct": 48.1
+    },
+    {
+      "ticker": "095660.KQ",
+      "name": "네오위즈",
+      "sector": "우량기업부",
+      "price": 16170,
+      "fair_price": 23875,
+      "mos_price": 19100,
+      "upside": 47.6,
+      "drawdown_52w": -48.7,
+      "anchor_mix": "Target",
+      "score": 53,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 48.1
     },
     {
       "ticker": "099320.KQ",
@@ -4892,7 +6635,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 50.0
+      "sector_pct": 48.1
+    },
+    {
+      "ticker": "092730.KQ",
+      "name": "네오팜",
+      "sector": "우량기업부",
+      "price": 23450,
+      "fair_price": 30500,
+      "mos_price": 24400,
+      "upside": 30.1,
+      "drawdown_52w": -9.8,
+      "anchor_mix": "Target",
+      "score": 53,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 48.1
     },
     {
       "ticker": "088980.KS",
@@ -4913,7 +6677,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 29.9
+      "sector_pct": 35.1
     },
     {
       "ticker": "078600.KQ",
@@ -4934,7 +6698,49 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 50.0
+      "sector_pct": 48.1
+    },
+    {
+      "ticker": "030520.KQ",
+      "name": "한컴",
+      "sector": "우량기업부",
+      "price": 21350,
+      "fair_price": 25433,
+      "mos_price": 20347,
+      "upside": 19.1,
+      "drawdown_52w": -20.2,
+      "anchor_mix": "Target",
+      "score": 53,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 48.1
+    },
+    {
+      "ticker": "093520.KQ",
+      "name": "매커스",
+      "sector": "우량기업부",
+      "price": 33600,
+      "fair_price": 40000,
+      "mos_price": 32000,
+      "upside": 19.0,
+      "drawdown_52w": -1.3,
+      "anchor_mix": "Target",
+      "score": 53,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 48.1
     },
     {
       "ticker": "058610.KQ",
@@ -4955,7 +6761,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 50.0
+      "sector_pct": 48.1
     },
     {
       "ticker": "051900.KS",
@@ -4976,7 +6782,49 @@
       "div_yield": 102.0,
       "dps": 2500,
       "div_freq": 2,
-      "sector_pct": 29.9
+      "sector_pct": 35.1
+    },
+    {
+      "ticker": "035890.KQ",
+      "name": "서희건설",
+      "sector": "중견기업부",
+      "price": 1829,
+      "fair_price": 11370,
+      "mos_price": 9096,
+      "upside": 521.7,
+      "drawdown_52w": -54.3,
+      "anchor_mix": "PER",
+      "score": 52,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 현금유출, 지표결측",
+      "per": 2.41,
+      "pbr": null,
+      "roe": 8.3,
+      "div_yield": 569.0,
+      "dps": 100,
+      "div_freq": 1,
+      "sector_pct": 92.1
+    },
+    {
+      "ticker": "016380.KS",
+      "name": "KG스틸",
+      "sector": "KOSPI",
+      "price": 4345,
+      "fair_price": 12750,
+      "mos_price": 10200,
+      "upside": 193.4,
+      "drawdown_52w": -45.0,
+      "anchor_mix": "Target+PER",
+      "score": 52,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 현금유출, 지표결측",
+      "per": 3.5,
+      "pbr": null,
+      "roe": 9.0,
+      "div_yield": 473.0,
+      "dps": 200,
+      "div_freq": 1,
+      "sector_pct": 34.1
     },
     {
       "ticker": "001450.KS",
@@ -4997,7 +6845,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 28.7
+      "sector_pct": 34.1
     },
     {
       "ticker": "375500.KS",
@@ -5018,7 +6866,7 @@
       "div_yield": 192.0,
       "dps": 890,
       "div_freq": 1,
-      "sector_pct": 28.7
+      "sector_pct": 34.1
     },
     {
       "ticker": "006040.KS",
@@ -5039,7 +6887,7 @@
       "div_yield": 340.0,
       "dps": 1200,
       "div_freq": 2,
-      "sector_pct": 28.7
+      "sector_pct": 34.1
     },
     {
       "ticker": "298020.KS",
@@ -5060,7 +6908,7 @@
       "div_yield": 381.0,
       "dps": 10100,
       "div_freq": 1,
-      "sector_pct": 28.7
+      "sector_pct": 34.1
     },
     {
       "ticker": "000150.KS",
@@ -5081,7 +6929,7 @@
       "div_yield": 120.0,
       "dps": 7000,
       "div_freq": 4,
-      "sector_pct": 28.7
+      "sector_pct": 34.1
     },
     {
       "ticker": "006400.KS",
@@ -5102,7 +6950,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 27.3
+      "sector_pct": 32.8
     },
     {
       "ticker": "330590.KS",
@@ -5123,7 +6971,49 @@
       "div_yield": 837.0,
       "dps": 278,
       "div_freq": 2,
-      "sector_pct": 27.3
+      "sector_pct": 32.8
+    },
+    {
+      "ticker": "001530.KS",
+      "name": "DI동일",
+      "sector": "KOSPI",
+      "price": 26000,
+      "fair_price": 28411,
+      "mos_price": 22729,
+      "upside": 9.3,
+      "drawdown_52w": -23.2,
+      "anchor_mix": "Target+PER",
+      "score": 51,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": 23.18,
+      "pbr": null,
+      "roe": 0.1,
+      "div_yield": 40.0,
+      "dps": 100,
+      "div_freq": 1,
+      "sector_pct": 32.8
+    },
+    {
+      "ticker": "094170.KQ",
+      "name": "동운아나텍",
+      "sector": "우량기업부",
+      "price": 21350,
+      "fair_price": 21350,
+      "mos_price": 17080,
+      "upside": 0.0,
+      "drawdown_52w": -62.1,
+      "anchor_mix": "현재가",
+      "score": 51,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": 41.22,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 82.0,
+      "dps": 170,
+      "div_freq": 1,
+      "sector_pct": 42.3
     },
     {
       "ticker": "415640.KS",
@@ -5144,7 +7034,7 @@
       "div_yield": 647.0,
       "dps": 650,
       "div_freq": 1,
-      "sector_pct": 27.3
+      "sector_pct": 32.8
     },
     {
       "ticker": "010130.KS",
@@ -5165,7 +7055,7 @@
       "div_yield": 362.0,
       "dps": 35000,
       "div_freq": 4,
-      "sector_pct": 25.0
+      "sector_pct": 30.3
     },
     {
       "ticker": "000100.KS",
@@ -5186,7 +7076,7 @@
       "div_yield": 80.0,
       "dps": 600,
       "div_freq": 1,
-      "sector_pct": 25.0
+      "sector_pct": 30.3
     },
     {
       "ticker": "180640.KS",
@@ -5207,7 +7097,7 @@
       "div_yield": 21.0,
       "dps": 360,
       "div_freq": 1,
-      "sector_pct": 25.0
+      "sector_pct": 30.3
     },
     {
       "ticker": "008930.KS",
@@ -5228,7 +7118,7 @@
       "div_yield": 52.0,
       "dps": 300,
       "div_freq": 1,
-      "sector_pct": 25.0
+      "sector_pct": 30.3
     },
     {
       "ticker": "001720.KS",
@@ -5249,7 +7139,7 @@
       "div_yield": 575.0,
       "dps": 7500,
       "div_freq": 1,
-      "sector_pct": 25.0
+      "sector_pct": 30.3
     },
     {
       "ticker": "068760.KQ",
@@ -5270,7 +7160,7 @@
       "div_yield": 49.0,
       "dps": 200,
       "div_freq": 1,
-      "sector_pct": 40.4
+      "sector_pct": 39.4
     },
     {
       "ticker": "005290.KQ",
@@ -5291,7 +7181,7 @@
       "div_yield": 187.0,
       "dps": 650,
       "div_freq": 1,
-      "sector_pct": 40.4
+      "sector_pct": 39.4
     },
     {
       "ticker": "000815.KS",
@@ -5312,7 +7202,7 @@
       "div_yield": 546.0,
       "dps": 19505,
       "div_freq": 1,
-      "sector_pct": 25.0
+      "sector_pct": 30.3
     },
     {
       "ticker": "003090.KS",
@@ -5333,7 +7223,7 @@
       "div_yield": 120.0,
       "dps": 200,
       "div_freq": 1,
-      "sector_pct": 25.0
+      "sector_pct": 30.3
     },
     {
       "ticker": "009155.KS",
@@ -5354,7 +7244,7 @@
       "div_yield": 70.0,
       "dps": 2400,
       "div_freq": 1,
-      "sector_pct": 25.0
+      "sector_pct": 30.3
     },
     {
       "ticker": "281740.KQ",
@@ -5375,7 +7265,7 @@
       "div_yield": 22.0,
       "dps": 30,
       "div_freq": 1,
-      "sector_pct": 40.4
+      "sector_pct": 39.4
     },
     {
       "ticker": "003470.KS",
@@ -5396,7 +7286,7 @@
       "div_yield": 545.0,
       "dps": 220,
       "div_freq": 1,
-      "sector_pct": 25.0
+      "sector_pct": 30.3
     },
     {
       "ticker": "476060.KQ",
@@ -5417,7 +7307,175 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 91.7
+      "sector_pct": 94.9
+    },
+    {
+      "ticker": "004700.KS",
+      "name": "조광피혁",
+      "sector": "KOSPI",
+      "price": 68000,
+      "fair_price": 68000,
+      "mos_price": 54400,
+      "upside": 0.0,
+      "drawdown_52w": -19.3,
+      "anchor_mix": "현재가",
+      "score": 50,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 10.2,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 30.3
+    },
+    {
+      "ticker": "012030.KS",
+      "name": "DB",
+      "sector": "KOSPI",
+      "price": 2245,
+      "fair_price": 2245,
+      "mos_price": 1796,
+      "upside": 0.0,
+      "drawdown_52w": -22.0,
+      "anchor_mix": "현재가",
+      "score": 50,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 10.2,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 30.3
+    },
+    {
+      "ticker": "383310.KQ",
+      "name": "에코프로에이치엔",
+      "sector": "우량기업부",
+      "price": 20400,
+      "fair_price": 20400,
+      "mos_price": 16320,
+      "upside": 0.0,
+      "drawdown_52w": -56.5,
+      "anchor_mix": "현재가",
+      "score": 50,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 8.2,
+      "div_yield": 95.0,
+      "dps": 200,
+      "div_freq": 1,
+      "sector_pct": 39.4
+    },
+    {
+      "ticker": "008060.KS",
+      "name": "대덕",
+      "sector": "KOSPI",
+      "price": 12990,
+      "fair_price": 12990,
+      "mos_price": 10392,
+      "upside": 0.0,
+      "drawdown_52w": -46.7,
+      "anchor_mix": "현재가",
+      "score": 50,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 10.9,
+      "div_yield": 893.0,
+      "dps": 1155,
+      "div_freq": 1,
+      "sector_pct": 30.3
+    },
+    {
+      "ticker": "092230.KS",
+      "name": "KPX홀딩스",
+      "sector": "KOSPI",
+      "price": 93300,
+      "fair_price": 93300,
+      "mos_price": 74640,
+      "upside": 0.0,
+      "drawdown_52w": -11.5,
+      "anchor_mix": "현재가",
+      "score": 50,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 12.3,
+      "div_yield": 697.0,
+      "dps": 6250,
+      "div_freq": 2,
+      "sector_pct": 30.3
+    },
+    {
+      "ticker": "460930.KQ",
+      "name": "현대힘스",
+      "sector": "우량기업부",
+      "price": 10250,
+      "fair_price": 10250,
+      "mos_price": 8200,
+      "upside": 0.0,
+      "drawdown_52w": -55.3,
+      "anchor_mix": "현재가",
+      "score": 50,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 10.0,
+      "div_yield": 124.0,
+      "dps": 130,
+      "div_freq": 1,
+      "sector_pct": 39.4
+    },
+    {
+      "ticker": "001200.KS",
+      "name": "유진투자증권",
+      "sector": "KOSPI",
+      "price": 3675,
+      "fair_price": 3675,
+      "mos_price": 2940,
+      "upside": 0.0,
+      "drawdown_52w": -46.9,
+      "anchor_mix": "현재가",
+      "score": 50,
+      "verdict": "주의(함정 의심)",
+      "flags": "고부채, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 12.0,
+      "div_yield": 508.0,
+      "dps": 180,
+      "div_freq": 1,
+      "sector_pct": 30.3
+    },
+    {
+      "ticker": "046970.KQ",
+      "name": "우리로",
+      "sector": "벤처기업부",
+      "price": 7370,
+      "fair_price": 7370,
+      "mos_price": 5896,
+      "upside": 0.0,
+      "drawdown_52w": -54.5,
+      "anchor_mix": "현재가",
+      "score": 50,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 9.8,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 79.3
     },
     {
       "ticker": "047810.KS",
@@ -5438,7 +7496,28 @@
       "div_yield": 51.0,
       "dps": 500,
       "div_freq": 1,
-      "sector_pct": 25.0
+      "sector_pct": 30.3
+    },
+    {
+      "ticker": "001940.KS",
+      "name": "KISCO홀딩스",
+      "sector": "KOSPI",
+      "price": 26650,
+      "fair_price": 33262,
+      "mos_price": 26610,
+      "upside": 24.8,
+      "drawdown_52w": -10.1,
+      "anchor_mix": "Target+PER",
+      "score": 49,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": 13.77,
+      "pbr": null,
+      "roe": -1.7,
+      "div_yield": 623.0,
+      "dps": 1655,
+      "div_freq": 1,
+      "sector_pct": 28.1
     },
     {
       "ticker": "051910.KS",
@@ -5459,7 +7538,7 @@
       "div_yield": 75.0,
       "dps": 2000,
       "div_freq": 1,
-      "sector_pct": 23.1
+      "sector_pct": 28.1
     },
     {
       "ticker": "000210.KS",
@@ -5480,7 +7559,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.5
+      "sector_pct": 26.7
     },
     {
       "ticker": "088350.KS",
@@ -5501,7 +7580,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.5
+      "sector_pct": 26.7
     },
     {
       "ticker": "036460.KS",
@@ -5522,7 +7601,28 @@
       "div_yield": 322.0,
       "dps": 1154,
       "div_freq": 1,
-      "sector_pct": 21.5
+      "sector_pct": 26.7
+    },
+    {
+      "ticker": "058650.KS",
+      "name": "세아홀딩스",
+      "sector": "KOSPI",
+      "price": 130500,
+      "fair_price": 383990,
+      "mos_price": 307192,
+      "upside": 194.2,
+      "drawdown_52w": -29.4,
+      "anchor_mix": "Target+PER",
+      "score": 47,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 현금유출, 지표결측",
+      "per": 3.38,
+      "pbr": null,
+      "roe": 3.7,
+      "div_yield": 342.0,
+      "dps": 4300,
+      "div_freq": 1,
+      "sector_pct": 26.7
     },
     {
       "ticker": "383800.KS",
@@ -5543,7 +7643,7 @@
       "div_yield": 395.0,
       "dps": 290,
       "div_freq": 1,
-      "sector_pct": 21.5
+      "sector_pct": 26.7
     },
     {
       "ticker": "006650.KS",
@@ -5564,7 +7664,7 @@
       "div_yield": 142.0,
       "dps": 1300,
       "div_freq": 1,
-      "sector_pct": 21.5
+      "sector_pct": 26.7
     },
     {
       "ticker": "005880.KS",
@@ -5585,7 +7685,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.5
+      "sector_pct": 26.7
     },
     {
       "ticker": "000880.KS",
@@ -5606,7 +7706,7 @@
       "div_yield": 162.0,
       "dps": 1454,
       "div_freq": 1,
-      "sector_pct": 21.5
+      "sector_pct": 26.7
     },
     {
       "ticker": "020150.KS",
@@ -5627,7 +7727,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.5
+      "sector_pct": 26.7
     },
     {
       "ticker": "047040.KS",
@@ -5648,7 +7748,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 19.6
+      "sector_pct": 25.1
     },
     {
       "ticker": "009830.KS",
@@ -5669,7 +7769,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 19.6
+      "sector_pct": 25.1
     },
     {
       "ticker": "352820.KS",
@@ -5690,7 +7790,7 @@
       "div_yield": 28.0,
       "dps": 500,
       "div_freq": 1,
-      "sector_pct": 19.6
+      "sector_pct": 25.1
     },
     {
       "ticker": "293940.KS",
@@ -5711,7 +7811,7 @@
       "div_yield": 661.0,
       "dps": 366,
       "div_freq": 3,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "005387.KS",
@@ -5732,7 +7832,7 @@
       "div_yield": 695.0,
       "dps": 10100,
       "div_freq": 4,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "005385.KS",
@@ -5753,7 +7853,7 @@
       "div_yield": 729.0,
       "dps": 10050,
       "div_freq": 4,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "085620.KS",
@@ -5774,7 +7874,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "030530.KQ",
@@ -5795,7 +7895,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 95.5
+      "sector_pct": 89.5
     },
     {
       "ticker": "006120.KS",
@@ -5816,7 +7916,7 @@
       "div_yield": 285.0,
       "dps": 2000,
       "div_freq": 2,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "007310.KS",
@@ -5837,7 +7937,7 @@
       "div_yield": 295.0,
       "dps": 9000,
       "div_freq": 1,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "003240.KS",
@@ -5858,7 +7958,7 @@
       "div_yield": 18.0,
       "dps": 1750,
       "div_freq": 1,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "097230.KS",
@@ -5879,7 +7979,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "065350.KQ",
@@ -5900,7 +8000,7 @@
       "div_yield": 35.0,
       "dps": 120,
       "div_freq": 1,
-      "sector_pct": 35.6
+      "sector_pct": 34.1
     },
     {
       "ticker": "030610.KS",
@@ -5921,7 +8021,7 @@
       "div_yield": 754.0,
       "dps": 550,
       "div_freq": 1,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "000155.KS",
@@ -5942,7 +8042,7 @@
       "div_yield": 329.0,
       "dps": 7050,
       "div_freq": 4,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "004490.KS",
@@ -5963,7 +8063,7 @@
       "div_yield": 569.0,
       "dps": 2650,
       "div_freq": 1,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "327260.KQ",
@@ -5984,7 +8084,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 82.1
+      "sector_pct": 74.1
     },
     {
       "ticker": "077970.KS",
@@ -6005,7 +8105,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "036530.KS",
@@ -6026,7 +8126,7 @@
       "div_yield": 682.0,
       "dps": 2600,
       "div_freq": 4,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "290550.KQ",
@@ -6047,7 +8147,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 35.6
+      "sector_pct": 34.1
     },
     {
       "ticker": "000670.KS",
@@ -6068,7 +8168,364 @@
       "div_yield": 35.0,
       "dps": 100,
       "div_freq": 1,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "011810.KS",
+      "name": "STX",
+      "sector": "KOSPI",
+      "price": 3530,
+      "fair_price": 3530,
+      "mos_price": 2824,
+      "upside": 0.0,
+      "drawdown_52w": -99.1,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 76.0,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "003300.KS",
+      "name": "한일홀딩스",
+      "sector": "KOSPI",
+      "price": 17050,
+      "fair_price": 17050,
+      "mos_price": 13640,
+      "upside": 0.0,
+      "drawdown_52w": -28.4,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 4.5,
+      "div_yield": 605.0,
+      "dps": 1000,
+      "div_freq": 1,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "001270.KS",
+      "name": "부국증권",
+      "sector": "KOSPI",
+      "price": 49850,
+      "fair_price": 49850,
+      "mos_price": 39880,
+      "upside": 0.0,
+      "drawdown_52w": -52.3,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "고부채, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 5.5,
+      "div_yield": 508.0,
+      "dps": 2400,
+      "div_freq": 1,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "005250.KS",
+      "name": "녹십자홀딩스",
+      "sector": "KOSPI",
+      "price": 10240,
+      "fair_price": 10240,
+      "mos_price": 8192,
+      "upside": 0.0,
+      "drawdown_52w": -43.1,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 0.9,
+      "div_yield": 313.0,
+      "dps": 300,
+      "div_freq": 1,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "001500.KS",
+      "name": "현대차증권",
+      "sector": "KOSPI",
+      "price": 7420,
+      "fair_price": 7420,
+      "mos_price": 5936,
+      "upside": 0.0,
+      "drawdown_52w": -50.1,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "고부채, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 5.5,
+      "div_yield": 513.0,
+      "dps": 370,
+      "div_freq": 1,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "015750.KQ",
+      "name": "성우하이텍",
+      "sector": "우량기업부",
+      "price": 5720,
+      "fair_price": 5720,
+      "mos_price": 4576,
+      "upside": 0.0,
+      "drawdown_52w": -52.3,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 3.3,
+      "div_yield": 363.0,
+      "dps": 200,
+      "div_freq": 1,
+      "sector_pct": 34.1
+    },
+    {
+      "ticker": "003545.KS",
+      "name": "대신증권우",
+      "sector": "KOSPI",
+      "price": 19220,
+      "fair_price": 19220,
+      "mos_price": 15376,
+      "upside": 0.0,
+      "drawdown_52w": -37.1,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "고부채, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 6.7,
+      "div_yield": 657.0,
+      "dps": 1250,
+      "div_freq": 1,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "00088K.KS",
+      "name": "한화3우B",
+      "sector": "KOSPI",
+      "price": 29100,
+      "fair_price": 29100,
+      "mos_price": 23280,
+      "upside": 0.0,
+      "drawdown_52w": -50.5,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 6.0,
+      "div_yield": 430.0,
+      "dps": 1150,
+      "div_freq": 1,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "017900.KS",
+      "name": "광전자",
+      "sector": "KOSPI",
+      "price": 6900,
+      "fair_price": 6900,
+      "mos_price": 5520,
+      "upside": 0.0,
+      "drawdown_52w": -69.3,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 1.8,
+      "div_yield": 74.0,
+      "dps": 50,
+      "div_freq": 1,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "003000.KS",
+      "name": "부광약품",
+      "sector": "KOSPI",
+      "price": 4020,
+      "fair_price": 4020,
+      "mos_price": 3216,
+      "upside": 0.0,
+      "drawdown_52w": -59.4,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 2.2,
+      "div_yield": 188.0,
+      "dps": 75,
+      "div_freq": 1,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "016610.KS",
+      "name": "DB증권",
+      "sector": "KOSPI",
+      "price": 8840,
+      "fair_price": 8840,
+      "mos_price": 7072,
+      "upside": 0.0,
+      "drawdown_52w": -54.3,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "고부채, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 6.7,
+      "div_yield": 631.0,
+      "dps": 550,
+      "div_freq": 1,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "002030.KS",
+      "name": "아세아",
+      "sector": "KOSPI",
+      "price": 184500,
+      "fair_price": 184500,
+      "mos_price": 147600,
+      "upside": 0.0,
+      "drawdown_52w": -44.7,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 2.0,
+      "div_yield": 327.0,
+      "dps": 5600,
+      "div_freq": 2,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "332570.KQ",
+      "name": "PS일렉트로닉스",
+      "sector": "우량기업부",
+      "price": 8120,
+      "fair_price": 8120,
+      "mos_price": 6496,
+      "upside": 0.0,
+      "drawdown_52w": -45.8,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 19.5,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 34.1
+    },
+    {
+      "ticker": "005389.KS",
+      "name": "현대차3우B",
+      "sector": "KOSPI",
+      "price": 152700,
+      "fair_price": 152700,
+      "mos_price": 122160,
+      "upside": 0.0,
+      "drawdown_52w": -50.8,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 6.8,
+      "div_yield": 730.0,
+      "dps": 10050,
+      "div_freq": 4,
+      "sector_pct": 20.6
+    },
+    {
+      "ticker": "092190.KQ",
+      "name": "서울바이오시스",
+      "sector": "투자주의환기종목(소속부없음)",
+      "price": 7210,
+      "fair_price": 7210,
+      "mos_price": 5768,
+      "upside": 0.0,
+      "drawdown_52w": -62.6,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 28.6,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 100.0
+    },
+    {
+      "ticker": "041190.KQ",
+      "name": "우리기술투자",
+      "sector": "우량기업부",
+      "price": 4065,
+      "fair_price": 4065,
+      "mos_price": 3252,
+      "upside": 0.0,
+      "drawdown_52w": -53.8,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 4.6,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 34.1
+    },
+    {
+      "ticker": "039440.KQ",
+      "name": "에스티아이",
+      "sector": "우량기업부",
+      "price": 20250,
+      "fair_price": 20250,
+      "mos_price": 16200,
+      "upside": 0.0,
+      "drawdown_52w": -53.1,
+      "anchor_mix": "현재가",
+      "score": 45,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 4.6,
+      "div_yield": 73.0,
+      "dps": 150,
+      "div_freq": 1,
+      "sector_pct": 34.1
     },
     {
       "ticker": "005070.KS",
@@ -6089,7 +8546,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "003670.KS",
@@ -6110,7 +8567,7 @@
       "div_yield": 13.0,
       "dps": 250,
       "div_freq": 1,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "377300.KS",
@@ -6131,7 +8588,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "000500.KS",
@@ -6152,7 +8609,7 @@
       "div_yield": 2.0,
       "dps": 56,
       "div_freq": 1,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "272210.KS",
@@ -6173,7 +8630,7 @@
       "div_yield": 73.0,
       "dps": 500,
       "div_freq": 1,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "001820.KS",
@@ -6194,7 +8651,7 @@
       "div_yield": 54.0,
       "dps": 500,
       "div_freq": 1,
-      "sector_pct": 15.6
+      "sector_pct": 20.6
     },
     {
       "ticker": "263860.KQ",
@@ -6215,7 +8672,7 @@
       "div_yield": 50.0,
       "dps": 300,
       "div_freq": 1,
-      "sector_pct": 82.1
+      "sector_pct": 74.1
     },
     {
       "ticker": "096770.KS",
@@ -6236,7 +8693,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 11.9
+      "sector_pct": 16.2
+    },
+    {
+      "ticker": "248070.KS",
+      "name": "솔루엠",
+      "sector": "KOSPI",
+      "price": 11040,
+      "fair_price": 21889,
+      "mos_price": 17511,
+      "upside": 98.3,
+      "drawdown_52w": -54.7,
+      "anchor_mix": "Target+PER",
+      "score": 44,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": 8.37,
+      "pbr": null,
+      "roe": -1.1,
+      "div_yield": 73.0,
+      "dps": 75,
+      "div_freq": 1,
+      "sector_pct": 16.2
     },
     {
       "ticker": "001800.KS",
@@ -6257,7 +8735,7 @@
       "div_yield": 672.0,
       "dps": 1650,
       "div_freq": 2,
-      "sector_pct": 11.4
+      "sector_pct": 15.7
     },
     {
       "ticker": "018880.KS",
@@ -6278,7 +8756,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 11.4
+      "sector_pct": 15.7
+    },
+    {
+      "ticker": "213420.KQ",
+      "name": "덕산네오룩스",
+      "sector": "우량기업부",
+      "price": 18520,
+      "fair_price": 51902,
+      "mos_price": 41521,
+      "upside": 180.2,
+      "drawdown_52w": -67.7,
+      "anchor_mix": "Target+PER",
+      "score": 42,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 현금유출, 지표결측",
+      "per": 5.22,
+      "pbr": null,
+      "roe": 14.7,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 30.3
     },
     {
       "ticker": "015760.KS",
@@ -6299,7 +8798,7 @@
       "div_yield": 564.0,
       "dps": 1542,
       "div_freq": 1,
-      "sector_pct": 10.1
+      "sector_pct": 14.5
     },
     {
       "ticker": "001680.KS",
@@ -6320,7 +8819,28 @@
       "div_yield": 529.0,
       "dps": 850,
       "div_freq": 1,
-      "sector_pct": 10.1
+      "sector_pct": 14.5
+    },
+    {
+      "ticker": "069260.KS",
+      "name": "TKG휴켐스",
+      "sector": "KOSPI",
+      "price": 11180,
+      "fair_price": 26176,
+      "mos_price": 20941,
+      "upside": 134.1,
+      "drawdown_52w": -48.1,
+      "anchor_mix": "Target+PER",
+      "score": 42,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 과대괴리, 지표결측",
+      "per": 6.13,
+      "pbr": null,
+      "roe": -11.4,
+      "div_yield": 962.0,
+      "dps": 1000,
+      "div_freq": 1,
+      "sector_pct": 14.5
     },
     {
       "ticker": "032350.KS",
@@ -6341,7 +8861,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 10.1
+      "sector_pct": 14.5
+    },
+    {
+      "ticker": "005090.KS",
+      "name": "SGC에너지",
+      "sector": "KOSPI",
+      "price": 30450,
+      "fair_price": 45792,
+      "mos_price": 36634,
+      "upside": 50.4,
+      "drawdown_52w": -56.9,
+      "anchor_mix": "Target+PER",
+      "score": 42,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 고부채, 지표결측",
+      "per": 29.31,
+      "pbr": null,
+      "roe": -5.7,
+      "div_yield": 419.0,
+      "dps": 1300,
+      "div_freq": 1,
+      "sector_pct": 14.5
     },
     {
       "ticker": "290650.KQ",
@@ -6362,7 +8903,7 @@
       "div_yield": 12.0,
       "dps": 24,
       "div_freq": 1,
-      "sector_pct": 32.7
+      "sector_pct": 30.3
     },
     {
       "ticker": "011170.KS",
@@ -6383,7 +8924,7 @@
       "div_yield": 180.0,
       "dps": 1000,
       "div_freq": 2,
-      "sector_pct": 10.1
+      "sector_pct": 14.5
     },
     {
       "ticker": "006110.KS",
@@ -6404,7 +8945,7 @@
       "div_yield": 4.0,
       "dps": 25,
       "div_freq": 1,
-      "sector_pct": 10.1
+      "sector_pct": 14.5
     },
     {
       "ticker": "041830.KQ",
@@ -6425,7 +8966,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.2
+      "sector_pct": 19.7
     },
     {
       "ticker": "095340.KQ",
@@ -6446,7 +8987,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.2
+      "sector_pct": 19.7
     },
     {
       "ticker": "131290.KQ",
@@ -6467,7 +9008,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.2
+      "sector_pct": 19.7
     },
     {
       "ticker": "043260.KQ",
@@ -6488,7 +9029,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.2
+      "sector_pct": 19.7
     },
     {
       "ticker": "489790.KS",
@@ -6509,7 +9050,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 8.6
+      "sector_pct": 12.8
     },
     {
       "ticker": "112040.KQ",
@@ -6530,7 +9071,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 84.1
+      "sector_pct": 76.3
+    },
+    {
+      "ticker": "125490.KQ",
+      "name": "한라캐스트",
+      "sector": "벤처기업부",
+      "price": 14070,
+      "fair_price": 16000,
+      "mos_price": 12800,
+      "upside": 13.7,
+      "drawdown_52w": -44.5,
+      "anchor_mix": "Target",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": 41.25,
+      "pbr": null,
+      "roe": 2.2,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 53.4
     },
     {
       "ticker": "050890.KQ",
@@ -6551,7 +9113,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.2
+      "sector_pct": 19.7
     },
     {
       "ticker": "000250.KQ",
@@ -6572,7 +9134,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 84.1
+      "sector_pct": 76.3
     },
     {
       "ticker": "457190.KS",
@@ -6593,7 +9155,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 8.6
+      "sector_pct": 12.8
     },
     {
       "ticker": "087010.KQ",
@@ -6614,7 +9176,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 72.9
+      "sector_pct": 83.3
     },
     {
       "ticker": "140410.KQ",
@@ -6635,7 +9197,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 100.0
+      "sector_pct": 50.0
     },
     {
       "ticker": "080220.KQ",
@@ -6656,7 +9218,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.2
+      "sector_pct": 19.7
     },
     {
       "ticker": "214370.KQ",
@@ -6677,7 +9239,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 57.1
+      "sector_pct": 53.4
     },
     {
       "ticker": "032820.KQ",
@@ -6698,7 +9260,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 57.1
+      "sector_pct": 53.4
     },
     {
       "ticker": "950260.KQ",
@@ -6719,7 +9281,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 72.9
+      "sector_pct": 83.3
     },
     {
       "ticker": "007390.KQ",
@@ -6740,7 +9302,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 84.1
+      "sector_pct": 76.3
     },
     {
       "ticker": "100790.KQ",
@@ -6761,7 +9323,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.2
+      "sector_pct": 19.7
     },
     {
       "ticker": "468530.KQ",
@@ -6782,7 +9344,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 72.9
+      "sector_pct": 83.3
     },
     {
       "ticker": "445680.KQ",
@@ -6803,7 +9365,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 72.9
+      "sector_pct": 83.3
     },
     {
       "ticker": "950160.KQ",
@@ -6845,7 +9407,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 72.9
+      "sector_pct": 83.3
     },
     {
       "ticker": "0091L0.KQ",
@@ -6866,7 +9428,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 72.9
+      "sector_pct": 83.3
     },
     {
       "ticker": "476830.KQ",
@@ -6887,7 +9449,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 72.9
+      "sector_pct": 83.3
     },
     {
       "ticker": "093320.KQ",
@@ -6908,7 +9470,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.2
+      "sector_pct": 19.7
     },
     {
       "ticker": "090710.KQ",
@@ -6929,7 +9491,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 84.1
+      "sector_pct": 76.3
     },
     {
       "ticker": "083450.KQ",
@@ -6950,7 +9512,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.2
+      "sector_pct": 19.7
     },
     {
       "ticker": "388720.KQ",
@@ -6971,7 +9533,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 57.1
+      "sector_pct": 53.4
     },
     {
       "ticker": "079940.KQ",
@@ -6992,7 +9554,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.2
+      "sector_pct": 19.7
     },
     {
       "ticker": "041960.KQ",
@@ -7013,7 +9575,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 57.1
+      "sector_pct": 53.4
     },
     {
       "ticker": "094800.KS",
@@ -7034,7 +9596,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 8.6
+      "sector_pct": 12.8
     },
     {
       "ticker": "358570.KQ",
@@ -7055,7 +9617,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 72.9
+      "sector_pct": 83.3
     },
     {
       "ticker": "0158S0.KQ",
@@ -7076,7 +9638,406 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 57.1
+      "sector_pct": 53.4
+    },
+    {
+      "ticker": "0220W0.KS",
+      "name": "한화머시너리앤서비스홀딩스",
+      "sector": "KOSPI",
+      "price": 6420,
+      "fair_price": 6420,
+      "mos_price": 5136,
+      "upside": 0.0,
+      "drawdown_52w": -38.9,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 12.8
+    },
+    {
+      "ticker": "052020.KQ",
+      "name": "에스티큐브",
+      "sector": "투자주의환기종목(소속부없음)",
+      "price": 7130,
+      "fair_price": 7130,
+      "mos_price": 5704,
+      "upside": 0.0,
+      "drawdown_52w": -68.3,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 50.0
+    },
+    {
+      "ticker": "027360.KQ",
+      "name": "아주IB투자",
+      "sector": "중견기업부",
+      "price": 3925,
+      "fair_price": 3925,
+      "mos_price": 3140,
+      "upside": 0.0,
+      "drawdown_52w": -80.3,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 76.3
+    },
+    {
+      "ticker": "219130.KQ",
+      "name": "타이거일렉",
+      "sector": "벤처기업부",
+      "price": 72500,
+      "fair_price": 72500,
+      "mos_price": 58000,
+      "upside": 0.0,
+      "drawdown_52w": -38.5,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 53.4
+    },
+    {
+      "ticker": "045100.KQ",
+      "name": "한양이엔지",
+      "sector": "우량기업부",
+      "price": 25750,
+      "fair_price": 25750,
+      "mos_price": 20600,
+      "upside": 0.0,
+      "drawdown_52w": -34.6,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 19.7
+    },
+    {
+      "ticker": "0120G0.KS",
+      "name": "삼양바이오팜",
+      "sector": "KOSPI",
+      "price": 57500,
+      "fair_price": 57500,
+      "mos_price": 46000,
+      "upside": 0.0,
+      "drawdown_52w": -61.9,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 12.8
+    },
+    {
+      "ticker": "101730.KQ",
+      "name": "위메이드맥스",
+      "sector": "중견기업부",
+      "price": 4855,
+      "fair_price": 4855,
+      "mos_price": 3884,
+      "upside": 0.0,
+      "drawdown_52w": -40.5,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 76.3
+    },
+    {
+      "ticker": "082270.KQ",
+      "name": "젬백스",
+      "sector": "벤처기업부",
+      "price": 8850,
+      "fair_price": 8850,
+      "mos_price": 7080,
+      "upside": 0.0,
+      "drawdown_52w": -81.9,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 53.4
+    },
+    {
+      "ticker": "078160.KQ",
+      "name": "메디포스트",
+      "sector": "벤처기업부",
+      "price": 10210,
+      "fair_price": 10210,
+      "mos_price": 8168,
+      "upside": 0.0,
+      "drawdown_52w": -64.9,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 53.4
+    },
+    {
+      "ticker": "101160.KQ",
+      "name": "월덱스",
+      "sector": "우량기업부",
+      "price": 24050,
+      "fair_price": 24050,
+      "mos_price": 19240,
+      "upside": 0.0,
+      "drawdown_52w": -32.1,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 19.7
+    },
+    {
+      "ticker": "121440.KQ",
+      "name": "골프존홀딩스",
+      "sector": "우량기업부",
+      "price": 8930,
+      "fair_price": 8930,
+      "mos_price": 7144,
+      "upside": 0.0,
+      "drawdown_52w": -4.1,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 19.7
+    },
+    {
+      "ticker": "078130.KQ",
+      "name": "에스엠국일",
+      "sector": "중견기업부",
+      "price": 3180,
+      "fair_price": 3180,
+      "mos_price": 2544,
+      "upside": 0.0,
+      "drawdown_52w": -46.7,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 76.3
+    },
+    {
+      "ticker": "079370.KQ",
+      "name": "제우스",
+      "sector": "우량기업부",
+      "price": 11630,
+      "fair_price": 11630,
+      "mos_price": 9304,
+      "upside": 0.0,
+      "drawdown_52w": -44.5,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 19.7
+    },
+    {
+      "ticker": "138080.KQ",
+      "name": "오이솔루션",
+      "sector": "벤처기업부",
+      "price": 26450,
+      "fair_price": 26450,
+      "mos_price": 21160,
+      "upside": 0.0,
+      "drawdown_52w": -54.3,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 53.4
+    },
+    {
+      "ticker": "025980.KQ",
+      "name": "아난티",
+      "sector": "우량기업부",
+      "price": 3260,
+      "fair_price": 3260,
+      "mos_price": 2608,
+      "upside": 0.0,
+      "drawdown_52w": -64.6,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 19.7
+    },
+    {
+      "ticker": "206650.KQ",
+      "name": "유바이오로직스",
+      "sector": "우량기업부",
+      "price": 8690,
+      "fair_price": 8690,
+      "mos_price": 6952,
+      "upside": 0.0,
+      "drawdown_52w": -50.9,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 19.7
+    },
+    {
+      "ticker": "078350.KQ",
+      "name": "한양디지텍",
+      "sector": "우량기업부",
+      "price": 20750,
+      "fair_price": 20750,
+      "mos_price": 16600,
+      "upside": 0.0,
+      "drawdown_52w": -53.2,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 19.7
+    },
+    {
+      "ticker": "056080.KQ",
+      "name": "유진로봇",
+      "sector": "중견기업부",
+      "price": 8110,
+      "fair_price": 8110,
+      "mos_price": 6488,
+      "upside": 0.0,
+      "drawdown_52w": -83.6,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 76.3
+    },
+    {
+      "ticker": "078020.KQ",
+      "name": "LS증권",
+      "sector": "우량기업부",
+      "price": 5520,
+      "fair_price": 5520,
+      "mos_price": 4416,
+      "upside": 0.0,
+      "drawdown_52w": -39.9,
+      "anchor_mix": "현재가",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 19.7
     },
     {
       "ticker": "218410.KQ",
@@ -7097,7 +10058,49 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 21.2
+      "sector_pct": 19.7
+    },
+    {
+      "ticker": "060720.KQ",
+      "name": "KH바텍",
+      "sector": "중견기업부",
+      "price": 17180,
+      "fair_price": 15500,
+      "mos_price": 12400,
+      "upside": -9.8,
+      "drawdown_52w": -13.9,
+      "anchor_mix": "Target",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 76.3
+    },
+    {
+      "ticker": "073490.KQ",
+      "name": "LIG아큐버",
+      "sector": "우량기업부",
+      "price": 51400,
+      "fair_price": 42000,
+      "mos_price": 33600,
+      "upside": -18.3,
+      "drawdown_52w": -17.8,
+      "anchor_mix": "Target",
+      "score": 41,
+      "verdict": "주의(함정 의심)",
+      "flags": "지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 19.7
     },
     {
       "ticker": "0126Z0.KS",
@@ -7118,7 +10121,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 8.6
+      "sector_pct": 12.8
     },
     {
       "ticker": "183300.KQ",
@@ -7139,7 +10142,7 @@
       "div_yield": 179.0,
       "dps": 280,
       "div_freq": 1,
-      "sector_pct": 8.7
+      "sector_pct": 9.1
     },
     {
       "ticker": "356680.KQ",
@@ -7160,7 +10163,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 35.7
+      "sector_pct": 34.5
     },
     {
       "ticker": "006340.KS",
@@ -7181,7 +10184,196 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 7.7
+      "sector_pct": 10.8
+    },
+    {
+      "ticker": "00104K.KS",
+      "name": "CJ4우(전환)",
+      "sector": "KOSPI",
+      "price": 122200,
+      "fair_price": 122200,
+      "mos_price": 97760,
+      "upside": 0.0,
+      "drawdown_52w": -38.9,
+      "anchor_mix": "현재가",
+      "score": 40,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -0.5,
+      "div_yield": 267.0,
+      "dps": 3300,
+      "div_freq": 1,
+      "sector_pct": 10.8
+    },
+    {
+      "ticker": "377740.KS",
+      "name": "바이오노트",
+      "sector": "KOSPI",
+      "price": 4450,
+      "fair_price": 4450,
+      "mos_price": 3560,
+      "upside": 0.0,
+      "drawdown_52w": -28.9,
+      "anchor_mix": "현재가",
+      "score": 40,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -13.2,
+      "div_yield": 536.0,
+      "dps": 228,
+      "div_freq": 1,
+      "sector_pct": 10.8
+    },
+    {
+      "ticker": "002240.KS",
+      "name": "고려제강",
+      "sector": "KOSPI",
+      "price": 16670,
+      "fair_price": 16670,
+      "mos_price": 13336,
+      "upside": 0.0,
+      "drawdown_52w": -41.1,
+      "anchor_mix": "현재가",
+      "score": 40,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -0.5,
+      "div_yield": 219.0,
+      "dps": 350,
+      "div_freq": 1,
+      "sector_pct": 10.8
+    },
+    {
+      "ticker": "145990.KS",
+      "name": "삼양사",
+      "sector": "KOSPI",
+      "price": 45000,
+      "fair_price": 45000,
+      "mos_price": 36000,
+      "upside": 0.0,
+      "drawdown_52w": -16.5,
+      "anchor_mix": "현재가",
+      "score": 40,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -6.0,
+      "div_yield": 409.0,
+      "dps": 1750,
+      "div_freq": 1,
+      "sector_pct": 10.8
+    },
+    {
+      "ticker": "000070.KS",
+      "name": "삼양홀딩스",
+      "sector": "KOSPI",
+      "price": 60500,
+      "fair_price": 60500,
+      "mos_price": 48400,
+      "upside": 0.0,
+      "drawdown_52w": -19.9,
+      "anchor_mix": "현재가",
+      "score": 40,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -4.1,
+      "div_yield": 601.0,
+      "dps": 3500,
+      "div_freq": 1,
+      "sector_pct": 10.8
+    },
+    {
+      "ticker": "001510.KS",
+      "name": "SK증권",
+      "sector": "KOSPI",
+      "price": 1782,
+      "fair_price": 1782,
+      "mos_price": 1426,
+      "upside": 0.0,
+      "drawdown_52w": -71.2,
+      "anchor_mix": "현재가",
+      "score": 40,
+      "verdict": "주의(함정 의심)",
+      "flags": "고부채, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 8.4,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 10.8
+    },
+    {
+      "ticker": "003280.KS",
+      "name": "흥아해운",
+      "sector": "KOSPI",
+      "price": 1461,
+      "fair_price": 1461,
+      "mos_price": 1169,
+      "upside": 0.0,
+      "drawdown_52w": -69.5,
+      "anchor_mix": "현재가",
+      "score": 40,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 11.1,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 10.8
+    },
+    {
+      "ticker": "004710.KS",
+      "name": "한솔테크닉스",
+      "sector": "KOSPI",
+      "price": 6030,
+      "fair_price": 6030,
+      "mos_price": 4824,
+      "upside": 0.0,
+      "drawdown_52w": -63.3,
+      "anchor_mix": "현재가",
+      "score": 40,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -1.6,
+      "div_yield": 156.0,
+      "dps": 91,
+      "div_freq": 1,
+      "sector_pct": 10.8
+    },
+    {
+      "ticker": "002320.KS",
+      "name": "한진",
+      "sector": "KOSPI",
+      "price": 20250,
+      "fair_price": 20250,
+      "mos_price": 16200,
+      "upside": 0.0,
+      "drawdown_52w": -14.4,
+      "anchor_mix": "현재가",
+      "score": 40,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -0.8,
+      "div_yield": 300.0,
+      "dps": 600,
+      "div_freq": 1,
+      "sector_pct": 10.8
     },
     {
       "ticker": "232140.KQ",
@@ -7202,7 +10394,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 8.7
+      "sector_pct": 9.1
+    },
+    {
+      "ticker": "456040.KS",
+      "name": "OCI",
+      "sector": "KOSPI",
+      "price": 55400,
+      "fair_price": 131995,
+      "mos_price": 105596,
+      "upside": 138.3,
+      "drawdown_52w": -66.1,
+      "anchor_mix": "Target+PER",
+      "score": 37,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 현금유출, 지표결측",
+      "per": 4.83,
+      "pbr": null,
+      "roe": 4.4,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 9.2
     },
     {
       "ticker": "475150.KS",
@@ -7223,7 +10436,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 7.3
+      "sector_pct": 9.2
     },
     {
       "ticker": "004990.KS",
@@ -7244,7 +10457,7 @@
       "div_yield": 476.0,
       "dps": 1250,
       "div_freq": 1,
-      "sector_pct": 7.0
+      "sector_pct": 8.8
     },
     {
       "ticker": "034020.KS",
@@ -7265,7 +10478,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 6.3
+      "sector_pct": 8.0
     },
     {
       "ticker": "323280.KQ",
@@ -7286,7 +10499,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 70.5
+      "sector_pct": 60.5
     },
     {
       "ticker": "295310.KQ",
@@ -7307,7 +10520,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 54.2
+      "sector_pct": 67.9
     },
     {
       "ticker": "003530.KS",
@@ -7328,7 +10541,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 6.3
+      "sector_pct": 8.0
     },
     {
       "ticker": "033790.KQ",
@@ -7349,7 +10562,133 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 70.5
+      "sector_pct": 60.5
+    },
+    {
+      "ticker": "017940.KS",
+      "name": "E1",
+      "sector": "KOSPI",
+      "price": 74400,
+      "fair_price": 74400,
+      "mos_price": 59520,
+      "upside": 0.0,
+      "drawdown_52w": -35.0,
+      "anchor_mix": "현재가",
+      "score": 35,
+      "verdict": "주의(함정 의심)",
+      "flags": "고부채, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 6.9,
+      "div_yield": 623.0,
+      "dps": 4550,
+      "div_freq": 2,
+      "sector_pct": 8.0
+    },
+    {
+      "ticker": "475830.KQ",
+      "name": "오름테라퓨틱",
+      "sector": "기술성장기업부",
+      "price": 18350,
+      "fair_price": 18350,
+      "mos_price": 14680,
+      "upside": 0.0,
+      "drawdown_52w": -87.5,
+      "anchor_mix": "현재가",
+      "score": 35,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 7.1,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 67.9
+    },
+    {
+      "ticker": "452260.KS",
+      "name": "한화갤러리아",
+      "sector": "KOSPI",
+      "price": 1987,
+      "fair_price": 1987,
+      "mos_price": 1590,
+      "upside": 0.0,
+      "drawdown_52w": -51.8,
+      "anchor_mix": "현재가",
+      "score": 35,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 3.1,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 8.0
+    },
+    {
+      "ticker": "203650.KQ",
+      "name": "드림시큐리티",
+      "sector": "중견기업부",
+      "price": 3805,
+      "fair_price": 3805,
+      "mos_price": 3044,
+      "upside": 0.0,
+      "drawdown_52w": -20.9,
+      "anchor_mix": "현재가",
+      "score": 35,
+      "verdict": "주의(함정 의심)",
+      "flags": "고부채, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 6.1,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 60.5
+    },
+    {
+      "ticker": "340450.KQ",
+      "name": "지씨지놈",
+      "sector": "기술성장기업부",
+      "price": 15760,
+      "fair_price": 15760,
+      "mos_price": 12608,
+      "upside": 0.0,
+      "drawdown_52w": -4.3,
+      "anchor_mix": "현재가",
+      "score": 35,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": 49.64,
+      "pbr": null,
+      "roe": 5.5,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 67.9
+    },
+    {
+      "ticker": "047920.KQ",
+      "name": "HLB제약",
+      "sector": "기술성장기업부",
+      "price": 7280,
+      "fair_price": 7280,
+      "mos_price": 5824,
+      "upside": 0.0,
+      "drawdown_52w": -67.3,
+      "anchor_mix": "현재가",
+      "score": 35,
+      "verdict": "주의(함정 의심)",
+      "flags": "현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 2.1,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 67.9
     },
     {
       "ticker": "450080.KS",
@@ -7370,7 +10709,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 6.3
+      "sector_pct": 8.0
     },
     {
       "ticker": "178320.KQ",
@@ -7391,7 +10730,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 63.6
+      "sector_pct": 55.3
     },
     {
       "ticker": "204270.KQ",
@@ -7412,7 +10751,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 59.1
+      "sector_pct": 52.6
     },
     {
       "ticker": "005690.KS",
@@ -7433,7 +10772,28 @@
       "div_yield": 54.0,
       "dps": 50,
       "div_freq": 1,
-      "sector_pct": 4.5
+      "sector_pct": 6.5
+    },
+    {
+      "ticker": "044490.KQ",
+      "name": "태웅",
+      "sector": "우량기업부",
+      "price": 20800,
+      "fair_price": 46152,
+      "mos_price": 36922,
+      "upside": 121.9,
+      "drawdown_52w": -66.1,
+      "anchor_mix": "Target+PER",
+      "score": 32,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 과대괴리, 지표결측",
+      "per": 8.36,
+      "pbr": null,
+      "roe": -1.3,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 7.7
     },
     {
       "ticker": "160190.KQ",
@@ -7454,7 +10814,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 54.5
+      "sector_pct": 48.7
     },
     {
       "ticker": "361610.KS",
@@ -7475,7 +10835,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 4.5
+      "sector_pct": 6.5
     },
     {
       "ticker": "009420.KS",
@@ -7496,7 +10856,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 4.5
+      "sector_pct": 6.5
+    },
+    {
+      "ticker": "024850.KQ",
+      "name": "HLB이노베이션",
+      "sector": "중견기업부",
+      "price": 15100,
+      "fair_price": 23143,
+      "mos_price": 18514,
+      "upside": 53.3,
+      "drawdown_52w": -45.5,
+      "anchor_mix": "Target",
+      "score": 32,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -13.3,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 48.7
     },
     {
       "ticker": "108490.KQ",
@@ -7517,7 +10898,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 45.8
+      "sector_pct": 57.7
     },
     {
       "ticker": "310210.KQ",
@@ -7538,7 +10919,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 45.8
+      "sector_pct": 57.7
     },
     {
       "ticker": "079160.KS",
@@ -7559,7 +10940,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 4.5
+      "sector_pct": 6.5
     },
     {
       "ticker": "373220.KS",
@@ -7580,7 +10961,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 4.5
+      "sector_pct": 6.5
     },
     {
       "ticker": "011790.KS",
@@ -7601,7 +10982,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 4.5
+      "sector_pct": 6.5
+    },
+    {
+      "ticker": "486990.KQ",
+      "name": "노타",
+      "sector": "기술성장기업부",
+      "price": 17590,
+      "fair_price": 22000,
+      "mos_price": 17600,
+      "upside": 25.1,
+      "drawdown_52w": -70.6,
+      "anchor_mix": "Target",
+      "score": 32,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -169.6,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 57.7
     },
     {
       "ticker": "277810.KQ",
@@ -7622,7 +11024,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 45.8
+      "sector_pct": 57.7
     },
     {
       "ticker": "001440.KS",
@@ -7643,7 +11045,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 4.5
+      "sector_pct": 6.5
     },
     {
       "ticker": "092870.KQ",
@@ -7664,7 +11066,49 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 5.8
+      "sector_pct": 6.7
+    },
+    {
+      "ticker": "336370.KS",
+      "name": "솔루스첨단소재",
+      "sector": "KOSPI",
+      "price": 5570,
+      "fair_price": 10375,
+      "mos_price": 8300,
+      "upside": 86.3,
+      "drawdown_52w": -67.0,
+      "anchor_mix": "Target",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -14.3,
+      "div_yield": 15.0,
+      "dps": 10,
+      "div_freq": 1,
+      "sector_pct": 4.0
+    },
+    {
+      "ticker": "448900.KQ",
+      "name": "한국피아이엠",
+      "sector": "기술성장기업부",
+      "price": 82100,
+      "fair_price": 85000,
+      "mos_price": 68000,
+      "upside": 3.5,
+      "drawdown_52w": -54.0,
+      "anchor_mix": "Target",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": 246.32,
+      "pbr": null,
+      "roe": -3.0,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 46.2
     },
     {
       "ticker": "028300.KQ",
@@ -7685,7 +11129,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 47.7
+      "sector_pct": 42.1
     },
     {
       "ticker": "051915.KS",
@@ -7706,7 +11150,7 @@
       "div_yield": 175.0,
       "dps": 2050,
       "div_freq": 1,
-      "sector_pct": 2.6
+      "sector_pct": 4.0
     },
     {
       "ticker": "000400.KS",
@@ -7727,7 +11171,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 2.6
+      "sector_pct": 4.0
     },
     {
       "ticker": "466100.KQ",
@@ -7748,7 +11192,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 35.4
+      "sector_pct": 46.2
     },
     {
       "ticker": "137310.KS",
@@ -7769,7 +11213,7 @@
       "div_yield": 321.0,
       "dps": 200,
       "div_freq": 1,
-      "sector_pct": 2.6
+      "sector_pct": 4.0
     },
     {
       "ticker": "417200.KQ",
@@ -7790,7 +11234,7 @@
       "div_yield": 21.0,
       "dps": 22,
       "div_freq": 1,
-      "sector_pct": 47.7
+      "sector_pct": 42.1
     },
     {
       "ticker": "001570.KS",
@@ -7811,7 +11255,217 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 2.6
+      "sector_pct": 4.0
+    },
+    {
+      "ticker": "003030.KS",
+      "name": "세아제강지주",
+      "sector": "KOSPI",
+      "price": 124800,
+      "fair_price": 124800,
+      "mos_price": 99840,
+      "upside": 0.0,
+      "drawdown_52w": -52.0,
+      "anchor_mix": "현재가",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -3.3,
+      "div_yield": 158.0,
+      "dps": 1800,
+      "div_freq": 1,
+      "sector_pct": 4.0
+    },
+    {
+      "ticker": "161000.KS",
+      "name": "애경케미칼",
+      "sector": "KOSPI",
+      "price": 9210,
+      "fair_price": 9210,
+      "mos_price": 7368,
+      "upside": 0.0,
+      "drawdown_52w": -53.9,
+      "anchor_mix": "현재가",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -0.1,
+      "div_yield": 154.0,
+      "dps": 144,
+      "div_freq": 2,
+      "sector_pct": 4.0
+    },
+    {
+      "ticker": "376900.KQ",
+      "name": "로킷헬스케어",
+      "sector": "기술성장기업부",
+      "price": 25000,
+      "fair_price": 25000,
+      "mos_price": 20000,
+      "upside": 0.0,
+      "drawdown_52w": -83.7,
+      "anchor_mix": "현재가",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -72.4,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 46.2
+    },
+    {
+      "ticker": "019170.KS",
+      "name": "신풍제약",
+      "sector": "KOSPI",
+      "price": 8170,
+      "fair_price": 8170,
+      "mos_price": 6536,
+      "upside": 0.0,
+      "drawdown_52w": -44.7,
+      "anchor_mix": "현재가",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -7.1,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 4.0
+    },
+    {
+      "ticker": "029530.KS",
+      "name": "신도리코",
+      "sector": "KOSPI",
+      "price": 46500,
+      "fair_price": 46500,
+      "mos_price": 37200,
+      "upside": 0.0,
+      "drawdown_52w": -36.5,
+      "anchor_mix": "현재가",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -1.0,
+      "div_yield": 224.0,
+      "dps": 1000,
+      "div_freq": 1,
+      "sector_pct": 4.0
+    },
+    {
+      "ticker": "036710.KQ",
+      "name": "심텍홀딩스",
+      "sector": "중견기업부",
+      "price": 7310,
+      "fair_price": 7310,
+      "mos_price": 5848,
+      "upside": 0.0,
+      "drawdown_52w": -11.1,
+      "anchor_mix": "현재가",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -13.3,
+      "div_yield": 14.0,
+      "dps": 10,
+      "div_freq": 1,
+      "sector_pct": 42.1
+    },
+    {
+      "ticker": "394800.KQ",
+      "name": "쓰리빌리언",
+      "sector": "기술성장기업부",
+      "price": 11650,
+      "fair_price": 11650,
+      "mos_price": 9320,
+      "upside": 0.0,
+      "drawdown_52w": -38.0,
+      "anchor_mix": "현재가",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -29.2,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 46.2
+    },
+    {
+      "ticker": "344820.KS",
+      "name": "KCC글라스",
+      "sector": "KOSPI",
+      "price": 20850,
+      "fair_price": 20850,
+      "mos_price": 16680,
+      "upside": 0.0,
+      "drawdown_52w": -33.7,
+      "anchor_mix": "현재가",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -4.6,
+      "div_yield": 777.0,
+      "dps": 1600,
+      "div_freq": 2,
+      "sector_pct": 4.0
+    },
+    {
+      "ticker": "104700.KS",
+      "name": "한국철강",
+      "sector": "KOSPI",
+      "price": 10980,
+      "fair_price": 10890,
+      "mos_price": 8712,
+      "upside": -0.8,
+      "drawdown_52w": -15.3,
+      "anchor_mix": "Target+PER",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": 16.84,
+      "pbr": null,
+      "roe": -1.9,
+      "div_yield": 314.0,
+      "dps": 350,
+      "div_freq": 1,
+      "sector_pct": 4.0
+    },
+    {
+      "ticker": "403550.KS",
+      "name": "쏘카",
+      "sector": "KOSPI",
+      "price": 9520,
+      "fair_price": 8530,
+      "mos_price": 6824,
+      "upside": -10.4,
+      "drawdown_52w": -54.7,
+      "anchor_mix": "Target+PER",
+      "score": 30,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 고부채, 지표결측",
+      "per": 31.32,
+      "pbr": null,
+      "roe": -1.7,
+      "div_yield": 98.0,
+      "dps": 92,
+      "div_freq": 1,
+      "sector_pct": 4.0
     },
     {
       "ticker": "437730.KQ",
@@ -7832,7 +11486,91 @@
       "div_yield": 6.0,
       "dps": 50,
       "div_freq": 1,
-      "sector_pct": 35.4
+      "sector_pct": 46.2
+    },
+    {
+      "ticker": "089010.KQ",
+      "name": "켐트로닉스",
+      "sector": "우량기업부",
+      "price": 19270,
+      "fair_price": 57000,
+      "mos_price": 45600,
+      "upside": 195.8,
+      "drawdown_52w": -60.6,
+      "anchor_mix": "Target",
+      "score": 29,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 3.8
+    },
+    {
+      "ticker": "089890.KQ",
+      "name": "코세스",
+      "sector": "우량기업부",
+      "price": 28000,
+      "fair_price": 73000,
+      "mos_price": 58400,
+      "upside": 160.7,
+      "drawdown_52w": -45.5,
+      "anchor_mix": "Target",
+      "score": 29,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 3.8
+    },
+    {
+      "ticker": "099190.KQ",
+      "name": "아이센스",
+      "sector": "중견기업부",
+      "price": 13250,
+      "fair_price": 33500,
+      "mos_price": 26800,
+      "upside": 152.8,
+      "drawdown_52w": -52.0,
+      "anchor_mix": "Target",
+      "score": 29,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 35.5
+    },
+    {
+      "ticker": "033500.KQ",
+      "name": "동성화인텍",
+      "sector": "우량기업부",
+      "price": 12690,
+      "fair_price": 32000,
+      "mos_price": 25600,
+      "upside": 152.2,
+      "drawdown_52w": -60.5,
+      "anchor_mix": "Target",
+      "score": 29,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 3.8
     },
     {
       "ticker": "084370.KQ",
@@ -7853,7 +11591,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 2.9
+      "sector_pct": 3.8
     },
     {
       "ticker": "039200.KQ",
@@ -7874,7 +11612,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 28.6
+      "sector_pct": 29.3
     },
     {
       "ticker": "083650.KQ",
@@ -7895,7 +11633,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 2.9
+      "sector_pct": 3.8
+    },
+    {
+      "ticker": "077360.KQ",
+      "name": "덕산하이메탈",
+      "sector": "벤처기업부",
+      "price": 7640,
+      "fair_price": 17500,
+      "mos_price": 14000,
+      "upside": 129.1,
+      "drawdown_52w": -63.8,
+      "anchor_mix": "Target",
+      "score": 29,
+      "verdict": "주의(함정 의심)",
+      "flags": "과대괴리, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": NaN,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 29.3
     },
     {
       "ticker": "067310.KQ",
@@ -7916,7 +11675,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 40.9
+      "sector_pct": 35.5
     },
     {
       "ticker": "036810.KQ",
@@ -7937,7 +11696,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 34.1
+      "sector_pct": 30.3
     },
     {
       "ticker": "490470.KQ",
@@ -7958,7 +11717,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 29.2
+      "sector_pct": 38.5
     },
     {
       "ticker": "036540.KQ",
@@ -7979,7 +11738,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 34.1
+      "sector_pct": 30.3
+    },
+    {
+      "ticker": "009410.KS",
+      "name": "태영건설",
+      "sector": "KOSPI",
+      "price": 1196,
+      "fair_price": 1196,
+      "mos_price": 957,
+      "upside": 0.0,
+      "drawdown_52w": -47.4,
+      "anchor_mix": "현재가",
+      "score": 25,
+      "verdict": "주의(함정 의심)",
+      "flags": "고부채, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": 7.5,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 2.3
     },
     {
       "ticker": "491000.KQ",
@@ -8000,7 +11780,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 20.8
+      "sector_pct": 24.4
+    },
+    {
+      "ticker": "389500.KQ",
+      "name": "에스비비테크",
+      "sector": "기술성장기업부",
+      "price": 49750,
+      "fair_price": 52000,
+      "mos_price": 41600,
+      "upside": 4.5,
+      "drawdown_52w": -56.7,
+      "anchor_mix": "Target",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -132.2,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 24.4
     },
     {
       "ticker": "454910.KS",
@@ -8021,7 +11822,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 1.6
+      "sector_pct": 1.7
     },
     {
       "ticker": "010170.KQ",
@@ -8042,7 +11843,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 15.9
+      "sector_pct": 15.8
     },
     {
       "ticker": "347850.KQ",
@@ -8063,7 +11864,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 20.8
+      "sector_pct": 24.4
     },
     {
       "ticker": "032500.KQ",
@@ -8084,7 +11885,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 15.9
+      "sector_pct": 15.8
     },
     {
       "ticker": "115180.KQ",
@@ -8105,7 +11906,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 17.9
+      "sector_pct": 15.5
     },
     {
       "ticker": "127120.KQ",
@@ -8126,7 +11927,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 17.9
+      "sector_pct": 15.5
     },
     {
       "ticker": "085660.KQ",
@@ -8147,7 +11948,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 15.9
+      "sector_pct": 15.8
     },
     {
       "ticker": "090360.KQ",
@@ -8168,7 +11969,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 15.9
+      "sector_pct": 15.8
     },
     {
       "ticker": "048410.KQ",
@@ -8189,7 +11990,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 15.9
+      "sector_pct": 15.8
     },
     {
       "ticker": "161580.KQ",
@@ -8210,7 +12011,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 15.9
+      "sector_pct": 15.8
     },
     {
       "ticker": "456010.KQ",
@@ -8231,7 +12032,343 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 20.8
+      "sector_pct": 24.4
+    },
+    {
+      "ticker": "475960.KQ",
+      "name": "토모큐브",
+      "sector": "기술성장기업부",
+      "price": 39650,
+      "fair_price": 39650,
+      "mos_price": 31720,
+      "upside": 0.0,
+      "drawdown_52w": -41.5,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": 83.3,
+      "pbr": null,
+      "roe": -10.2,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 24.4
+    },
+    {
+      "ticker": "174900.KQ",
+      "name": "앱클론",
+      "sector": "벤처기업부",
+      "price": 24900,
+      "fair_price": 24900,
+      "mos_price": 19920,
+      "upside": 0.0,
+      "drawdown_52w": -74.0,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -45.0,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 15.5
+    },
+    {
+      "ticker": "225570.KQ",
+      "name": "넥슨게임즈",
+      "sector": "중견기업부",
+      "price": 7410,
+      "fair_price": 7410,
+      "mos_price": 5928,
+      "upside": 0.0,
+      "drawdown_52w": -47.3,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -29.7,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 15.8
+    },
+    {
+      "ticker": "348340.KQ",
+      "name": "뉴로메카",
+      "sector": "기술성장기업부",
+      "price": 18450,
+      "fair_price": 18450,
+      "mos_price": 14760,
+      "upside": 0.0,
+      "drawdown_52w": -77.8,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -73.0,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 24.4
+    },
+    {
+      "ticker": "003620.KS",
+      "name": "KG모빌리티",
+      "sector": "KOSPI",
+      "price": 2105,
+      "fair_price": 2105,
+      "mos_price": 1684,
+      "upside": 0.0,
+      "drawdown_52w": -54.9,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -4.8,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 1.7
+    },
+    {
+      "ticker": "399720.KQ",
+      "name": "가온칩스",
+      "sector": "벤처기업부",
+      "price": 35150,
+      "fair_price": 35150,
+      "mos_price": 28120,
+      "upside": 0.0,
+      "drawdown_52w": -57.8,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -0.1,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 15.5
+    },
+    {
+      "ticker": "494120.KQ",
+      "name": "큐리오시스",
+      "sector": "기술성장기업부",
+      "price": 26450,
+      "fair_price": 26450,
+      "mos_price": 21160,
+      "upside": 0.0,
+      "drawdown_52w": -39.9,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -62.8,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 24.4
+    },
+    {
+      "ticker": "187660.KQ",
+      "name": "페니트리움바이오",
+      "sector": "중견기업부",
+      "price": 6210,
+      "fair_price": 6210,
+      "mos_price": 4968,
+      "upside": 0.0,
+      "drawdown_52w": -71.1,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -88.9,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 15.8
+    },
+    {
+      "ticker": "372320.KQ",
+      "name": "큐로셀",
+      "sector": "기술성장기업부",
+      "price": 25400,
+      "fair_price": 25400,
+      "mos_price": 20320,
+      "upside": 0.0,
+      "drawdown_52w": -61.5,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -119.8,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 24.4
+    },
+    {
+      "ticker": "069540.KQ",
+      "name": "빛과전자",
+      "sector": "벤처기업부",
+      "price": 3280,
+      "fair_price": 3280,
+      "mos_price": 2624,
+      "upside": 0.0,
+      "drawdown_52w": -59.5,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -18.0,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 15.5
+    },
+    {
+      "ticker": "271940.KS",
+      "name": "일진하이솔루스",
+      "sector": "KOSPI",
+      "price": 9850,
+      "fair_price": 9850,
+      "mos_price": 7880,
+      "upside": 0.0,
+      "drawdown_52w": -49.8,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -0.2,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 1.7
+    },
+    {
+      "ticker": "067390.KQ",
+      "name": "아스트",
+      "sector": "중견기업부",
+      "price": 4795,
+      "fair_price": 4795,
+      "mos_price": 3836,
+      "upside": 0.0,
+      "drawdown_52w": -53.8,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -2.9,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 15.8
+    },
+    {
+      "ticker": "455900.KQ",
+      "name": "엔젤로보틱스",
+      "sector": "기술성장기업부",
+      "price": 20950,
+      "fair_price": 20950,
+      "mos_price": 16760,
+      "upside": 0.0,
+      "drawdown_52w": -52.3,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -27.7,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 24.4
+    },
+    {
+      "ticker": "389470.KQ",
+      "name": "인벤티지랩",
+      "sector": "기술성장기업부",
+      "price": 24400,
+      "fair_price": 24400,
+      "mos_price": 19520,
+      "upside": 0.0,
+      "drawdown_52w": -76.0,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -13.3,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 24.4
+    },
+    {
+      "ticker": "117730.KQ",
+      "name": "티로보틱스",
+      "sector": "벤처기업부",
+      "price": 14280,
+      "fair_price": 14280,
+      "mos_price": 11424,
+      "upside": 0.0,
+      "drawdown_52w": -53.8,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -84.6,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 15.5
+    },
+    {
+      "ticker": "025320.KQ",
+      "name": "시노펙스",
+      "sector": "우량기업부",
+      "price": 3320,
+      "fair_price": 3320,
+      "mos_price": 2656,
+      "upside": 0.0,
+      "drawdown_52w": -60.1,
+      "anchor_mix": "현재가",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -6.4,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 1.0
     },
     {
       "ticker": "302440.KS",
@@ -8252,7 +12389,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 1.6
+      "sector_pct": 1.7
     },
     {
       "ticker": "440110.KQ",
@@ -8273,7 +12410,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 12.5
+      "sector_pct": 10.3
     },
     {
       "ticker": "336260.KS",
@@ -8294,7 +12431,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 0.9
+      "sector_pct": 0.8
     },
     {
       "ticker": "020560.KS",
@@ -8315,7 +12452,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 0.9
+      "sector_pct": 0.8
     },
     {
       "ticker": "347700.KQ",
@@ -8336,7 +12473,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 6.2
+      "sector_pct": 6.4
     },
     {
       "ticker": "059090.KQ",
@@ -8357,7 +12494,28 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 7.1
+      "sector_pct": 3.4
+    },
+    {
+      "ticker": "000650.KS",
+      "name": "천일고속",
+      "sector": "KOSPI",
+      "price": 228000,
+      "fair_price": 228000,
+      "mos_price": 182400,
+      "upside": 0.0,
+      "drawdown_52w": -49.2,
+      "anchor_mix": "현재가",
+      "score": 10,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 고부채, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -95.5,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 0.8
     },
     {
       "ticker": "328130.KQ",
@@ -8378,7 +12536,49 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 6.2
+      "sector_pct": 6.4
+    },
+    {
+      "ticker": "278280.KQ",
+      "name": "천보",
+      "sector": "중견기업부",
+      "price": 25100,
+      "fair_price": 68600,
+      "mos_price": 54880,
+      "upside": 173.3,
+      "drawdown_52w": -64.5,
+      "anchor_mix": "Target",
+      "score": 8,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 과대괴리, 현금유출, 지표결측",
+      "per": 35.33,
+      "pbr": null,
+      "roe": -18.9,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 2.6
+    },
+    {
+      "ticker": "397030.KQ",
+      "name": "에이프릴바이오",
+      "sector": "기술성장기업부",
+      "price": 18080,
+      "fair_price": 45000,
+      "mos_price": 36000,
+      "upside": 148.9,
+      "drawdown_52w": -76.4,
+      "anchor_mix": "Target",
+      "score": 8,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 과대괴리, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -4.6,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 2.6
     },
     {
       "ticker": "066970.KS",
