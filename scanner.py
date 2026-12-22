@@ -1,3 +1,4 @@
+import argparse
 import json
 import re
 import time
@@ -56,7 +57,7 @@ def _to_float(val):
     return float(m.group(0)) if m else None
 
 
-def _get_kr_auto_universe(top_n: int = 400) -> dict:
+def _get_kr_auto_universe(top_n: int = 600) -> dict:
     """KRX 전체(KOSPI + KOSDAQ)에서 시총 상위 N개 자동 추출"""
     try:
         df = fdr.StockListing("KRX")
@@ -101,7 +102,7 @@ def _get_kr_auto_universe(top_n: int = 400) -> dict:
         return dict(FALLBACK_KR_UNIVERSE)
 
 
-def _get_us_auto_universe(sp_top: int = 200, nq_top: int = 100) -> dict:
+def _get_us_auto_universe(sp_top: int = 500, nq_top: int = 150) -> dict:
     """미국 S&P500 + NASDAQ 리스트 병합 자동 로드"""
     universe = {}
     for listing, limit in (("S&P500", sp_top), ("NASDAQ", nq_top)):
@@ -243,7 +244,10 @@ def _estimate_v3(
 ):
     anchors = []
     used_sources = []
-    is_fin_util = any(k in str(sector) for k in ("금융", "은행", "보험", "증권", "유틸리티", "통신", "리츠", "ETF", "Finance", "Utility", "REIT"))
+    is_fin_util = any(
+        k in str(sector)
+        for k in ("금융", "은행", "보험", "증권", "유틸리티", "통신", "리츠", "ETF", "Finance", "Utility", "REIT")
+    )
 
     if target and target > 0:
         anchors.append(target)
@@ -426,15 +430,33 @@ def scan_market(universe: dict, market: str, sleep_sec: float = 0.05):
 
 
 def main():
-    kst = timezone(timedelta(hours=9))
-    kr_univ = _get_kr_auto_universe(top_n=400)
-    us_univ = _get_us_auto_universe(sp_top=200, nq_top=100)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--market", choices=["all", "kr", "us"], default="all")
+    parser.add_argument("--kr-top", type=int, default=600)
+    parser.add_argument("--sp-top", type=int, default=500)
+    parser.add_argument("--nq-top", type=int, default=150)
+    args = parser.parse_args()
 
-    payload = {
-        "updated_at": datetime.now(kst).strftime("%Y-%m-%d %H:%M KST"),
-        "kr": scan_market(kr_univ, "KR", sleep_sec=0.04),
-        "us": scan_market(us_univ, "US", sleep_sec=0.08),
-    }
+    kst = timezone(timedelta(hours=9))
+
+    if OUT_PATH.exists():
+        try:
+            payload = json.loads(OUT_PATH.read_text(encoding="utf-8"))
+        except Exception:
+            payload = {"updated_at": "", "kr": [], "us": []}
+    else:
+        payload = {"updated_at": "", "kr": [], "us": []}
+
+    payload["updated_at"] = datetime.now(kst).strftime("%Y-%m-%d %H:%M KST")
+
+    if args.market in ("all", "kr"):
+        kr_univ = _get_kr_auto_universe(top_n=args.kr_top)
+        payload["kr"] = scan_market(kr_univ, "KR", sleep_sec=0.05)
+
+    if args.market in ("all", "us"):
+        us_univ = _get_us_auto_universe(sp_top=args.sp_top, nq_top=args.nq_top)
+        payload["us"] = scan_market(us_univ, "US", sleep_sec=0.10)
+
     OUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
