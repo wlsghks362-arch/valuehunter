@@ -289,8 +289,8 @@ with tab_search:
         if err:
             st.error(err)
         else:
-            cur = "원" if res["market"] == "KR" else "$"
             fmt = (lambda v: f"{v:,.0f}원") if res["market"] == "KR" else (lambda v: f"${v:,.2f}")
+            roe_txt = f"{res['roe']:.1f}%" if res["roe"] is not None else "-"
             st.markdown(f"### {res['name']} (`{res['symbol']}`) — **{res['score']}점**")
             c1, c2, c3, c4 = st.columns(4)
             c1.metric("현재가", fmt(res["price"]))
@@ -299,6 +299,6 @@ with tab_search:
             c4.metric(f"주당 배당금 ({res['div_freq']})", fmt(res["dps"]), f"연 {res['div_y']:.2f}%")
             st.info(
                 f"**적정가 출처:** {res['anchor_mix']} | "
-                f"**PER:** {res['per'] or '-'} | **PBR:** {res['pbr'] or '-'} | **ROE:** {f'{res[\"roe\"]:.1f}%' if res['roe'] is not None else '-'} | "
+                f"**PER:** {res['per'] or '-'} | **PBR:** {res['pbr'] or '-'} | **ROE:** {roe_txt} | "
                 f"**주의태그:** {res['flags']}"
             )
