@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25 07:41 KST",
+  "updated_at": "2026-12-25 19:17 KST",
   "kr": [
     {
       "ticker": "340570.KQ",
@@ -17,8 +17,8 @@
       "per": 7.56,
       "pbr": null,
       "roe": 24.2,
-      "div_yield": 240.0,
-      "dps": 750,
+      "div_yield": 304.0,
+      "dps": 950,
       "div_freq": 1,
       "sector_pct": 99.5
     },
@@ -38,7 +38,7 @@
       "per": 9.41,
       "pbr": null,
       "roe": 33.9,
-      "div_yield": 83.0,
+      "div_yield": 84.0,
       "dps": 250,
       "div_freq": 1,
       "sector_pct": 99.5
@@ -59,7 +59,7 @@
       "per": 9.68,
       "pbr": null,
       "roe": 46.4,
-      "div_yield": 29.0,
+      "div_yield": 32.0,
       "dps": 403,
       "div_freq": 1,
       "sector_pct": 99.5
@@ -101,7 +101,7 @@
       "per": 8.55,
       "pbr": null,
       "roe": 17.4,
-      "div_yield": 419.0,
+      "div_yield": 427.0,
       "dps": 4057,
       "div_freq": 4,
       "sector_pct": 99.5
@@ -122,7 +122,7 @@
       "per": 9.35,
       "pbr": null,
       "roe": 15.8,
-      "div_yield": 289.0,
+      "div_yield": 295.0,
       "dps": 4100,
       "div_freq": 1,
       "sector_pct": 99.5
@@ -143,7 +143,7 @@
       "per": 9.23,
       "pbr": null,
       "roe": 16.5,
-      "div_yield": 251.0,
+      "div_yield": 247.0,
       "dps": 5800,
       "div_freq": 1,
       "sector_pct": 99.5
@@ -164,7 +164,7 @@
       "per": 7.14,
       "pbr": null,
       "roe": 10.4,
-      "div_yield": 355.0,
+      "div_yield": 353.0,
       "dps": 5070,
       "div_freq": 4,
       "sector_pct": 98.1
@@ -185,7 +185,7 @@
       "per": 6.52,
       "pbr": null,
       "roe": 11.4,
-      "div_yield": 564.0,
+      "div_yield": 562.0,
       "dps": 1550,
       "div_freq": 1,
       "sector_pct": 98.1
@@ -206,7 +206,7 @@
       "per": 8.51,
       "pbr": null,
       "roe": 8.8,
-      "div_yield": 62.0,
+      "div_yield": 63.0,
       "dps": 1150,
       "div_freq": 1,
       "sector_pct": 98.1
@@ -227,7 +227,7 @@
       "per": 7.49,
       "pbr": null,
       "roe": 9.1,
-      "div_yield": 50.0,
+      "div_yield": 49.0,
       "dps": 150,
       "div_freq": 1,
       "sector_pct": 97.0
@@ -248,7 +248,7 @@
       "per": 9.2,
       "pbr": null,
       "roe": 14.4,
-      "div_yield": 453.0,
+      "div_yield": 465.0,
       "dps": 2480,
       "div_freq": 2,
       "sector_pct": 98.1
@@ -269,7 +269,7 @@
       "per": 9.19,
       "pbr": null,
       "roe": 12.0,
-      "div_yield": 53.0,
+      "div_yield": 52.0,
       "dps": 50,
       "div_freq": 1,
       "sector_pct": 97.0
@@ -290,7 +290,7 @@
       "per": 8.96,
       "pbr": null,
       "roe": 9.9,
-      "div_yield": 447.0,
+      "div_yield": 451.0,
       "dps": 5250,
       "div_freq": 2,
       "sector_pct": 98.1
@@ -311,7 +311,7 @@
       "per": 8.53,
       "pbr": null,
       "roe": 14.3,
-      "div_yield": 233.0,
+      "div_yield": 232.0,
       "dps": 650,
       "div_freq": 1,
       "sector_pct": 97.0
@@ -332,7 +332,7 @@
       "per": 9.54,
       "pbr": null,
       "roe": 13.3,
-      "div_yield": 626.0,
+      "div_yield": 633.0,
       "dps": 1230,
       "div_freq": 1,
       "sector_pct": 98.1
@@ -353,7 +353,7 @@
       "per": 12.69,
       "pbr": null,
       "roe": 25.7,
-      "div_yield": 79.0,
+      "div_yield": 80.0,
       "dps": 680,
       "div_freq": 1,
       "sector_pct": 94.6
@@ -395,7 +395,7 @@
       "per": 12.2,
       "pbr": null,
       "roe": 34.8,
-      "div_yield": 56.0,
+      "div_yield": 59.0,
       "dps": 6400,
       "div_freq": 2,
       "sector_pct": 96.4
@@ -437,7 +437,7 @@
       "per": 10.19,
       "pbr": null,
       "roe": 17.5,
-      "div_yield": 277.0,
+      "div_yield": 281.0,
       "dps": 510,
       "div_freq": 1,
       "sector_pct": 96.4
@@ -458,7 +458,7 @@
       "per": 13.73,
       "pbr": null,
       "roe": 92.4,
-      "div_yield": 135.0,
+      "div_yield": 141.0,
       "dps": 4000,
       "div_freq": 2,
       "sector_pct": 96.4
@@ -479,7 +479,7 @@
       "per": 10.32,
       "pbr": null,
       "roe": 16.8,
-      "div_yield": 169.0,
+      "div_yield": 168.0,
       "dps": 250,
       "div_freq": 1,
       "sector_pct": 94.6
@@ -500,7 +500,7 @@
       "per": 13.01,
       "pbr": null,
       "roe": 17.3,
-      "div_yield": 2163.0,
+      "div_yield": 2188.0,
       "dps": 15010,
       "div_freq": 4,
       "sector_pct": 96.4
@@ -521,7 +521,7 @@
       "per": 12.25,
       "pbr": null,
       "roe": 16.7,
-      "div_yield": 110.0,
+      "div_yield": 111.0,
       "dps": 790,
       "div_freq": 1,
       "sector_pct": 96.4
@@ -563,7 +563,7 @@
       "per": 7.52,
       "pbr": null,
       "roe": 3.2,
-      "div_yield": 280.0,
+      "div_yield": 284.0,
       "dps": 600,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -605,7 +605,7 @@
       "per": 7.55,
       "pbr": null,
       "roe": 5.8,
-      "div_yield": 162.0,
+      "div_yield": 163.0,
       "dps": 1700,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -626,7 +626,7 @@
       "per": 7.74,
       "pbr": null,
       "roe": 6.7,
-      "div_yield": 507.0,
+      "div_yield": 504.0,
       "dps": 2400,
       "div_freq": 4,
       "sector_pct": 92.7
@@ -647,7 +647,7 @@
       "per": 8.2,
       "pbr": null,
       "roe": 4.6,
-      "div_yield": 376.0,
+      "div_yield": 379.0,
       "dps": 500,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -689,7 +689,7 @@
       "per": 8.13,
       "pbr": null,
       "roe": 22.3,
-      "div_yield": 118.0,
+      "div_yield": 114.0,
       "dps": 300,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -710,7 +710,7 @@
       "per": 8.91,
       "pbr": null,
       "roe": 0.1,
-      "div_yield": 231.0,
+      "div_yield": 234.0,
       "dps": 1000,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -731,7 +731,7 @@
       "per": 7.53,
       "pbr": null,
       "roe": 2.7,
-      "div_yield": 156.0,
+      "div_yield": 152.0,
       "dps": 500,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -752,7 +752,7 @@
       "per": 8.92,
       "pbr": null,
       "roe": 5.5,
-      "div_yield": 111.0,
+      "div_yield": 114.0,
       "dps": 2240,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -773,7 +773,7 @@
       "per": 7.82,
       "pbr": null,
       "roe": 7.2,
-      "div_yield": 454.0,
+      "div_yield": 452.0,
       "dps": 680,
       "div_freq": 2,
       "sector_pct": 92.7
@@ -794,7 +794,7 @@
       "per": 9.11,
       "pbr": null,
       "roe": 6.9,
-      "div_yield": 351.0,
+      "div_yield": 350.0,
       "dps": 1700,
       "div_freq": 4,
       "sector_pct": 92.7
@@ -836,7 +836,7 @@
       "per": 8.15,
       "pbr": null,
       "roe": 2.3,
-      "div_yield": 220.0,
+      "div_yield": 218.0,
       "dps": 1200,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -857,7 +857,7 @@
       "per": 7.2,
       "pbr": null,
       "roe": 20.9,
-      "div_yield": 326.0,
+      "div_yield": 318.0,
       "dps": 5000,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -920,7 +920,7 @@
       "per": 8.76,
       "pbr": null,
       "roe": 3.1,
-      "div_yield": 321.0,
+      "div_yield": 332.0,
       "dps": 3400,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -941,7 +941,7 @@
       "per": 8.24,
       "pbr": null,
       "roe": 3.9,
-      "div_yield": 224.0,
+      "div_yield": 235.0,
       "dps": 3300,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -962,7 +962,7 @@
       "per": 9.64,
       "pbr": null,
       "roe": 5.5,
-      "div_yield": 701.0,
+      "div_yield": 703.0,
       "dps": 950,
       "div_freq": 1,
       "sector_pct": 92.7
@@ -993,9 +993,9 @@
       "name": "현대모비스",
       "sector": "KOSPI",
       "price": 460500,
-      "fair_price": 644528,
-      "mos_price": 515622,
-      "upside": 40.0,
+      "fair_price": 644404,
+      "mos_price": 515523,
+      "upside": 39.9,
       "drawdown_52w": -44.0,
       "anchor_mix": "Target+PER",
       "score": 81,
@@ -1004,7 +1004,7 @@
       "per": 9.58,
       "pbr": null,
       "roe": 6.8,
-      "div_yield": 146.0,
+      "div_yield": 141.0,
       "dps": 6500,
       "div_freq": 2,
       "sector_pct": 92.7
@@ -1031,27 +1031,6 @@
       "sector_pct": 88.8
     },
     {
-      "ticker": "329180.KS",
-      "name": "HD현대중공업",
-      "sector": "KOSPI",
-      "price": 278500,
-      "fair_price": 557810,
-      "mos_price": 446248,
-      "upside": 100.3,
-      "drawdown_52w": -63.6,
-      "anchor_mix": "Target+PER",
-      "score": 79,
-      "verdict": "저평가 우량",
-      "flags": "지표결측",
-      "per": 8.27,
-      "pbr": null,
-      "roe": 29.2,
-      "div_yield": 357.0,
-      "dps": 10080,
-      "div_freq": 2,
-      "sector_pct": 88.8
-    },
-    {
       "ticker": "064350.KS",
       "name": "현대로템",
       "sector": "KOSPI",
@@ -1073,6 +1052,27 @@
       "sector_pct": 88.8
     },
     {
+      "ticker": "329180.KS",
+      "name": "HD현대중공업",
+      "sector": "KOSPI",
+      "price": 278500,
+      "fair_price": 546051,
+      "mos_price": 436841,
+      "upside": 96.1,
+      "drawdown_52w": -63.6,
+      "anchor_mix": "Target+PER",
+      "score": 79,
+      "verdict": "저평가 우량",
+      "flags": "지표결측",
+      "per": 8.36,
+      "pbr": null,
+      "roe": 29.2,
+      "div_yield": 362.0,
+      "dps": 10080,
+      "div_freq": 2,
+      "sector_pct": 88.8
+    },
+    {
       "ticker": "257720.KQ",
       "name": "실리콘투",
       "sector": "우량기업부",
@@ -1088,7 +1088,7 @@
       "per": 6.64,
       "pbr": null,
       "roe": 30.2,
-      "div_yield": 106.0,
+      "div_yield": 112.0,
       "dps": 306,
       "div_freq": 1,
       "sector_pct": 91.6
@@ -1109,7 +1109,7 @@
       "per": 10.05,
       "pbr": null,
       "roe": 13.2,
-      "div_yield": 142.0,
+      "div_yield": 143.0,
       "dps": 2600,
       "div_freq": 1,
       "sector_pct": 88.8
@@ -1130,7 +1130,7 @@
       "per": 10.07,
       "pbr": null,
       "roe": 10.8,
-      "div_yield": 55.0,
+      "div_yield": 51.0,
       "dps": 1880,
       "div_freq": 1,
       "sector_pct": 88.8
@@ -1151,7 +1151,7 @@
       "per": 11.72,
       "pbr": null,
       "roe": 12.1,
-      "div_yield": 406.0,
+      "div_yield": 415.0,
       "dps": 6600,
       "div_freq": 2,
       "sector_pct": 88.8
@@ -1172,7 +1172,7 @@
       "per": 11.44,
       "pbr": null,
       "roe": 9.5,
-      "div_yield": 452.0,
+      "div_yield": 437.0,
       "dps": 3320,
       "div_freq": 3,
       "sector_pct": 88.8
@@ -1193,7 +1193,7 @@
       "per": 12.49,
       "pbr": null,
       "roe": 9.4,
-      "div_yield": 153.0,
+      "div_yield": 156.0,
       "dps": 316,
       "div_freq": 1,
       "sector_pct": 91.6
@@ -1214,7 +1214,7 @@
       "per": 13.33,
       "pbr": null,
       "roe": 14.2,
-      "div_yield": 65.0,
+      "div_yield": 67.0,
       "dps": 864,
       "div_freq": 1,
       "sector_pct": 88.8
@@ -1256,7 +1256,7 @@
       "per": 7.98,
       "pbr": null,
       "roe": NaN,
-      "div_yield": 536.0,
+      "div_yield": 516.0,
       "dps": 830,
       "div_freq": 1,
       "sector_pct": 87.2
@@ -1319,7 +1319,7 @@
       "per": 7.42,
       "pbr": null,
       "roe": 9.6,
-      "div_yield": 185.0,
+      "div_yield": 188.0,
       "dps": 900,
       "div_freq": 1,
       "sector_pct": 86.3
@@ -1340,7 +1340,7 @@
       "per": 8.15,
       "pbr": null,
       "roe": 8.7,
-      "div_yield": 173.0,
+      "div_yield": 175.0,
       "dps": 160,
       "div_freq": 1,
       "sector_pct": 86.3
@@ -1403,7 +1403,7 @@
       "per": 5.89,
       "pbr": null,
       "roe": 14.8,
-      "div_yield": 617.0,
+      "div_yield": 632.0,
       "dps": 2000,
       "div_freq": 2,
       "sector_pct": 81.9
@@ -1424,7 +1424,7 @@
       "per": 5.54,
       "pbr": null,
       "roe": 12.2,
-      "div_yield": 669.0,
+      "div_yield": 662.0,
       "dps": 1602,
       "div_freq": 4,
       "sector_pct": 81.9
@@ -1445,7 +1445,7 @@
       "per": 7.83,
       "pbr": null,
       "roe": 13.4,
-      "div_yield": 107.0,
+      "div_yield": 106.0,
       "dps": 810,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -1466,7 +1466,7 @@
       "per": 5.83,
       "pbr": null,
       "roe": 13.4,
-      "div_yield": 330.0,
+      "div_yield": 343.0,
       "dps": 684,
       "div_freq": 2,
       "sector_pct": 81.9
@@ -1487,7 +1487,7 @@
       "per": 7.79,
       "pbr": null,
       "roe": 9.5,
-      "div_yield": 72.0,
+      "div_yield": 73.0,
       "dps": 300,
       "div_freq": 1,
       "sector_pct": 87.1
@@ -1529,7 +1529,7 @@
       "per": 6.87,
       "pbr": null,
       "roe": 8.9,
-      "div_yield": 142.0,
+      "div_yield": 134.0,
       "dps": 1000,
       "div_freq": 1,
       "sector_pct": 87.1
@@ -1550,7 +1550,7 @@
       "per": 5.92,
       "pbr": null,
       "roe": 13.1,
-      "div_yield": 680.0,
+      "div_yield": 686.0,
       "dps": 1175,
       "div_freq": 2,
       "sector_pct": 81.9
@@ -1563,7 +1563,7 @@
       "fair_price": 13292,
       "mos_price": 10634,
       "upside": 96.1,
-      "drawdown_52w": -55.5,
+      "drawdown_52w": -55.3,
       "anchor_mix": "Target+PER",
       "score": 74,
       "verdict": "저평가 우량",
@@ -1571,7 +1571,7 @@
       "per": 6.98,
       "pbr": null,
       "roe": 8.8,
-      "div_yield": 606.0,
+      "div_yield": 611.0,
       "dps": 414,
       "div_freq": 2,
       "sector_pct": 81.9
@@ -1592,7 +1592,7 @@
       "per": 5.94,
       "pbr": null,
       "roe": 11.4,
-      "div_yield": 619.0,
+      "div_yield": 610.0,
       "dps": 6800,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -1613,7 +1613,7 @@
       "per": 6.51,
       "pbr": null,
       "roe": 9.2,
-      "div_yield": 362.0,
+      "div_yield": 360.0,
       "dps": 3100,
       "div_freq": 4,
       "sector_pct": 81.9
@@ -1634,7 +1634,7 @@
       "per": 6.42,
       "pbr": null,
       "roe": 12.0,
-      "div_yield": 530.0,
+      "div_yield": 526.0,
       "dps": 2770,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -1655,7 +1655,7 @@
       "per": 5.95,
       "pbr": null,
       "roe": 12.1,
-      "div_yield": 191.0,
+      "div_yield": 194.0,
       "dps": 1200,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -1676,7 +1676,7 @@
       "per": 6.43,
       "pbr": null,
       "roe": 9.2,
-      "div_yield": 428.0,
+      "div_yield": 425.0,
       "dps": 4831,
       "div_freq": 4,
       "sector_pct": 81.9
@@ -1697,7 +1697,7 @@
       "per": 6.2,
       "pbr": null,
       "roe": 10.9,
-      "div_yield": 390.0,
+      "div_yield": 403.0,
       "dps": 3300,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -1718,7 +1718,7 @@
       "per": 7.65,
       "pbr": null,
       "roe": 11.4,
-      "div_yield": 240.0,
+      "div_yield": 239.0,
       "dps": 350,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -1781,7 +1781,7 @@
       "per": 11.59,
       "pbr": null,
       "roe": 1.7,
-      "div_yield": 91.0,
+      "div_yield": 92.0,
       "dps": 800,
       "div_freq": 1,
       "sector_pct": 87.1
@@ -1823,7 +1823,7 @@
       "per": 12.17,
       "pbr": null,
       "roe": 5.4,
-      "div_yield": 168.0,
+      "div_yield": 166.0,
       "dps": 2630,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -1844,7 +1844,7 @@
       "per": 10.67,
       "pbr": null,
       "roe": 7.0,
-      "div_yield": 275.0,
+      "div_yield": 277.0,
       "dps": 876,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -1865,7 +1865,7 @@
       "per": 10.34,
       "pbr": null,
       "roe": 2.6,
-      "div_yield": 798.0,
+      "div_yield": 773.0,
       "dps": 3100,
       "div_freq": 2,
       "sector_pct": 81.9
@@ -1886,7 +1886,7 @@
       "per": 10.22,
       "pbr": null,
       "roe": 6.2,
-      "div_yield": 171.0,
+      "div_yield": 173.0,
       "dps": 6000,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -1928,7 +1928,7 @@
       "per": 11.22,
       "pbr": null,
       "roe": 6.9,
-      "div_yield": 440.0,
+      "div_yield": 443.0,
       "dps": 1651,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -1949,7 +1949,7 @@
       "per": 11.01,
       "pbr": null,
       "roe": 6.3,
-      "div_yield": 80.0,
+      "div_yield": 76.0,
       "dps": 1350,
       "div_freq": 2,
       "sector_pct": 81.9
@@ -1970,7 +1970,7 @@
       "per": 11.19,
       "pbr": null,
       "roe": 4.4,
-      "div_yield": 97.0,
+      "div_yield": 94.0,
       "dps": 300,
       "div_freq": 1,
       "sector_pct": 87.1
@@ -1991,7 +1991,7 @@
       "per": 13.4,
       "pbr": null,
       "roe": 6.0,
-      "div_yield": 88.0,
+      "div_yield": 87.0,
       "dps": 2800,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -2012,7 +2012,7 @@
       "per": 10.31,
       "pbr": null,
       "roe": 3.6,
-      "div_yield": 165.0,
+      "div_yield": 162.0,
       "dps": 750,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -2033,7 +2033,7 @@
       "per": 12.64,
       "pbr": null,
       "roe": 20.1,
-      "div_yield": 326.0,
+      "div_yield": 320.0,
       "dps": 15000,
       "div_freq": 2,
       "sector_pct": 81.9
@@ -2054,7 +2054,7 @@
       "per": 10.63,
       "pbr": null,
       "roe": 3.1,
-      "div_yield": 291.0,
+      "div_yield": 287.0,
       "dps": 3100,
       "div_freq": 2,
       "sector_pct": 81.9
@@ -2075,7 +2075,7 @@
       "per": 12.02,
       "pbr": null,
       "roe": 19.7,
-      "div_yield": 80.0,
+      "div_yield": 74.0,
       "dps": 100,
       "div_freq": 1,
       "sector_pct": 87.1
@@ -2096,7 +2096,7 @@
       "per": 13.02,
       "pbr": null,
       "roe": 0.3,
-      "div_yield": 157.0,
+      "div_yield": 158.0,
       "dps": 500,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -2117,7 +2117,7 @@
       "per": 12.47,
       "pbr": null,
       "roe": 6.8,
-      "div_yield": 624.0,
+      "div_yield": 635.0,
       "dps": 1000,
       "div_freq": 1,
       "sector_pct": 81.9
@@ -2138,7 +2138,7 @@
       "per": 14.3,
       "pbr": null,
       "roe": 19.1,
-      "div_yield": 71.0,
+      "div_yield": 70.0,
       "dps": 314,
       "div_freq": 2,
       "sector_pct": 87.1
@@ -2159,7 +2159,7 @@
       "per": 14.91,
       "pbr": null,
       "roe": 4.7,
-      "div_yield": 544.0,
+      "div_yield": 541.0,
       "dps": 288,
       "div_freq": 4,
       "sector_pct": 81.9
@@ -2201,7 +2201,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 11.4,
-      "div_yield": 191.0,
+      "div_yield": 190.0,
       "dps": 450,
       "div_freq": 1,
       "sector_pct": 77.7
@@ -2243,7 +2243,7 @@
       "per": 7.14,
       "pbr": null,
       "roe": 7.9,
-      "div_yield": 154.0,
+      "div_yield": 126.0,
       "dps": 250,
       "div_freq": 1,
       "sector_pct": 76.4
@@ -2264,7 +2264,7 @@
       "per": 8.68,
       "pbr": null,
       "roe": 5.1,
-      "div_yield": 164.0,
+      "div_yield": 167.0,
       "dps": 150,
       "div_freq": 1,
       "sector_pct": 76.4
@@ -2306,7 +2306,7 @@
       "per": 8.18,
       "pbr": null,
       "roe": 6.8,
-      "div_yield": 316.0,
+      "div_yield": 306.0,
       "dps": 10000,
       "div_freq": 4,
       "sector_pct": 76.4
@@ -2327,7 +2327,7 @@
       "per": 7.13,
       "pbr": null,
       "roe": 6.7,
-      "div_yield": 516.0,
+      "div_yield": 512.0,
       "dps": 1200,
       "div_freq": 1,
       "sector_pct": 76.4
@@ -2348,7 +2348,7 @@
       "per": 9.11,
       "pbr": null,
       "roe": 6.7,
-      "div_yield": 624.0,
+      "div_yield": 630.0,
       "dps": 2800,
       "div_freq": 1,
       "sector_pct": 76.4
@@ -2369,7 +2369,7 @@
       "per": 9.97,
       "pbr": null,
       "roe": 3.7,
-      "div_yield": 189.0,
+      "div_yield": 191.0,
       "dps": 5300,
       "div_freq": 1,
       "sector_pct": 76.4
@@ -2390,7 +2390,7 @@
       "per": 8.83,
       "pbr": null,
       "roe": 7.8,
-      "div_yield": 131.0,
+      "div_yield": 130.0,
       "dps": 2500,
       "div_freq": 1,
       "sector_pct": 76.4
@@ -2411,7 +2411,7 @@
       "per": 8.87,
       "pbr": null,
       "roe": 2.6,
-      "div_yield": 236.0,
+      "div_yield": 223.0,
       "dps": 130,
       "div_freq": 1,
       "sector_pct": 76.4
@@ -2432,7 +2432,7 @@
       "per": 5.28,
       "pbr": null,
       "roe": 17.9,
-      "div_yield": 496.0,
+      "div_yield": 490.0,
       "dps": 4000,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -2453,7 +2453,7 @@
       "per": 5.33,
       "pbr": null,
       "roe": 1.7,
-      "div_yield": 263.0,
+      "div_yield": 265.0,
       "dps": 2150,
       "div_freq": 2,
       "sector_pct": 71.7
@@ -2474,7 +2474,7 @@
       "per": 5.21,
       "pbr": null,
       "roe": 21.6,
-      "div_yield": 721.0,
+      "div_yield": 709.0,
       "dps": 18000,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -2495,7 +2495,7 @@
       "per": 5.01,
       "pbr": null,
       "roe": 6.1,
-      "div_yield": 603.0,
+      "div_yield": 596.0,
       "dps": 825,
       "div_freq": 4,
       "sector_pct": 71.7
@@ -2516,7 +2516,7 @@
       "per": 5.06,
       "pbr": null,
       "roe": 6.7,
-      "div_yield": 435.0,
+      "div_yield": 429.0,
       "dps": 700,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -2537,7 +2537,7 @@
       "per": 8.95,
       "pbr": null,
       "roe": 20.2,
-      "div_yield": 41.0,
+      "div_yield": 42.0,
       "dps": 130,
       "div_freq": 1,
       "sector_pct": 100.0
@@ -2558,7 +2558,7 @@
       "per": 5.19,
       "pbr": null,
       "roe": 7.2,
-      "div_yield": 672.0,
+      "div_yield": 669.0,
       "dps": 1258,
       "div_freq": 2,
       "sector_pct": 71.7
@@ -2579,7 +2579,7 @@
       "per": 5.32,
       "pbr": null,
       "roe": 6.8,
-      "div_yield": 368.0,
+      "div_yield": 367.0,
       "dps": 2400,
       "div_freq": 2,
       "sector_pct": 71.7
@@ -2621,7 +2621,7 @@
       "per": 5.52,
       "pbr": null,
       "roe": 6.6,
-      "div_yield": 481.0,
+      "div_yield": 492.0,
       "dps": 1130,
       "div_freq": 2,
       "sector_pct": 71.7
@@ -2642,7 +2642,7 @@
       "per": 5.54,
       "pbr": null,
       "roe": 6.0,
-      "div_yield": 358.0,
+      "div_yield": 356.0,
       "dps": 2000,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -2663,7 +2663,7 @@
       "per": 7.41,
       "pbr": null,
       "roe": 7.8,
-      "div_yield": 76.0,
+      "div_yield": 77.0,
       "dps": 430,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -2684,7 +2684,7 @@
       "per": 5.71,
       "pbr": null,
       "roe": 5.3,
-      "div_yield": 234.0,
+      "div_yield": 231.0,
       "dps": 300,
       "div_freq": 2,
       "sector_pct": 71.7
@@ -2726,7 +2726,7 @@
       "per": 6.11,
       "pbr": null,
       "roe": 4.7,
-      "div_yield": 361.0,
+      "div_yield": 364.0,
       "dps": 10400,
       "div_freq": 4,
       "sector_pct": 71.7
@@ -2747,7 +2747,7 @@
       "per": 7.08,
       "pbr": null,
       "roe": 15.0,
-      "div_yield": 60.0,
+      "div_yield": 61.0,
       "dps": 600,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -2768,7 +2768,7 @@
       "per": 5.86,
       "pbr": null,
       "roe": 16.5,
-      "div_yield": 431.0,
+      "div_yield": 434.0,
       "dps": 7600,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -2789,7 +2789,7 @@
       "per": 7.54,
       "pbr": null,
       "roe": 5.6,
-      "div_yield": 1025.0,
+      "div_yield": 1029.0,
       "dps": 3868,
       "div_freq": 3,
       "sector_pct": 71.7
@@ -2810,7 +2810,7 @@
       "per": 6.24,
       "pbr": null,
       "roe": 7.9,
-      "div_yield": 473.0,
+      "div_yield": 470.0,
       "dps": 1420,
       "div_freq": 4,
       "sector_pct": 71.7
@@ -2852,7 +2852,7 @@
       "per": 6.45,
       "pbr": null,
       "roe": 5.0,
-      "div_yield": 109.0,
+      "div_yield": 106.0,
       "dps": 757,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -2873,7 +2873,7 @@
       "per": 6.55,
       "pbr": null,
       "roe": 6.3,
-      "div_yield": 300.0,
+      "div_yield": 298.0,
       "dps": 800,
       "div_freq": 4,
       "sector_pct": 71.7
@@ -2894,7 +2894,7 @@
       "per": 6.44,
       "pbr": null,
       "roe": 4.5,
-      "div_yield": 140.0,
+      "div_yield": 144.0,
       "dps": 400,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -2915,7 +2915,7 @@
       "per": 7.2,
       "pbr": null,
       "roe": 3.3,
-      "div_yield": 624.0,
+      "div_yield": 622.0,
       "dps": 1500,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -2936,7 +2936,7 @@
       "per": 6.89,
       "pbr": null,
       "roe": 16.2,
-      "div_yield": 513.0,
+      "div_yield": 512.0,
       "dps": 1300,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -2978,7 +2978,7 @@
       "per": 10.1,
       "pbr": null,
       "roe": 11.2,
-      "div_yield": 142.0,
+      "div_yield": 140.0,
       "dps": 100,
       "div_freq": 1,
       "sector_pct": 81.7
@@ -2999,7 +2999,7 @@
       "per": 14.22,
       "pbr": null,
       "roe": 15.0,
-      "div_yield": 94.0,
+      "div_yield": 95.0,
       "dps": 7000,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -3062,7 +3062,7 @@
       "per": 11.89,
       "pbr": null,
       "roe": 10.2,
-      "div_yield": 291.0,
+      "div_yield": 293.0,
       "dps": 700,
       "div_freq": 1,
       "sector_pct": 71.7
@@ -3125,7 +3125,7 @@
       "per": 2.44,
       "pbr": null,
       "roe": 41.6,
-      "div_yield": 1018.0,
+      "div_yield": 1002.0,
       "dps": 18404,
       "div_freq": 4,
       "sector_pct": 65.9
@@ -3146,7 +3146,7 @@
       "per": 2.32,
       "pbr": null,
       "roe": 41.6,
-      "div_yield": 1189.0,
+      "div_yield": 1172.0,
       "dps": 18404,
       "div_freq": 4,
       "sector_pct": 65.9
@@ -3167,7 +3167,7 @@
       "per": 2.35,
       "pbr": null,
       "roe": 38.9,
-      "div_yield": 150.0,
+      "div_yield": 151.0,
       "dps": 8000,
       "div_freq": 2,
       "sector_pct": 65.9
@@ -3188,7 +3188,7 @@
       "per": 2.78,
       "pbr": null,
       "roe": 15.7,
-      "div_yield": 574.0,
+      "div_yield": 579.0,
       "dps": 700,
       "div_freq": 2,
       "sector_pct": 65.9
@@ -3230,7 +3230,7 @@
       "per": 3.55,
       "pbr": null,
       "roe": 25.1,
-      "div_yield": 340.0,
+      "div_yield": 334.0,
       "dps": 5200,
       "div_freq": 4,
       "sector_pct": 65.9
@@ -3251,7 +3251,7 @@
       "per": 4.27,
       "pbr": null,
       "roe": 20.1,
-      "div_yield": 588.0,
+      "div_yield": 582.0,
       "dps": 8690,
       "div_freq": 1,
       "sector_pct": 65.9
@@ -3272,7 +3272,7 @@
       "per": 8.25,
       "pbr": null,
       "roe": 31.6,
-      "div_yield": 252.0,
+      "div_yield": 254.0,
       "dps": 900,
       "div_freq": 1,
       "sector_pct": 79.7
@@ -3293,7 +3293,7 @@
       "per": 6.08,
       "pbr": null,
       "roe": 25.3,
-      "div_yield": 309.0,
+      "div_yield": 314.0,
       "dps": 225,
       "div_freq": 1,
       "sector_pct": 65.9
@@ -3314,7 +3314,7 @@
       "per": 4.41,
       "pbr": null,
       "roe": 25.8,
-      "div_yield": 570.0,
+      "div_yield": 575.0,
       "dps": 15600,
       "div_freq": 2,
       "sector_pct": 65.9
@@ -3356,7 +3356,7 @@
       "per": 4.76,
       "pbr": null,
       "roe": 17.0,
-      "div_yield": 930.0,
+      "div_yield": 933.0,
       "dps": 4000,
       "div_freq": 2,
       "sector_pct": 79.7
@@ -3377,7 +3377,7 @@
       "per": 5.12,
       "pbr": null,
       "roe": 25.5,
-      "div_yield": 437.0,
+      "div_yield": 440.0,
       "dps": 2700,
       "div_freq": 1,
       "sector_pct": 65.9
@@ -3398,7 +3398,7 @@
       "per": 38.28,
       "pbr": null,
       "roe": 3.9,
-      "div_yield": 160.0,
+      "div_yield": 163.0,
       "dps": 1347,
       "div_freq": 1,
       "sector_pct": 65.9
@@ -3440,7 +3440,7 @@
       "per": 23.75,
       "pbr": null,
       "roe": 1.2,
-      "div_yield": 1071.0,
+      "div_yield": 1061.0,
       "dps": 278,
       "div_freq": 1,
       "sector_pct": 65.9
@@ -3453,7 +3453,7 @@
       "fair_price": 103194,
       "mos_price": 82555,
       "upside": 21.1,
-      "drawdown_52w": -34.1,
+      "drawdown_52w": -33.4,
       "anchor_mix": "Target+PER",
       "score": 67,
       "verdict": "저평가 우량",
@@ -3482,7 +3482,7 @@
       "per": 7.52,
       "pbr": null,
       "roe": -3.1,
-      "div_yield": 319.0,
+      "div_yield": 324.0,
       "dps": 6000,
       "div_freq": 4,
       "sector_pct": 63.5
@@ -3524,7 +3524,7 @@
       "per": 25.69,
       "pbr": null,
       "roe": 9.5,
-      "div_yield": 56.0,
+      "div_yield": 57.0,
       "dps": 140,
       "div_freq": 1,
       "sector_pct": 78.2
@@ -3545,7 +3545,7 @@
       "per": 8.75,
       "pbr": null,
       "roe": NaN,
-      "div_yield": 118.0,
+      "div_yield": 120.0,
       "dps": 350,
       "div_freq": 1,
       "sector_pct": 61.9
@@ -3566,7 +3566,7 @@
       "per": 23.36,
       "pbr": null,
       "roe": 34.8,
-      "div_yield": 220.0,
+      "div_yield": 222.0,
       "dps": 4550,
       "div_freq": 4,
       "sector_pct": 61.9
@@ -3587,7 +3587,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 17.3,
-      "div_yield": 197.0,
+      "div_yield": 200.0,
       "dps": 1000,
       "div_freq": 2,
       "sector_pct": 61.9
@@ -3600,7 +3600,7 @@
       "fair_price": 140100,
       "mos_price": 112080,
       "upside": 0.0,
-      "drawdown_52w": -5.3,
+      "drawdown_52w": -5.0,
       "anchor_mix": "현재가",
       "score": 65,
       "verdict": "저평가 우량",
@@ -3608,7 +3608,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 15.2,
-      "div_yield": 245.0,
+      "div_yield": 243.0,
       "dps": 3400,
       "div_freq": 2,
       "sector_pct": 61.9
@@ -3629,7 +3629,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 20.1,
-      "div_yield": 745.0,
+      "div_yield": 738.0,
       "dps": 8752,
       "div_freq": 1,
       "sector_pct": 61.9
@@ -3671,7 +3671,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 37.2,
-      "div_yield": 765.0,
+      "div_yield": 763.0,
       "dps": 34000,
       "div_freq": 1,
       "sector_pct": 61.9
@@ -3692,7 +3692,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 36.0,
-      "div_yield": 344.0,
+      "div_yield": 346.0,
       "dps": 370,
       "div_freq": 1,
       "sector_pct": 76.7
@@ -3713,7 +3713,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 21.8,
-      "div_yield": 808.0,
+      "div_yield": 805.0,
       "dps": 8009,
       "div_freq": 1,
       "sector_pct": 76.7
@@ -3755,7 +3755,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 20.0,
-      "div_yield": 519.0,
+      "div_yield": 529.0,
       "dps": 300,
       "div_freq": 1,
       "sector_pct": 61.9
@@ -3776,7 +3776,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 18.7,
-      "div_yield": 374.0,
+      "div_yield": 378.0,
       "dps": 377,
       "div_freq": 1,
       "sector_pct": 61.9
@@ -3797,7 +3797,7 @@
       "per": 18.81,
       "pbr": null,
       "roe": 15.9,
-      "div_yield": 189.0,
+      "div_yield": 177.0,
       "dps": 1850,
       "div_freq": 2,
       "sector_pct": 61.9
@@ -3881,7 +3881,7 @@
       "per": 5.81,
       "pbr": null,
       "roe": 11.8,
-      "div_yield": 455.0,
+      "div_yield": 457.0,
       "dps": 570,
       "div_freq": 1,
       "sector_pct": 59.1
@@ -3902,7 +3902,7 @@
       "per": 6.99,
       "pbr": null,
       "roe": 9.9,
-      "div_yield": 309.0,
+      "div_yield": 310.0,
       "dps": 1700,
       "div_freq": 1,
       "sector_pct": 59.1
@@ -4007,7 +4007,7 @@
       "per": 10.23,
       "pbr": null,
       "roe": 2.2,
-      "div_yield": 287.0,
+      "div_yield": 288.0,
       "dps": 8000,
       "div_freq": 4,
       "sector_pct": 59.1
@@ -4091,7 +4091,7 @@
       "per": 10.79,
       "pbr": null,
       "roe": 0.6,
-      "div_yield": 418.0,
+      "div_yield": 422.0,
       "dps": 400,
       "div_freq": 2,
       "sector_pct": 59.1
@@ -4133,7 +4133,7 @@
       "per": 13.12,
       "pbr": null,
       "roe": 2.2,
-      "div_yield": 316.0,
+      "div_yield": 296.0,
       "dps": 1200,
       "div_freq": 1,
       "sector_pct": 59.1
@@ -4175,7 +4175,7 @@
       "per": 4.09,
       "pbr": null,
       "roe": 10.0,
-      "div_yield": 452.0,
+      "div_yield": 448.0,
       "dps": 1600,
       "div_freq": 1,
       "sector_pct": 56.9
@@ -4196,7 +4196,7 @@
       "per": 4.56,
       "pbr": null,
       "roe": 14.5,
-      "div_yield": 408.0,
+      "div_yield": 416.0,
       "dps": 3000,
       "div_freq": 1,
       "sector_pct": 56.9
@@ -4217,7 +4217,7 @@
       "per": 6.18,
       "pbr": null,
       "roe": 11.7,
-      "div_yield": 407.0,
+      "div_yield": 405.0,
       "dps": 1350,
       "div_freq": 1,
       "sector_pct": 71.3
@@ -4238,7 +4238,7 @@
       "per": 5.14,
       "pbr": null,
       "roe": 8.2,
-      "div_yield": 280.0,
+      "div_yield": 281.0,
       "dps": 150,
       "div_freq": 1,
       "sector_pct": 56.9
@@ -4259,7 +4259,7 @@
       "per": 4.69,
       "pbr": null,
       "roe": 12.9,
-      "div_yield": 276.0,
+      "div_yield": 277.0,
       "dps": 220,
       "div_freq": 1,
       "sector_pct": 71.3
@@ -4280,7 +4280,7 @@
       "per": 5.71,
       "pbr": null,
       "roe": 10.5,
-      "div_yield": 161.0,
+      "div_yield": 158.0,
       "dps": 500,
       "div_freq": 1,
       "sector_pct": 71.3
@@ -4343,7 +4343,7 @@
       "per": 14.88,
       "pbr": null,
       "roe": 4.6,
-      "div_yield": 147.0,
+      "div_yield": 145.0,
       "dps": 1200,
       "div_freq": 1,
       "sector_pct": 71.3
@@ -4364,7 +4364,7 @@
       "per": 8.19,
       "pbr": null,
       "roe": 6.2,
-      "div_yield": 252.0,
+      "div_yield": 254.0,
       "dps": 750,
       "div_freq": 1,
       "sector_pct": 55.4
@@ -4427,7 +4427,7 @@
       "per": 21.1,
       "pbr": null,
       "roe": 22.5,
-      "div_yield": 49.0,
+      "div_yield": 56.0,
       "dps": 250,
       "div_freq": 1,
       "sector_pct": 55.4
@@ -4448,7 +4448,7 @@
       "per": 19.06,
       "pbr": null,
       "roe": 5.2,
-      "div_yield": 90.0,
+      "div_yield": 92.0,
       "dps": 1240,
       "div_freq": 1,
       "sector_pct": 55.4
@@ -4490,7 +4490,7 @@
       "per": 28.48,
       "pbr": null,
       "roe": 19.9,
-      "div_yield": 39.0,
+      "div_yield": 38.0,
       "dps": 600,
       "div_freq": 1,
       "sector_pct": 55.4
@@ -4511,7 +4511,7 @@
       "per": 20.12,
       "pbr": null,
       "roe": 14.3,
-      "div_yield": 366.0,
+      "div_yield": 365.0,
       "dps": 1389,
       "div_freq": 2,
       "sector_pct": 52.8
@@ -4574,7 +4574,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 12.3,
-      "div_yield": 386.0,
+      "div_yield": 389.0,
       "dps": 7176,
       "div_freq": 2,
       "sector_pct": 52.8
@@ -4595,7 +4595,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 11.6,
-      "div_yield": 236.0,
+      "div_yield": 239.0,
       "dps": 500,
       "div_freq": 1,
       "sector_pct": 52.8
@@ -4616,7 +4616,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 12.2,
-      "div_yield": 171.0,
+      "div_yield": 166.0,
       "dps": 2400,
       "div_freq": 2,
       "sector_pct": 52.8
@@ -4679,7 +4679,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 11.4,
-      "div_yield": 518.0,
+      "div_yield": 525.0,
       "dps": 1200,
       "div_freq": 1,
       "sector_pct": 52.8
@@ -4700,7 +4700,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 10.1,
-      "div_yield": 438.0,
+      "div_yield": 440.0,
       "dps": 1000,
       "div_freq": 1,
       "sector_pct": 52.8
@@ -4721,7 +4721,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 9.6,
-      "div_yield": 189.0,
+      "div_yield": 202.0,
       "dps": 200,
       "div_freq": 1,
       "sector_pct": 66.8
@@ -4742,7 +4742,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 9.6,
-      "div_yield": 292.0,
+      "div_yield": 294.0,
       "dps": 290,
       "div_freq": 1,
       "sector_pct": 66.8
@@ -4763,7 +4763,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 11.1,
-      "div_yield": 86.0,
+      "div_yield": 90.0,
       "dps": 1000,
       "div_freq": 1,
       "sector_pct": 52.8
@@ -4784,7 +4784,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 13.6,
-      "div_yield": 202.0,
+      "div_yield": 208.0,
       "dps": 300,
       "div_freq": 1,
       "sector_pct": 52.8
@@ -4805,7 +4805,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 10.0,
-      "div_yield": 305.0,
+      "div_yield": 295.0,
       "dps": 800,
       "div_freq": 1,
       "sector_pct": 66.8
@@ -4826,7 +4826,7 @@
       "per": 54.46,
       "pbr": null,
       "roe": 10.0,
-      "div_yield": 41.0,
+      "div_yield": 38.0,
       "dps": 1900,
       "div_freq": 1,
       "sector_pct": 52.8
@@ -4868,7 +4868,7 @@
       "per": 5.13,
       "pbr": null,
       "roe": 2.2,
-      "div_yield": 766.0,
+      "div_yield": 770.0,
       "dps": 600,
       "div_freq": 1,
       "sector_pct": 50.3
@@ -4889,7 +4889,7 @@
       "per": 5.65,
       "pbr": null,
       "roe": 7.9,
-      "div_yield": 446.0,
+      "div_yield": 448.0,
       "dps": 1500,
       "div_freq": 1,
       "sector_pct": 50.3
@@ -4931,7 +4931,7 @@
       "per": 9.67,
       "pbr": null,
       "roe": 3.9,
-      "div_yield": 252.0,
+      "div_yield": 251.0,
       "dps": 800,
       "div_freq": 4,
       "sector_pct": 50.3
@@ -4952,7 +4952,7 @@
       "per": 6.17,
       "pbr": null,
       "roe": 3.2,
-      "div_yield": 133.0,
+      "div_yield": 134.0,
       "dps": 600,
       "div_freq": 1,
       "sector_pct": 50.3
@@ -4994,7 +4994,7 @@
       "per": 10.99,
       "pbr": null,
       "roe": -2.6,
-      "div_yield": 253.0,
+      "div_yield": 252.0,
       "dps": 1000,
       "div_freq": 1,
       "sector_pct": 50.3
@@ -5036,7 +5036,7 @@
       "per": 13.65,
       "pbr": null,
       "roe": -1.3,
-      "div_yield": 348.0,
+      "div_yield": 347.0,
       "dps": 2500,
       "div_freq": 1,
       "sector_pct": 50.3
@@ -5057,7 +5057,7 @@
       "per": 13.13,
       "pbr": null,
       "roe": -3.1,
-      "div_yield": 359.0,
+      "div_yield": 357.0,
       "dps": 226,
       "div_freq": 1,
       "sector_pct": 50.3
@@ -5141,7 +5141,7 @@
       "per": 3.36,
       "pbr": null,
       "roe": 7.8,
-      "div_yield": 260.0,
+      "div_yield": 256.0,
       "dps": 700,
       "div_freq": 1,
       "sector_pct": 46.9
@@ -5162,7 +5162,7 @@
       "per": 4.52,
       "pbr": null,
       "roe": 28.9,
-      "div_yield": 83.0,
+      "div_yield": 84.0,
       "dps": 800,
       "div_freq": 2,
       "sector_pct": 46.9
@@ -5172,15 +5172,15 @@
       "name": "LX인터내셔널",
       "sector": "KOSPI",
       "price": 34000,
-      "fair_price": 87514,
-      "mos_price": 70011,
-      "upside": 157.4,
+      "fair_price": 86782,
+      "mos_price": 69426,
+      "upside": 155.2,
       "drawdown_52w": -41.1,
       "anchor_mix": "Target+PER",
       "score": 57,
       "verdict": "주의(함정 의심)",
       "flags": "과대괴리, 지표결측",
-      "per": 4.32,
+      "per": 4.34,
       "pbr": null,
       "roe": 5.7,
       "div_yield": 588.0,
@@ -5204,7 +5204,7 @@
       "per": 5.19,
       "pbr": null,
       "roe": 3.3,
-      "div_yield": 433.0,
+      "div_yield": 428.0,
       "dps": 1600,
       "div_freq": 2,
       "sector_pct": 46.9
@@ -5225,7 +5225,7 @@
       "per": 4.32,
       "pbr": null,
       "roe": 2.6,
-      "div_yield": 361.0,
+      "div_yield": 362.0,
       "dps": 200,
       "div_freq": 1,
       "sector_pct": 46.9
@@ -5246,7 +5246,7 @@
       "per": 4.52,
       "pbr": null,
       "roe": 4.3,
-      "div_yield": 413.0,
+      "div_yield": 420.0,
       "dps": 750,
       "div_freq": 1,
       "sector_pct": 46.9
@@ -5330,7 +5330,7 @@
       "per": 4.59,
       "pbr": null,
       "roe": 29.7,
-      "div_yield": 197.0,
+      "div_yield": 200.0,
       "dps": 200,
       "div_freq": 1,
       "sector_pct": 46.9
@@ -5372,7 +5372,7 @@
       "per": 5.05,
       "pbr": null,
       "roe": 5.9,
-      "div_yield": 566.0,
+      "div_yield": 581.0,
       "dps": 3500,
       "div_freq": 2,
       "sector_pct": 46.9
@@ -5393,7 +5393,7 @@
       "per": 5.49,
       "pbr": null,
       "roe": 2.5,
-      "div_yield": 542.0,
+      "div_yield": 550.0,
       "dps": 4100,
       "div_freq": 2,
       "sector_pct": 46.9
@@ -5477,7 +5477,7 @@
       "per": 14.31,
       "pbr": null,
       "roe": 10.9,
-      "div_yield": 59.0,
+      "div_yield": 56.0,
       "dps": 400,
       "div_freq": 1,
       "sector_pct": 63.4
@@ -5498,7 +5498,7 @@
       "per": 7.3,
       "pbr": null,
       "roe": -0.2,
-      "div_yield": 251.0,
+      "div_yield": 254.0,
       "dps": 1150,
       "div_freq": 2,
       "sector_pct": 44.2
@@ -5561,7 +5561,7 @@
       "per": 20.51,
       "pbr": null,
       "roe": 13.4,
-      "div_yield": 68.0,
+      "div_yield": 69.0,
       "dps": 2950,
       "div_freq": 1,
       "sector_pct": 44.2
@@ -5603,7 +5603,7 @@
       "per": 26.69,
       "pbr": null,
       "roe": 8.4,
-      "div_yield": 121.0,
+      "div_yield": 122.0,
       "dps": 1500,
       "div_freq": 1,
       "sector_pct": 44.2
@@ -5645,7 +5645,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 8.0,
-      "div_yield": 452.0,
+      "div_yield": 457.0,
       "dps": 1140,
       "div_freq": 2,
       "sector_pct": 40.0
@@ -5666,7 +5666,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 5.3,
-      "div_yield": 27.0,
+      "div_yield": 26.0,
       "dps": 50,
       "div_freq": 1,
       "sector_pct": 56.9
@@ -5687,7 +5687,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 20.0,
-      "div_yield": 439.0,
+      "div_yield": 437.0,
       "dps": 1800,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -5729,7 +5729,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 22.3,
-      "div_yield": 347.0,
+      "div_yield": 341.0,
       "dps": 300,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -5750,7 +5750,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.3,
-      "div_yield": 232.0,
+      "div_yield": 221.0,
       "dps": 1400,
       "div_freq": 2,
       "sector_pct": 40.0
@@ -5771,7 +5771,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 19.9,
-      "div_yield": 239.0,
+      "div_yield": 236.0,
       "dps": 550,
       "div_freq": 1,
       "sector_pct": 56.9
@@ -5792,7 +5792,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 7.5,
-      "div_yield": 272.0,
+      "div_yield": 276.0,
       "dps": 700,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -5813,7 +5813,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 69.8,
-      "div_yield": 313.0,
+      "div_yield": 311.0,
       "dps": 230,
       "div_freq": 1,
       "sector_pct": 56.9
@@ -5834,7 +5834,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.1,
-      "div_yield": 272.0,
+      "div_yield": 276.0,
       "dps": 600,
       "div_freq": 2,
       "sector_pct": 40.0
@@ -5855,7 +5855,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 2.9,
-      "div_yield": 589.0,
+      "div_yield": 584.0,
       "dps": 274,
       "div_freq": 3,
       "sector_pct": 40.0
@@ -5897,7 +5897,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.0,
-      "div_yield": 295.0,
+      "div_yield": 294.0,
       "dps": 3000,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -5918,7 +5918,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 19.0,
-      "div_yield": 160.0,
+      "div_yield": 161.0,
       "dps": 190,
       "div_freq": 1,
       "sector_pct": 56.9
@@ -5960,7 +5960,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 5.2,
-      "div_yield": 149.0,
+      "div_yield": 150.0,
       "dps": 200,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6023,7 +6023,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 4.5,
-      "div_yield": 225.0,
+      "div_yield": 221.0,
       "dps": 225,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6044,7 +6044,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 5.2,
-      "div_yield": 314.0,
+      "div_yield": 321.0,
       "dps": 1245,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6065,7 +6065,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 16.2,
-      "div_yield": 643.0,
+      "div_yield": 631.0,
       "dps": 1350,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6086,7 +6086,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 28.7,
-      "div_yield": 71.0,
+      "div_yield": 70.0,
       "dps": 86,
       "div_freq": 1,
       "sector_pct": 85.7
@@ -6128,7 +6128,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 7.4,
-      "div_yield": 787.0,
+      "div_yield": 791.0,
       "dps": 1080,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6149,7 +6149,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 5.7,
-      "div_yield": 210.0,
+      "div_yield": 211.0,
       "dps": 220,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6170,7 +6170,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 2.3,
-      "div_yield": 449.0,
+      "div_yield": 448.0,
       "dps": 150,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6212,7 +6212,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 1.9,
-      "div_yield": 139.0,
+      "div_yield": 141.0,
       "dps": 100,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6233,7 +6233,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 7.0,
-      "div_yield": 737.0,
+      "div_yield": 732.0,
       "dps": 2300,
       "div_freq": 1,
       "sector_pct": 56.9
@@ -6254,7 +6254,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 3.6,
-      "div_yield": 271.0,
+      "div_yield": 276.0,
       "dps": 175,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6296,7 +6296,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 2.4,
-      "div_yield": 114.0,
+      "div_yield": 115.0,
       "dps": 100,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6317,7 +6317,7 @@
       "per": 26.58,
       "pbr": null,
       "roe": 7.7,
-      "div_yield": 33.0,
+      "div_yield": 34.0,
       "dps": 714,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6359,7 +6359,7 @@
       "per": 17.45,
       "pbr": null,
       "roe": 37.6,
-      "div_yield": 94.0,
+      "div_yield": 96.0,
       "dps": 3300,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6380,7 +6380,7 @@
       "per": 59.15,
       "pbr": null,
       "roe": 5.3,
-      "div_yield": 78.0,
+      "div_yield": 76.0,
       "dps": 185,
       "div_freq": 2,
       "sector_pct": 40.0
@@ -6401,7 +6401,7 @@
       "per": 25.05,
       "pbr": null,
       "roe": 4.2,
-      "div_yield": 1587.0,
+      "div_yield": 1613.0,
       "dps": 6000,
       "div_freq": 1,
       "sector_pct": 40.0
@@ -6716,7 +6716,7 @@
       "per": 2.47,
       "pbr": null,
       "roe": 8.3,
-      "div_yield": 542.0,
+      "div_yield": 534.0,
       "dps": 100,
       "div_freq": 1,
       "sector_pct": 94.6
@@ -6779,7 +6779,7 @@
       "per": 4.72,
       "pbr": null,
       "roe": 8.9,
-      "div_yield": 173.0,
+      "div_yield": 174.0,
       "dps": 890,
       "div_freq": 1,
       "sector_pct": 35.3
@@ -6800,7 +6800,7 @@
       "per": 4.81,
       "pbr": null,
       "roe": 10.3,
-      "div_yield": 353.0,
+      "div_yield": 363.0,
       "dps": 10100,
       "div_freq": 1,
       "sector_pct": 35.3
@@ -6821,7 +6821,7 @@
       "per": 4.91,
       "pbr": null,
       "roe": 11.0,
-      "div_yield": 297.0,
+      "div_yield": 296.0,
       "dps": 1200,
       "div_freq": 2,
       "sector_pct": 35.3
@@ -6905,7 +6905,7 @@
       "per": 23.25,
       "pbr": null,
       "roe": 4.2,
-      "div_yield": 830.0,
+      "div_yield": 819.0,
       "dps": 278,
       "div_freq": 2,
       "sector_pct": 33.8
@@ -6926,7 +6926,7 @@
       "per": 16.15,
       "pbr": null,
       "roe": 6.9,
-      "div_yield": 68.0,
+      "div_yield": 65.0,
       "dps": 500,
       "div_freq": 1,
       "sector_pct": 33.8
@@ -6968,7 +6968,7 @@
       "per": 23.15,
       "pbr": null,
       "roe": NaN,
-      "div_yield": 624.0,
+      "div_yield": 614.0,
       "dps": 650,
       "div_freq": 1,
       "sector_pct": 33.8
@@ -6981,7 +6981,7 @@
       "fair_price": 76322,
       "mos_price": 61057,
       "upside": 3.4,
-      "drawdown_52w": -36.5,
+      "drawdown_52w": -36.3,
       "anchor_mix": "Target+PER",
       "score": 50,
       "verdict": "주의(함정 의심)",
@@ -6989,7 +6989,7 @@
       "per": 25.96,
       "pbr": null,
       "roe": 9.3,
-      "div_yield": 80.0,
+      "div_yield": 81.0,
       "dps": 600,
       "div_freq": 1,
       "sector_pct": 31.2
@@ -7010,7 +7010,7 @@
       "per": 26.0,
       "pbr": null,
       "roe": 11.6,
-      "div_yield": 632.0,
+      "div_yield": 639.0,
       "dps": 270,
       "div_freq": 2,
       "sector_pct": 31.2
@@ -7031,7 +7031,7 @@
       "per": 21.78,
       "pbr": null,
       "roe": 11.7,
-      "div_yield": 327.0,
+      "div_yield": 357.0,
       "dps": 35000,
       "div_freq": 4,
       "sector_pct": 31.2
@@ -7073,7 +7073,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 13.5,
-      "div_yield": 52.0,
+      "div_yield": 50.0,
       "dps": 300,
       "div_freq": 1,
       "sector_pct": 31.2
@@ -7094,7 +7094,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 9.8,
-      "div_yield": 551.0,
+      "div_yield": 546.0,
       "dps": 7500,
       "div_freq": 1,
       "sector_pct": 31.2
@@ -7115,7 +7115,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 8.9,
-      "div_yield": 72.0,
+      "div_yield": 73.0,
       "dps": 300,
       "div_freq": 1,
       "sector_pct": 38.6
@@ -7157,7 +7157,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 8.3,
-      "div_yield": 501.0,
+      "div_yield": 502.0,
       "dps": 19505,
       "div_freq": 1,
       "sector_pct": 31.2
@@ -7178,7 +7178,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 11.9,
-      "div_yield": 112.0,
+      "div_yield": 114.0,
       "dps": 200,
       "div_freq": 1,
       "sector_pct": 31.2
@@ -7199,7 +7199,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 13.0,
-      "div_yield": 72.0,
+      "div_yield": 71.0,
       "dps": 2400,
       "div_freq": 1,
       "sector_pct": 31.2
@@ -7241,7 +7241,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 11.2,
-      "div_yield": 515.0,
+      "div_yield": 512.0,
       "dps": 220,
       "div_freq": 1,
       "sector_pct": 31.2
@@ -7325,7 +7325,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 8.2,
-      "div_yield": 96.0,
+      "div_yield": 98.0,
       "dps": 200,
       "div_freq": 1,
       "sector_pct": 38.6
@@ -7346,7 +7346,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 10.9,
-      "div_yield": 867.0,
+      "div_yield": 870.0,
       "dps": 1155,
       "div_freq": 1,
       "sector_pct": 31.2
@@ -7388,7 +7388,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 12.0,
-      "div_yield": 477.0,
+      "div_yield": 473.0,
       "dps": 180,
       "div_freq": 1,
       "sector_pct": 31.2
@@ -7472,7 +7472,7 @@
       "per": 12.82,
       "pbr": null,
       "roe": -8.3,
-      "div_yield": 75.0,
+      "div_yield": 76.0,
       "dps": 2000,
       "div_freq": 1,
       "sector_pct": 28.8
@@ -7493,7 +7493,7 @@
       "per": 14.16,
       "pbr": null,
       "roe": -1.7,
-      "div_yield": 602.0,
+      "div_yield": 604.0,
       "dps": 1655,
       "div_freq": 1,
       "sector_pct": 28.8
@@ -7556,7 +7556,7 @@
       "per": 3.09,
       "pbr": null,
       "roe": 6.6,
-      "div_yield": 308.0,
+      "div_yield": 307.0,
       "dps": 1154,
       "div_freq": 1,
       "sector_pct": 27.4
@@ -7577,7 +7577,7 @@
       "per": 3.44,
       "pbr": null,
       "roe": 3.7,
-      "div_yield": 317.0,
+      "div_yield": 324.0,
       "dps": 4300,
       "div_freq": 1,
       "sector_pct": 27.4
@@ -7598,7 +7598,7 @@
       "per": 4.24,
       "pbr": null,
       "roe": 4.6,
-      "div_yield": 142.0,
+      "div_yield": 143.0,
       "dps": 1300,
       "div_freq": 1,
       "sector_pct": 27.4
@@ -7619,7 +7619,7 @@
       "per": 3.46,
       "pbr": null,
       "roe": 4.7,
-      "div_yield": 366.0,
+      "div_yield": 370.0,
       "dps": 290,
       "div_freq": 1,
       "sector_pct": 27.4
@@ -7661,7 +7661,7 @@
       "per": 4.6,
       "pbr": null,
       "roe": 6.0,
-      "div_yield": 148.0,
+      "div_yield": 149.0,
       "dps": 1454,
       "div_freq": 1,
       "sector_pct": 27.4
@@ -7808,7 +7808,7 @@
       "per": 173.7,
       "pbr": null,
       "roe": 1.2,
-      "div_yield": 14.0,
+      "div_yield": 15.0,
       "dps": 250,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -7829,7 +7829,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.8,
-      "div_yield": 617.0,
+      "div_yield": 604.0,
       "dps": 10100,
       "div_freq": 4,
       "sector_pct": 21.2
@@ -7850,7 +7850,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.8,
-      "div_yield": 635.0,
+      "div_yield": 619.0,
       "dps": 10050,
       "div_freq": 4,
       "sector_pct": 21.2
@@ -7913,7 +7913,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.1,
-      "div_yield": 266.0,
+      "div_yield": 255.0,
       "dps": 2000,
       "div_freq": 2,
       "sector_pct": 21.2
@@ -7934,7 +7934,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 2.6,
-      "div_yield": 280.0,
+      "div_yield": 283.0,
       "dps": 9000,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -7997,7 +7997,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.7,
-      "div_yield": 32.0,
+      "div_yield": 33.0,
       "dps": 120,
       "div_freq": 1,
       "sector_pct": 32.2
@@ -8018,7 +8018,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 7.9,
-      "div_yield": 691.0,
+      "div_yield": 684.0,
       "dps": 550,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -8039,7 +8039,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 4.8,
-      "div_yield": 293.0,
+      "div_yield": 294.0,
       "dps": 7050,
       "div_freq": 4,
       "sector_pct": 21.2
@@ -8081,7 +8081,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.0,
-      "div_yield": 614.0,
+      "div_yield": 585.0,
       "dps": 2600,
       "div_freq": 4,
       "sector_pct": 21.2
@@ -8186,7 +8186,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 5.5,
-      "div_yield": 458.0,
+      "div_yield": 462.0,
       "dps": 2400,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -8249,7 +8249,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 0.9,
-      "div_yield": 290.0,
+      "div_yield": 291.0,
       "dps": 300,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -8270,7 +8270,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 5.5,
-      "div_yield": 486.0,
+      "div_yield": 482.0,
       "dps": 370,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -8291,7 +8291,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.7,
-      "div_yield": 648.0,
+      "div_yield": 641.0,
       "dps": 1250,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -8312,7 +8312,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 3.3,
-      "div_yield": 350.0,
+      "div_yield": 351.0,
       "dps": 200,
       "div_freq": 1,
       "sector_pct": 32.2
@@ -8333,7 +8333,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.0,
-      "div_yield": 387.0,
+      "div_yield": 398.0,
       "dps": 1150,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -8354,7 +8354,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 2.2,
-      "div_yield": 185.0,
+      "div_yield": 187.0,
       "dps": 75,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -8375,7 +8375,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 2.0,
-      "div_yield": 291.0,
+      "div_yield": 293.0,
       "dps": 5600,
       "div_freq": 2,
       "sector_pct": 21.2
@@ -8396,7 +8396,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.7,
-      "div_yield": 620.0,
+      "div_yield": 603.0,
       "dps": 550,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -8438,7 +8438,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.8,
-      "div_yield": 650.0,
+      "div_yield": 635.0,
       "dps": 10050,
       "div_freq": 4,
       "sector_pct": 21.2
@@ -8522,7 +8522,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 4.3,
-      "div_yield": 368.0,
+      "div_yield": 361.0,
       "dps": 1000,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -8648,7 +8648,7 @@
       "per": 26.92,
       "pbr": null,
       "roe": 6.3,
-      "div_yield": 110.0,
+      "div_yield": 104.0,
       "dps": 3190,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -8669,7 +8669,7 @@
       "per": 24.68,
       "pbr": null,
       "roe": 5.4,
-      "div_yield": 54.0,
+      "div_yield": 53.0,
       "dps": 500,
       "div_freq": 1,
       "sector_pct": 21.2
@@ -8690,7 +8690,7 @@
       "per": 41.07,
       "pbr": null,
       "roe": 19.2,
-      "div_yield": 46.0,
+      "div_yield": 40.0,
       "dps": 300,
       "div_freq": 1,
       "sector_pct": 76.8
@@ -8732,7 +8732,7 @@
       "per": 8.43,
       "pbr": null,
       "roe": -1.1,
-      "div_yield": 66.0,
+      "div_yield": 68.0,
       "dps": 75,
       "div_freq": 1,
       "sector_pct": 16.5
@@ -8816,7 +8816,7 @@
       "per": 3.92,
       "pbr": null,
       "roe": 10.0,
-      "div_yield": 568.0,
+      "div_yield": 566.0,
       "dps": 1542,
       "div_freq": 1,
       "sector_pct": 14.9
@@ -8837,7 +8837,7 @@
       "per": 5.61,
       "pbr": null,
       "roe": -24.8,
-      "div_yield": 504.0,
+      "div_yield": 507.0,
       "dps": 850,
       "div_freq": 1,
       "sector_pct": 14.9
@@ -8858,7 +8858,7 @@
       "per": 6.26,
       "pbr": null,
       "roe": -11.4,
-      "div_yield": 864.0,
+      "div_yield": 876.0,
       "dps": 1000,
       "div_freq": 1,
       "sector_pct": 14.9
@@ -8900,7 +8900,7 @@
       "per": 30.32,
       "pbr": null,
       "roe": -5.7,
-      "div_yield": 419.0,
+      "div_yield": 413.0,
       "dps": 1300,
       "div_freq": 1,
       "sector_pct": 14.9
@@ -8921,7 +8921,7 @@
       "per": 23.91,
       "pbr": null,
       "roe": -30.4,
-      "div_yield": 13.0,
+      "div_yield": 14.0,
       "dps": 24,
       "div_freq": 1,
       "sector_pct": 28.2
@@ -8942,7 +8942,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -9.2,
-      "div_yield": 177.0,
+      "div_yield": 173.0,
       "dps": 1000,
       "div_freq": 2,
       "sector_pct": 14.9
@@ -10139,7 +10139,7 @@
       "per": 11.02,
       "pbr": null,
       "roe": 15.0,
-      "div_yield": 190.0,
+      "div_yield": 188.0,
       "dps": 280,
       "div_freq": 1,
       "sector_pct": 9.4
@@ -10202,7 +10202,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -0.5,
-      "div_yield": 263.0,
+      "div_yield": 264.0,
       "dps": 3300,
       "div_freq": 1,
       "sector_pct": 11.2
@@ -10223,7 +10223,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -4.1,
-      "div_yield": 560.0,
+      "div_yield": 556.0,
       "dps": 3500,
       "div_freq": 1,
       "sector_pct": 11.2
@@ -10244,7 +10244,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -6.0,
-      "div_yield": 379.0,
+      "div_yield": 372.0,
       "dps": 1750,
       "div_freq": 1,
       "sector_pct": 11.2
@@ -10265,7 +10265,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -13.2,
-      "div_yield": 502.0,
+      "div_yield": 507.0,
       "dps": 228,
       "div_freq": 1,
       "sector_pct": 11.2
@@ -10286,7 +10286,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -0.5,
-      "div_yield": 207.0,
+      "div_yield": 210.0,
       "dps": 350,
       "div_freq": 1,
       "sector_pct": 11.2
@@ -10349,7 +10349,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -1.6,
-      "div_yield": 151.0,
+      "div_yield": 148.0,
       "dps": 91,
       "div_freq": 1,
       "sector_pct": 11.2
@@ -10370,7 +10370,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -0.8,
-      "div_yield": 293.0,
+      "div_yield": 291.0,
       "dps": 600,
       "div_freq": 1,
       "sector_pct": 11.2
@@ -10454,7 +10454,7 @@
       "per": 20.97,
       "pbr": null,
       "roe": -3.7,
-      "div_yield": 456.0,
+      "div_yield": 460.0,
       "dps": 1250,
       "div_freq": 1,
       "sector_pct": 9.2
@@ -10580,7 +10580,7 @@
       "per": NaN,
       "pbr": null,
       "roe": 6.9,
-      "div_yield": 592.0,
+      "div_yield": 587.0,
       "dps": 4550,
       "div_freq": 2,
       "sector_pct": 8.5
@@ -10769,7 +10769,7 @@
       "per": 3.45,
       "pbr": null,
       "roe": -0.9,
-      "div_yield": 246.0,
+      "div_yield": 224.0,
       "dps": 550,
       "div_freq": 1,
       "sector_pct": 6.9
@@ -10790,7 +10790,7 @@
       "per": 7.46,
       "pbr": null,
       "roe": -29.3,
-      "div_yield": 52.0,
+      "div_yield": 53.0,
       "dps": 50,
       "div_freq": 1,
       "sector_pct": 6.9
@@ -11126,7 +11126,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -8.3,
-      "div_yield": 173.0,
+      "div_yield": 174.0,
       "dps": 2050,
       "div_freq": 1,
       "sector_pct": 4.4
@@ -11168,7 +11168,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -31.8,
-      "div_yield": 314.0,
+      "div_yield": 318.0,
       "dps": 200,
       "div_freq": 1,
       "sector_pct": 4.4
@@ -11210,7 +11210,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -1.0,
-      "div_yield": 20.0,
+      "div_yield": 21.0,
       "dps": 22,
       "div_freq": 1,
       "sector_pct": 43.2
@@ -11252,7 +11252,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -3.3,
-      "div_yield": 143.0,
+      "div_yield": 142.0,
       "dps": 1800,
       "div_freq": 1,
       "sector_pct": 4.4
@@ -11273,7 +11273,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -0.1,
-      "div_yield": 155.0,
+      "div_yield": 158.0,
       "dps": 144,
       "div_freq": 2,
       "sector_pct": 4.4
@@ -11294,7 +11294,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -1.0,
-      "div_yield": 205.0,
+      "div_yield": 212.0,
       "dps": 1000,
       "div_freq": 1,
       "sector_pct": 4.4
@@ -11307,7 +11307,7 @@
       "fair_price": 8090,
       "mos_price": 6472,
       "upside": 0.0,
-      "drawdown_52w": -44.4,
+      "drawdown_52w": -43.8,
       "anchor_mix": "현재가",
       "score": 30,
       "verdict": "주의(함정 의심)",
@@ -11462,7 +11462,7 @@
       "per": 17.02,
       "pbr": null,
       "roe": -1.9,
-      "div_yield": 306.0,
+      "div_yield": 315.0,
       "dps": 350,
       "div_freq": 1,
       "sector_pct": 4.4
@@ -11483,7 +11483,7 @@
       "per": 32.4,
       "pbr": null,
       "roe": -1.7,
-      "div_yield": 94.0,
+      "div_yield": 93.0,
       "dps": 92,
       "div_freq": 1,
       "sector_pct": 4.4
@@ -11504,7 +11504,7 @@
       "per": NaN,
       "pbr": null,
       "roe": -11.9,
-      "div_yield": 7.0,
+      "div_yield": 6.0,
       "dps": 50,
       "div_freq": 1,
       "sector_pct": 42.5
@@ -11804,6 +11804,27 @@
       "sector_pct": 2.3
     },
     {
+      "ticker": "491000.KQ",
+      "name": "리브스메드",
+      "sector": "기술성장기업부",
+      "price": 29650,
+      "fair_price": 60000,
+      "mos_price": 48000,
+      "upside": 102.4,
+      "drawdown_52w": -69.1,
+      "anchor_mix": "Target",
+      "score": 20,
+      "verdict": "주의(함정 의심)",
+      "flags": "적자ROE, 현금유출, 지표결측",
+      "per": NaN,
+      "pbr": null,
+      "roe": -36.7,
+      "div_yield": 0.0,
+      "dps": 0,
+      "div_freq": 0,
+      "sector_pct": 21.2
+    },
+    {
       "ticker": "160190.KQ",
       "name": "하이젠알앤엠",
       "sector": "중견기업부",
@@ -11885,7 +11906,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 22.5
+      "sector_pct": 21.2
     },
     {
       "ticker": "032500.KQ",
@@ -11923,7 +11944,7 @@
       "flags": "적자ROE, 현금유출, 지표결측",
       "per": NaN,
       "pbr": null,
-      "roe": -11.9,
+      "roe": -10.5,
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
@@ -12053,7 +12074,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 22.5
+      "sector_pct": 21.2
     },
     {
       "ticker": "225570.KQ",
@@ -12116,7 +12137,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 22.5
+      "sector_pct": 21.2
     },
     {
       "ticker": "348340.KQ",
@@ -12137,7 +12158,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 22.5
+      "sector_pct": 21.2
     },
     {
       "ticker": "003620.KS",
@@ -12221,7 +12242,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 22.5
+      "sector_pct": 21.2
     },
     {
       "ticker": "372320.KQ",
@@ -12242,7 +12263,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 22.5
+      "sector_pct": 21.2
     },
     {
       "ticker": "069540.KQ",
@@ -12326,7 +12347,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 22.5
+      "sector_pct": 21.2
     },
     {
       "ticker": "117730.KQ",
@@ -12368,7 +12389,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 22.5
+      "sector_pct": 21.2
     },
     {
       "ticker": "302440.KS",
@@ -12410,7 +12431,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 22.5
+      "sector_pct": 21.2
     },
     {
       "ticker": "440110.KQ",
@@ -12431,7 +12452,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 10.0
+      "sector_pct": 7.5
     },
     {
       "ticker": "336260.KS",
@@ -12494,7 +12515,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 7.5
+      "sector_pct": 5.0
     },
     {
       "ticker": "059090.KQ",
@@ -12525,7 +12546,7 @@
       "fair_price": 243000,
       "mos_price": 194400,
       "upside": 0.0,
-      "drawdown_52w": -45.8,
+      "drawdown_52w": -40.7,
       "anchor_mix": "현재가",
       "score": 10,
       "verdict": "주의(함정 의심)",
@@ -12557,28 +12578,7 @@
       "div_yield": 0.0,
       "dps": 0,
       "div_freq": 0,
-      "sector_pct": 3.8
-    },
-    {
-      "ticker": "491000.KQ",
-      "name": "리브스메드",
-      "sector": "기술성장기업부",
-      "price": 29650,
-      "fair_price": 80000,
-      "mos_price": 64000,
-      "upside": 169.8,
-      "drawdown_52w": -69.1,
-      "anchor_mix": "Target",
-      "score": 8,
-      "verdict": "주의(함정 의심)",
-      "flags": "적자ROE, 과대괴리, 현금유출, 지표결측",
-      "per": NaN,
-      "pbr": null,
-      "roe": -36.7,
-      "div_yield": 0.0,
-      "dps": 0,
-      "div_freq": 0,
-      "sector_pct": 3.8
+      "sector_pct": 2.5
     },
     {
       "ticker": "066970.KS",
